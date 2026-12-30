@@ -1,4 +1,4 @@
-# VAIDH
+# VAIDH AGENTIC AI - LEGAL WORKSPACE
 
 VAIDH is a local, browser-based legal-workspace prototype developed for submission to the **Agentic AI Developer Assignment**, an individual project from the **Exploration Lab, IIT Kanpur**. Built around fictional assessment matters, it demonstrates source-grounded research, document versioning, matter-scoped access, persistent memory, and approval-gated simulated work. It is **not** a legal service and does not provide legal advice.
 
@@ -78,3 +78,7 @@ Runtime databases, credentials, and some large experiment artifacts are local or
 ## Safety and limitations
 
 This prototype uses trusted demo identities, not production authentication. Simulated actions are not external filings, messages, or transactions. Source matching and citations do not guarantee that an interpretation is legally correct. Review primary sources and obtain qualified legal advice for real matters.
+
+## AI assistance disclosure
+
+AI tools provided significant assistance with implementation, debugging, tests, and documentation. The project author remains responsible for reviewing and verifying the submitted work.
