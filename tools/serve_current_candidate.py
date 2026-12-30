@@ -21,7 +21,7 @@ def main():
         if probe.connect_ex(('127.0.0.1',a.port))==0:raise SystemExit('Port is already in use; inspect the existing service.')
     env=os.environ.copy();env[key_name]=key;env['LLM_PROVIDER']=provider;env[{'google':'GOOGLE_MODEL','openrouter':'OPENROUTER_MODEL','groq':'GROQ_MODEL'}[provider]]=identity['model'];env['LLM_WORKER_TIMEOUT_SECONDS']=str(engine.get('worker_timeout_seconds',170));env.update(LLM_TIMEOUT_SECONDS=str(engine.get('timeout_seconds',identity.get('timeout_seconds',60))),ENABLE_LOCAL_EMBEDDINGS='1' if str(engine.get('local_embeddings',True)).lower() in ('1','true') else '0',GOOGLE_MIN_INTERVAL_SECONDS=str(engine.get('google_min_interval_seconds',6)),OPENROUTER_PROVIDER='nvidia',SENTENCE_TRANSFORMERS_HOME=str(ROOT/'.runtime/model-cache'),OMP_NUM_THREADS='2',MKL_NUM_THREADS='2')
     (ROOT/'.runtime').mkdir(exist_ok=True)
-    interpreter=next((path for path in (ROOT/'.runtime/vector-venv/Scripts/python.exe',ROOT/'drdoom/Scripts/python.exe') if path.exists()),Path(sys.executable))
+    interpreter=next((path for path in (ROOT/'.runtime/vector-venv/Scripts/python.exe',ROOT/'.venv/Scripts/python.exe') if path.exists()),Path(sys.executable))
     with (ROOT/'.runtime/current-ui.log').open('a',encoding='utf-8') as out,(ROOT/'.runtime/current-ui.stderr.log').open('a',encoding='utf-8') as err:
         child=subprocess.Popen([str(interpreter),'-X','utf8','-m','vaidh.server','--port',str(a.port)],cwd=TARGET,env=env,stdout=out,stderr=err,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
     print(json.dumps({'pid':child.pid,'url':f'http://127.0.0.1:{a.port}'}),flush=True);return 0

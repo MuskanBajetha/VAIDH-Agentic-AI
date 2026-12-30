@@ -9,8 +9,8 @@ function renderShell(){const actor=ws().actor;$('#actor').innerHTML=data.people.
 function goto(p){page=p;clearError();renderShell();render();if(p==='evaluation')refreshRuns();}
 function stat(value,label){return `<div class="card stat"><span class="eyebrow">${esc(label)}</span><span class="value">${esc(value)}</span></div>`}
 function recentDocs(){return ws().documents.filter(d=>d.current)}
-function docTitle(d){return (d.document_id||d.id).replace(/^matter-[ab]-/,'').replace(/-/g,' ')}
-function render(){if(!data)return;let view=$('#view');const f={overview,assistant,documents,research,memory,workflow,evaluation};const replay=ws().documents.some(d=>(d.document_id||d.id)==='demo-replay-provenance');view.innerHTML=(replay?'<div class="notice replay-banner"><strong>Saved scenario replay.</strong> This workspace includes actual saved validation results. New requests use live AI and remain separate from the original experiment evidence.</div>':'')+f[page]();bind();enhance()}
+function docTitle(d){const id=d.document_id||d.id;return id==='demo-replay-provenance'?'scenario data provenance':id.replace(/^matter-[ab]-/,'').replace(/-/g,' ')}
+function render(){if(!data)return;let view=$('#view');const f={overview,assistant,documents,research,memory,workflow,evaluation};const replay=ws().documents.some(d=>(d.document_id||d.id)==='demo-replay-provenance');view.innerHTML=(replay?'<div class="notice replay-banner"><strong>Synthetic scenario data loaded.</strong> The workspace includes the saved fictional Matter A and Matter B source materials. Browsing sources does not run an experiment; new AI requests are separate.</div>':'')+f[page]();bind();enhance()}
 function answerDetails(result){
  const list=value=>Array.isArray(value)?value:[];
  const plans=list(result.plan),claims=list(result.claims),questions=list(result.clarification_questions),steps=list(result.next_steps);

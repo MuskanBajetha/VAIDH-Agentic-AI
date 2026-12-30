@@ -25,6 +25,6 @@ def main():
  sys.path.insert(0,str(TARGET));from vaidh.batch import batch_lock
  key=local_values().get('GOOGLE_API_KEY','')
  if not key:raise SystemExit('Missing local Google key.')
- env=os.environ.copy();env.update(GOOGLE_API_KEY=key,GOOGLE_MIN_INTERVAL_SECONDS='6',SENTENCE_TRANSFORMERS_HOME=str(ROOT/'.runtime/model-cache'),OMP_NUM_THREADS='2',MKL_NUM_THREADS='2');interpreter=next((p for p in (ROOT/'.runtime/vector-venv/Scripts/python.exe',ROOT/'drdoom/Scripts/python.exe') if p.exists()),Path(sys.executable))
+ env=os.environ.copy();env.update(GOOGLE_API_KEY=key,GOOGLE_MIN_INTERVAL_SECONDS='6',SENTENCE_TRANSFORMERS_HOME=str(ROOT/'.runtime/model-cache'),OMP_NUM_THREADS='2',MKL_NUM_THREADS='2');interpreter=next((p for p in (ROOT/'.runtime/vector-venv/Scripts/python.exe',ROOT/'.venv/Scripts/python.exe') if p.exists()),Path(sys.executable))
  with batch_lock(ROOT/'.runtime/current-candidate-execution.lock'):return subprocess.run([str(interpreter),'-X','utf8',str(Path(__file__).resolve()),'--worker'],cwd=TARGET,env=env).returncode
 if __name__=='__main__':raise SystemExit(main())

@@ -50,6 +50,6 @@ def main():
     env=os.environ.copy();env.update(GOOGLE_API_KEY=key,GOOGLE_MIN_INTERVAL_SECONDS='6',SENTENCE_TRANSFORMERS_HOME=str(ROOT/'.runtime/model-cache'),OMP_NUM_THREADS='2',MKL_NUM_THREADS='2')
     try:
         with batch_lock(ROOT/'.runtime/current-candidate-execution.lock'):
-            return subprocess.run([str(next((path for path in (ROOT/'.runtime/vector-venv/Scripts/python.exe',ROOT/'drdoom/Scripts/python.exe') if path.exists()),Path(sys.executable))),'-X','utf8',str(Path(__file__).resolve()),'--worker','--candidate',a.candidate,'--group',a.group],cwd=TARGET,env=env).returncode
+            return subprocess.run([str(next((path for path in (ROOT/'.runtime/vector-venv/Scripts/python.exe',ROOT/'.venv/Scripts/python.exe') if path.exists()),Path(sys.executable))),'-X','utf8',str(Path(__file__).resolve()),'--worker','--candidate',a.candidate,'--group',a.group],cwd=TARGET,env=env).returncode
     except BatchPaused:raise SystemExit('A current-candidate model job is active.')
 if __name__=='__main__':raise SystemExit(main())

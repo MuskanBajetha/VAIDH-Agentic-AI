@@ -1,4 +1,4 @@
-> Current execution and provider status: [docs/CURRENT_STATUS.md](docs/CURRENT_STATUS.md). Historical experiment records below remain preserved.
+> Current setup instructions are in [README.md](README.md). This file is a historical implementation plan, not a live status report.
 
 # VAIDH — Implementation and experiment plan
 
@@ -11,7 +11,7 @@ Browser (Neo-Brutalist) / common adapter / story replay / experiment runner → 
 ## Implemented work packages and acceptance checks
 | Phase | Build | Acceptance |
 |---|---|---|
-| 0 | `drdoom` environment, secret-free config, dataset integrity | Verify manifest, run tests; keys supplied locally |
+| 0 | Isolated Python environment, secret-free config, dataset integrity | Verify manifest, run tests; keys supplied locally |
 | 1 | Data access, 8 independent units, plain/metadata retrieval, exact source spans, scope controls | Independently call each unit; test blocked cross-matter reads |
 | 2 | SQLite persistence, revisions, artifacts, proposals, exact approvals, idempotent commit receipts | Restart persistence, stale approval blocked, timeout-after-commit reconciled |
 | 3 | LLM interface and configurable orchestration (single, sequential, adaptive parallel) | Observable plans, dependency ordering, parallel interval traces, bounded stops |

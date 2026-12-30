@@ -25,7 +25,7 @@ def files(root=ROOT):
     output=[]
     for path in selected:
         relative=path.relative_to(root)
-        if any(part in ('__pycache__','.runtime','.git','drdoom','node_modules') for part in relative.parts):continue
+        if any(part in ('__pycache__','.runtime','.git','.venv','venv','node_modules') for part in relative.parts):continue
         if path.name=='.env' or path.suffix in ('.pyc','.pyo','.tmp','.lock') or path.name.endswith(('-wal','-shm')):continue
         if path.is_symlink() or not path.resolve().is_relative_to(root.resolve()):
             raise ValueError('Unexpected linked/outside file; inspect packaging inputs.')
