@@ -4,17 +4,17 @@
     {
       "candidate": "candidate-google-grounded-v33",
       "assets": {
-        "app.js": "5642150c70d3e857a29154adc2f31aa4d5edbbaccef88630090ccaa0caf42fc6",
-        "index.html": "2bbd84b41f5466d53bc811822fca3a079fb76edc8c6c52a322055980b9eee4f6",
-        "style.css": "a052e96ac6ff55a211bf3f67efda38b276f111d2e5fda5befa7069516353c06c"
+        "app.js": "251d9384095484361d3b5c107f665ef15cb5cfd2914c477a013f16568d7d2731",
+        "index.html": "d8ef097b0d931d119043d91d14f8253a0ab4bc15881b7ceabce2368a6f06728a",
+        "style.css": "71a22f9c5c94c97572cf979390abea9811494e2173f69fd4d090ec8dfc82e32c"
       }
     },
     {
       "candidate": "candidate-groq-layout-v35",
       "assets": {
-        "app.js": "5642150c70d3e857a29154adc2f31aa4d5edbbaccef88630090ccaa0caf42fc6",
-        "index.html": "2bbd84b41f5466d53bc811822fca3a079fb76edc8c6c52a322055980b9eee4f6",
-        "style.css": "a052e96ac6ff55a211bf3f67efda38b276f111d2e5fda5befa7069516353c06c"
+        "app.js": "251d9384095484361d3b5c107f665ef15cb5cfd2914c477a013f16568d7d2731",
+        "index.html": "d8ef097b0d931d119043d91d14f8253a0ab4bc15881b7ceabce2368a6f06728a",
+        "style.css": "71a22f9c5c94c97572cf979390abea9811494e2173f69fd4d090ec8dfc82e32c"
       }
     }
   ]

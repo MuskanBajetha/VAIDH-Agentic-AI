@@ -5,15 +5,35 @@ from pathlib import Path
 from urllib.parse import urlsplit, parse_qs
 from .config import ROOT, RUNTIME, RESULTS, settings
 from .runner import load_story, story, run_dir
-from .store import Store, latest_documents, permitted, doc_key, identifier
+from .store import Store, latest_documents, permitted, doc_key, identifier, fingerprint
 from .agent import Agent, usage
 from .tools import Toolset
 from .corpus import Corpus, units
 
 WEB=ROOT/'web'; DB=RUNTIME/'workspace.sqlite3'; LOCK=threading.RLock(); JOBS={}
 def workspace(reset=False):
-    initial,people,documents,_,_=load_story()
+    initial,people,documents,requests,_=load_story()
     store=Store(DB,initial if reset or not DB.exists() else None)
+    # Restore the exact committed reminder from the retained validation story
+    # into the interactive demo. This is a saved sandbox replay, not a new
+    # model response or a real-world action.
+    replay=requests['S07']['approval_record']
+    action_id=replay['action_id']
+    state=store.get()
+    if not any(item.get('action_id')==action_id for item in state.get('ledger',[])):
+        payload=replay['payload']
+        source_keys=[f"{x['document_id']}:{x['version']}" for x in replay['source_versions']]
+        effect={'org':people[replay['approver_id']]['org'],'matter':payload['matter'],'visibility':'team_internal',**payload,'event_id':action_id}
+        approval={**replay,'status':'approved'}
+        receipt={'action_id':action_id,'approval_id':replay['approval_id'],'payload_hash':fingerprint(payload),'sources':source_keys,'kind':'calendar','time':'2026-12-27T08:56:00+05:30','status':'committed'}
+        def restore_saved_replay(current):
+            current['approval_records']=[x for x in current['approval_records'] if x.get('approval_id')!=replay['approval_id']]
+            current['approval_records'].append(approval)
+            current['calendar'][action_id]=effect
+            current['ledger']=[x for x in current['ledger'] if x.get('action_id')!=action_id]
+            current['ledger'].append(receipt)
+            current['saved_scenario_replay']='candidate-google-grounded-v33'
+        store.mutate(restore_saved_replay)
     # The interactive demo should have the complete scenario evidence corpus
     # available, even before a user runs the story workflow. Keep this
     # hydration out of load_story() so experiment/research runs retain their
@@ -36,6 +56,7 @@ def workspace(reset=False):
 
 def dashboard(store,people):
     state=store.get(); safe=store.visible(); actor=safe['actor']; allowed={doc_key(d) for d in safe['documents']}
+    safe['saved_scenario_replay']=state.get('saved_scenario_replay')
     # Raw model input/output traces remain evaluation-only; UI operational view is scoped and redacted.
     scoped=[]; owner=None; call_owners={}
     for x in state['trace']:
@@ -46,7 +67,17 @@ def dashboard(store,people):
     traces=[{'time':x.get('time'),'event':x.get('event'),'tool':x.get('tool'),'status':x.get('status'),'task_id':x.get('task_id')} for x in scoped if x.get('event') not in ('model_call','context_selected','memory_revision','verified_claims')][-35:]
     safe['documents']=[{**d,'source_key':doc_key(d),'current':doc_key(d) in {doc_key(x) for x in latest_documents(safe['documents'])}} for d in safe['documents']]
     safe['ledger']=[r for r in state['ledger'] if all(k in allowed for k in r.get('sources',[])) and 'team_internal' in actor.get('allowed_visibility',[])]
-    cfg=settings(); return {'workspace':safe,'people':list(people.values()),'trace':traces,'usage':usage(scoped),'provider':cfg['provider'],'model':cfg['model'],'configured':bool(cfg['key']),'key_name':cfg['key_name'],'units':list(units().values()),'story_jobs':list(JOBS.values())}
+    cfg=settings(); return {'workspace':safe,'people':list(people.values()),'trace':traces,'usage':usage(scoped),'provider':cfg['provider'],'model':cfg['model'],'configured':bool(cfg['key']),'key_name':cfg['key_name'],'units':list(units().values()),'story_jobs':list(JOBS.values()),'saved_google_validation':saved_google_validation()}
+
+def saved_google_validation():
+    """Expose only the retained, explicitly labelled Google v33 summary."""
+    path=ROOT/'docs/evidence/google-v33-release-review.json'
+    try:
+        review=json.loads(path.read_text(encoding='utf-8'))
+        common=review['common_comparison']; story=review['full_story']
+        return {'candidate':review['candidate'],'provider':review['identity']['provider'],'model':review['identity']['model'],'batch':common['batch'],'batch_status':common['batch_status'],'baseline':common['approaches']['baseline'],'proposed':common['approaches']['proposed'],'full_story':story,'limitations':review.get('limitations',[])}
+    except (OSError,ValueError,KeyError,TypeError):
+        return None
 
 def list_results():
     results=[]

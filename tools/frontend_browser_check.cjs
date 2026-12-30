@@ -4,7 +4,7 @@ const root=path.resolve(__dirname,'..');
 const {chromium}=require(path.join(root,'.runtime/browser-test/node_modules/playwright-core'));
 const base=process.argv[2]||'http://127.0.0.1:8765';
 const output=path.join(root,process.argv[3]||(base.endsWith(':8768')?'docs/evidence/browser/current-nvidia':base.endsWith(':8767')?'docs/evidence/browser/candidate':'docs/evidence/browser'));fs.mkdirSync(output,{recursive:true});
-const names={overview:'Matter overview',assistant:'AI associate',documents:'Documents & evidence',research:'Research library',memory:'Memory & activity',workflow:'Work & approvals',evaluation:'Experiments'};
+const names={overview:'Matter overview',assistant:'Legal assistant',documents:'Documents & evidence',research:'Research library',memory:'Memory & activity',workflow:'Work & approvals',evaluation:'Experiments'};
 (async()=>{
  const browser=await chromium.launch({channel:'chrome',headless:true});
  const page=await browser.newPage({viewport:{width:1440,height:1000}}),errors=[],requests=[],checks=[];
@@ -20,20 +20,28 @@ const names={overview:'Matter overview',assistant:'AI associate',documents:'Docu
   assert.equal(await page.locator('#error').isVisible(),false);record('Initial load','Actual local UI rendered');
   const engine=await(await page.request.get(base+'/api/bootstrap')).json();if(process.argv[4])assert.equal(engine.model,process.argv[4]);record('Selected engine identity',{provider:engine.provider,model:engine.model,configured:engine.configured});
   if(process.argv[5]==='saved-replay'){assert(await page.locator('.replay-banner').isVisible());record('Saved replay labelled','Actual saved results clearly distinguished from fresh inference');}
-  for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){
-   await page.setViewportSize(viewport);
-   for(const [name,title] of Object.entries(names)){
-    await page.locator(`#nav [data-page="${name}"]`).click();
-    await page.waitForFunction(expected=>document.getElementById('page-title').textContent===expected,title);
-    assert.equal(await page.locator('#error').isVisible(),false,name);
+   for(const viewport of [{width:1440,height:1000},{width:390,height:844}]){
+    await page.setViewportSize(viewport);
+    for(const [name,title] of Object.entries(names)){
+     const sidebarToggle=page.locator('#sidebar-toggle');
+     if(viewport.width<=720&&await sidebarToggle.getAttribute('aria-expanded')==='false')await sidebarToggle.click();
+     await page.locator(`#nav [data-page="${name}"]`).click();
+     await page.waitForFunction(expected=>document.getElementById('page-title').textContent===expected,title);
+     assert.equal(await page.locator('#error').isVisible(),false,name);
+     if(name==='evaluation'){
+      await page.getByText('Retained Google v33 validation evidence',{exact:true}).waitFor();
+      assert(await page.getByText('12/18',{exact:true}).isVisible());
+      assert(await page.getByText('18/18',{exact:true}).isVisible());
+      assert(await page.locator('.data-table thead').getByText('Engine',{exact:true}).isVisible());
+     }
     const dimensions=await page.evaluate(()=>({screen:innerWidth,scroll:document.documentElement.scrollWidth}));
     assert(dimensions.scroll<=dimensions.screen+1,`${name} overflows at ${viewport.width}px: ${JSON.stringify(dimensions)}`);
     record(`Navigation ${name} at ${viewport.width}px`,dimensions);
    }
-   await page.locator('#nav [data-page="assistant"]').click();
+    if(viewport.width<=720&&await page.locator('#sidebar-toggle').getAttribute('aria-expanded')==='false')await page.locator('#sidebar-toggle').click();await page.locator('#nav [data-page="assistant"]').click();
    await page.screenshot({path:path.join(output,`assistant-${viewport.width}.png`),fullPage:true});
-  }
-  await page.setViewportSize({width:1440,height:1000});await page.locator('#nav [data-page="research"]').click();
+   }
+   await page.setViewportSize({width:1440,height:1000});if(await page.locator('#sidebar-toggle').getAttribute('aria-expanded')==='false')await page.locator('#sidebar-toggle').click();await page.locator('#nav [data-page="research"]').click();
   for(const profile of ['plain','metadata']){
    await page.locator('#research-query').fill('Whether a disputed no-dues certificate prevents a further payment claim.');await page.locator('#research-profile').selectOption(profile);
    const response=page.waitForResponse(r=>r.url().endsWith('/api/research')&&r.request().method()==='POST');

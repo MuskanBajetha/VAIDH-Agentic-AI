@@ -50,6 +50,16 @@ This was a post-hoc operational rubric, not a preregistered unseen test or indep
 
 **Finding:** exact approval, current-source checks, persisted receipts, and restart-safe effects are stronger evidence than an agent claiming it acted. Proactive review found all delivered criteria in this sample, at greater activity; adaptive saved effort but left later windows unreached.
 
+### Current UI verification (separate from agent experiments)
+
+The sidebar stores its collapsed preference in browser local storage, updates its accessible expanded state, supports Escape to restore navigation, and closes after mobile navigation. The fresh interactive workspace restores the S07 approved reminder from the retained scenario request and Google v33 validation audit (AP-A-02, `hearing-reminder-02`); it does not rerun inference. This explains why a fresh ordinary server previously showed only initial seed records. The workflow view presents the reminder, task, calendar entry, approval, and receipt separately; stale proposals remain flagged.
+
+The Experiments page now displays the retained Google v33 aggregate evidence separately from local raw result files, and labels each local run by its reported engine. This checkout’s six local result files report Groq; they are not Google v33 runs. The full candidate runtime/result directory is not included in this checkout, so the optional candidate loader cannot restore the complete original run state; it now reports that limitation instead of crashing. The normal app displays the retained, audited action fixture and saved benchmark summary, not a reconstruction of every saved Google model output.
+
+Eight focused frontend tests and 193 Python tests passed, including HTML escaping, restart/reset replay restoration, and provider separation in the evaluation view. The focused sidebar/workflow browser check passed three grouped checks; the full read-only frontend browser check passed 21 checks across desktop/mobile navigation, saved Google evidence, and research UI. Browser checks made no model calls or workspace mutations. These checks cover UI behavior and replay hydration only; they are not new benchmark runs, and do not establish semantic correctness or real-world action.
+
+Evidence: [sidebar browser check](evidence/sidebar-toggle-check.json), [workflow browser check](evidence/workflow-readable-check.json), and [full frontend replay audit](evidence/browser/post-replay-audit/browser-check.json). The focused JSON files record the same run, separated by feature for convenient review.
+
 ## Task 5 — Evaluation and improvement
 
 The complete Google v33 common-case comparison contains 18 matched baseline/proposed pairs:
@@ -83,6 +93,8 @@ An older Groq v1 efficiency audit was quota-paused at 3 passes and 11 failures a
 - [Google v33 common comparison and repeat results](evidence/google-v33-release-review.json)
 - [Google v33 source/state and receipt audit](evidence/google-v33-validation-audit.json)
 - [Workflow comparison](evidence/final-workflow-comparison.json)
+- [Sidebar toggle browser check](evidence/sidebar-toggle-check.json)
+- [Workflow readable-state browser check](evidence/workflow-readable-check.json)
 - [Post-hoc workflow intervention review](evidence/final-workflow-intervention-review/summary.json)
 - [Frozen evaluator comparison](evidence/frozen-evaluators-reviewed/comparison-summary.json)
 - [Historical efficiency audit](evidence/selected-efficiency-audit.json)

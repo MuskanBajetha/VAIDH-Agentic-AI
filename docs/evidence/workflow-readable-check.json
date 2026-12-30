@@ -1,0 +1,41 @@
+{
+  "observed_at": "2026-12-30T15:26:40.627Z",
+  "base_url": "http://127.0.0.1:8775",
+  "browser": "159.0.8154.113",
+  "checks": [
+    {
+      "name": "Sidebar collapse and persistence",
+      "passed": true,
+      "detail": "Toggle updates accessible state and stores closed preference"
+    },
+    {
+      "name": "Sidebar restore and keyboard operation",
+      "passed": true,
+      "detail": "Saved state restored; Escape opens navigation and synchronizes storage"
+    },
+    {
+      "name": "Workflow desktop/mobile rendering",
+      "passed": true,
+      "detail": {
+        "sections": [
+          "Reminders & follow-up work",
+          "Saved calendar & reminders",
+          "Tasks",
+          "Earlier proposals & action history"
+        ],
+        "verified_saved_receipt": "AP-A-02 / hearing-reminder-02",
+        "mobile": {
+          "width": 390,
+          "scroll": 390
+        }
+      }
+    }
+  ],
+  "uncaught_errors": [],
+  "model_calls_made": 0,
+  "mutating_workspace_calls_made": 0,
+  "limitations": [
+    "Checks rendered saved workspace state only; no approval or execution was performed.",
+    "Semantic accuracy and real external actions are not tested."
+  ]
+}
