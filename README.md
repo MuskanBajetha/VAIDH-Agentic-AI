@@ -1,6 +1,6 @@
 # VAIDH
 
-VAIDH is a local, browser-based legal-workspace prototype built around fictional assessment matters. It demonstrates source-grounded research, document versioning, matter-scoped access, persistent memory, and approval-gated simulated work. It is **not** a legal service and does not provide legal advice.
+VAIDH is a local, browser-based legal-workspace prototype developed for submission to the **Agentic AI Developer Assignment**, an individual project from the **Exploration Lab, IIT Kanpur**. Built around fictional assessment matters, it demonstrates source-grounded research, document versioning, matter-scoped access, persistent memory, and approval-gated simulated work. It is **not** a legal service and does not provide legal advice.
 
 ## Start the application
 
@@ -57,7 +57,7 @@ The workspace hydration and matter-visibility regression test can be run by itse
 .\.venv\Scripts\python.exe -m unittest tests.test_server_workspace -v
 ```
 
-Tests and saved evaluations are different: passing a local test does not reproduce or extend a recorded model benchmark. See the single [methodology and findings summary](docs/METHODOLOGY_AND_FINDINGS.md); supporting evidence files remain under `docs/evidence/`.
+Tests and saved evaluations are different: passing a local test does not reproduce or extend a recorded model benchmark. The consolidated [Methodology and Findings](docs/METHODOLOGY_AND_FINDINGS.md) note summarizes the experiment design, recorded results, evidence links, and limitations. Supporting evidence files remain under `docs/evidence/`.
 
 ## Repository map
 
@@ -69,7 +69,8 @@ Tests and saved evaluations are different: passing a local test does not reprodu
 | `tests/` | Offline tests |
 | `tools/` | Build, validation, audit, and experiment utilities |
 | `revisions/` | Versioned candidate source overlays |
-| `docs/` | Design, methodology, findings, and selected evidence |
+| `docs/METHODOLOGY_AND_FINDINGS.md` | Consolidated experiment methodology, findings, and evidence links |
+| `docs/evidence/` | Selected audit evidence, results, and current frontend screenshots |
 | `results/` | Local experiment outputs |
 
 Runtime databases, credentials, and some large experiment artifacts are local or distributed separately; a GitHub clone may not contain every saved runtime or result referenced by historical reports.
