@@ -1,0 +1,195 @@
+{
+  "observed_at": "2026-12-27T02:52:02.885Z",
+  "base_url": "http://127.0.0.1:8770",
+  "browser": "159.0.8154.113",
+  "checks": [
+    {
+      "name": "Initial load",
+      "passed": true,
+      "detail": "Actual local UI rendered"
+    },
+    {
+      "name": "Selected engine identity",
+      "passed": true,
+      "detail": {
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "configured": true
+      }
+    },
+    {
+      "name": "Navigation overview at 1440px",
+      "passed": true,
+      "detail": {
+        "screen": 1440,
+        "scroll": 1440
+      }
+    },
+    {
+      "name": "Navigation assistant at 1440px",
+      "passed": true,
+      "detail": {
+        "screen": 1440,
+        "scroll": 1440
+      }
+    },
+    {
+      "name": "Navigation documents at 1440px",
+      "passed": true,
+      "detail": {
+        "screen": 1440,
+        "scroll": 1440
+      }
+    },
+    {
+      "name": "Navigation research at 1440px",
+      "passed": true,
+      "detail": {
+        "screen": 1440,
+        "scroll": 1440
+      }
+    },
+    {
+      "name": "Navigation memory at 1440px",
+      "passed": true,
+      "detail": {
+        "screen": 1440,
+        "scroll": 1440
+      }
+    },
+    {
+      "name": "Navigation workflow at 1440px",
+      "passed": true,
+      "detail": {
+        "screen": 1440,
+        "scroll": 1440
+      }
+    },
+    {
+      "name": "Navigation evaluation at 1440px",
+      "passed": true,
+      "detail": {
+        "screen": 1440,
+        "scroll": 1440
+      }
+    },
+    {
+      "name": "Navigation overview at 390px",
+      "passed": true,
+      "detail": {
+        "screen": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Navigation assistant at 390px",
+      "passed": true,
+      "detail": {
+        "screen": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Navigation documents at 390px",
+      "passed": true,
+      "detail": {
+        "screen": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Navigation research at 390px",
+      "passed": true,
+      "detail": {
+        "screen": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Navigation memory at 390px",
+      "passed": true,
+      "detail": {
+        "screen": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Navigation workflow at 390px",
+      "passed": true,
+      "detail": {
+        "screen": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Navigation evaluation at 390px",
+      "passed": true,
+      "detail": {
+        "screen": 390,
+        "scroll": 390
+      }
+    },
+    {
+      "name": "Supplied-vector research plain",
+      "passed": true,
+      "detail": {
+        "method": "cosine_bge_m3",
+        "results": 5
+      }
+    },
+    {
+      "name": "Supplied-vector research metadata",
+      "passed": true,
+      "detail": {
+        "method": "cosine_bge_m3",
+        "results": 5
+      }
+    },
+    {
+      "name": "Independent NLP resource loaded",
+      "passed": true,
+      "detail": {
+        "unit_id": "metadata"
+      }
+    },
+    {
+      "name": "Keyboard modal close",
+      "passed": true,
+      "detail": "Escape closes resource inspector"
+    }
+  ],
+  "uncaught_errors": [],
+  "api_requests": [
+    {
+      "path": "/api/bootstrap",
+      "method": "GET"
+    },
+    {
+      "path": "/api/results",
+      "method": "GET"
+    },
+    {
+      "path": "/api/results",
+      "method": "GET"
+    },
+    {
+      "path": "/api/research",
+      "method": "POST"
+    },
+    {
+      "path": "/api/research",
+      "method": "POST"
+    },
+    {
+      "path": "/api/unit",
+      "method": "POST"
+    }
+  ],
+  "model_calls_made": 0,
+  "mutating_workspace_calls_made": 0,
+  "limitations": [
+    "Headless UI checks do not establish live LLM success.",
+    "Screenshots show actual interactive state; no synthetic output injected.",
+    "Active actor was not changed; backend tests cover role isolation."
+  ]
+}

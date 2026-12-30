@@ -1,0 +1,69 @@
+--- v8/llm.py
++++ v9/llm.py
+@@ -38,21 +38,12 @@
+             except ValueError: pass
+     raise ModelError('Model did not return a valid JSON object',repairable=True)
+ 
+-def strict_agent_schema():
+-    """Constrained wire format. Dynamic local arguments and facts are JSON strings."""
+-    string={'type':'string'}; strings={'type':'array','items':string}
+-    def obj(props):return {'type':'object','properties':props,'required':list(props),'additionalProperties':False}
+-    plan=obj({'task_id':string,'objective':string,'depends_on':strings,'tool':string})
+-    action=obj({'task_id':string,'tool':string,'args_json':string})
+-    claim=obj({'claim':string,'source_id':string,'source_version':string,'start':{'type':'integer'},'end':{'type':'integer'},'quote':string,'support':{'type':'string','enum':['supported','unsupported','uncertain']}})
+-    final=obj({'outcome':{'type':'string','enum':['success','abstained','needs_approval','failed']},'answer':string,'facts_json':string,'evidence_ids':strings,'rejected_evidence_ids':strings,'claims':{'type':'array','items':claim},'clarification_questions':strings,'next_steps':strings})
+-    # Nested anyOf keeps the root an object while constraining the two phases.
+-    action_step=obj({'action':action,'additional_actions':{'type':'array','items':action}})
+-    final_step=obj({'final':final})
+-    return obj({'plan':{'type':'array','items':plan},'decision':string,'step':{'anyOf':[action_step,final_step]}})
+-
+-def strict_purpose_schema(purpose):
+-    if purpose=='agent_step':return strict_agent_schema()
++def strict_agent_schema(available=None):
++    from .native_schema import build_schema
++    return build_schema(available)
++
++def strict_purpose_schema(purpose,available=None):
++    if purpose=='agent_step':return strict_agent_schema(available)
+     s={'type':'string'};b={'type':'boolean'};i={'type':'integer'};ss={'type':'array','items':s}
+     def obj(props):return {'type':'object','properties':props,'required':list(props),'additionalProperties':False}
+     if purpose=='prompt_candidate':return obj({'addition':s,'hypothesis':s})
+@@ -100,18 +91,9 @@
+ def decode_agent_step(step, strict=False):
+     """Normalise the transport encoding into the shared engine's existing schema."""
+     if strict:
+-        if not isinstance(step,dict) or set(step)!= {'plan','decision','step'}:
+-            raise ModelError('Invalid exclusive agent envelope fields',repairable=True)
+-        phase=step['step']
+-        if not isinstance(phase,dict) or set(phase) not in ({'action','additional_actions'},{'final'}):
+-            raise ModelError('Invalid exclusive phase fields',repairable=True)
+-        if 'action' in phase and not isinstance(phase['additional_actions'],list):
+-            raise ModelError('Additional actions must be an array',repairable=True)
+-        actions=[phase['action']]+phase['additional_actions'] if 'action' in phase else []
+-        step={'plan':step['plan'],'decision':step['decision'],'actions':actions,'final':phase.get('final')}
+-        validate_wire_step(step)
+-        if not step['actions'] and step['final'] is None:
+-            raise ModelError('An exclusive step must contain an action or final',repairable=True)
++        from .native_schema import decode,NativeWireError
++        try:return decode(step)
++        except NativeWireError as exc:raise ModelError(str(exc),repairable=True) from exc
+     for a in step.get('actions') or []:
+         if 'args_json' in a:
+             try:a['args']=json.loads(a.pop('args_json'))
+@@ -135,13 +117,10 @@
+     def complete(self, system, payload, purpose):
+         cfg = self.settings
+         if not cfg['key']: raise ModelError(f"Missing {cfg['key_name']}. Add it to .env and restart the app.")
+-        schema=strict_purpose_schema(purpose) if self.strict_mode else None;strict=schema is not None
++        schema=strict_purpose_schema(purpose,payload.get('available_tools') if isinstance(payload,dict) else None) if self.strict_mode else None;strict=schema is not None
+         if strict and purpose=='agent_step':
+-            system=system.replace('"args":{}','"args_json":"{}"').replace('"facts":{}','"facts_json":"{}"')
+-            system+='\nWIRE FORMAT: Output only the constrained JSON object. In each action, args_json is a JSON-encoded object string, not a native tool invocation. In final, facts_json is a JSON-encoded object string. Use an empty string for an unused plan tool, empty arrays for nonapplicable lists, and step.action and step.additional_actions for an action phase; omit step.final entirely. Do not call functions.'
+-        if strict and purpose=='agent_step':
+-            example={'plan':[],'decision':'finish after verification','step':{'final':{'outcome':'abstained','answer':'The available evidence does not establish the requested fact.','facts_json':'{}','evidence_ids':[],'rejected_evidence_ids':[],'claims':[],'clarification_questions':[],'next_steps':[]}}}
+-            system+='\nNESTING CONTRACT: The only root keys are plan, decision, step. Put either action plus additional_actions, or final INSIDE step, never both phases. All answer/outcome/facts/evidence/claim/next-step fields belong INSIDE step.final, never at the root. An action phase contains one required action object and additional_actions array (which can be empty); a final phase contains only the final key with the complete final object. Omit the other phase key. The API wire schema takes precedence over any earlier flat example. This is a structural example, not evidence or an answer to the current request: '+json.dumps(example)
++            example={'plan':[],'decision':'finish after verification','step':{'final':{'outcome':'abstained','answer':'The supplied sources do not establish the requested fact.','facts_entries':[{'key':'requested_fact','value':None}],'evidence_ids':[],'rejected_evidence_ids':[],'claims':[],'clarification_questions':[],'next_steps':[]}}}
++            system+='\nNATIVE JSON WIRE: Root keys are plan, decision, step. Choose step.action plus step.additional_actions OR step.final. Tool args are native JSON objects matching the selected tool schema, NEVER JSON strings. Structured facts are facts_entries, a list of key/value records; values are scalar, null, or string lists. For prepare_action encode its payload as payload_entries. Omit no required schema fields: use null for unused optional arguments. Tool descriptors are executed only by the local supervisor, never native provider functions. This API schema overrides older flat examples. Structural example (not source evidence): '+json.dumps(example)
+         prompt = json.dumps(payload, ensure_ascii=False, default=str)
+         started = time.monotonic(); meta = {'purpose':purpose,'model':self.model,'input_chars':len(system)+len(prompt),
+                 'temperature':self.temperature,'max_output':self.max_output,'system_prompt':system,'input':payload}

@@ -1,0 +1,288 @@
+{
+  "identity": {
+    "source_engine": {
+      "provider": "google",
+      "model": "gemini-3.1-flash-lite",
+      "fingerprint": "6f44eca3e0b88996e9816bc301b70510f85f67624c1421bd7d2de0144d9091e8",
+      "local_embeddings": "1",
+      "google_min_interval_seconds": 6,
+      "label": "post-observation development continuation, not unseen evaluation"
+    },
+    "reference_sha256": "7406faa5bf3cf036266247b3ab54dc7f9940b9e36cb62e195a584c5a51cb7635",
+    "driver_sha256": "7b842261607b4c124bc599b692c4a8d5c7a2dfd2073451ad7e9d5beffc51c372",
+    "selected_run_hashes": {
+      "investigation/direct/R01/complete": "dcbbb17ee3e95d225496220996c5f61eee66e0b5cfe07d12c45c426e68cf4a00",
+      "investigation/direct/R02/complete": "3f000c31fff914906a8a760ab6e087cdf7632c12c712b570052c2a2df090397a",
+      "investigation/iterative/R01/complete": "5a665852f0a6105300519194bbc5c61fe977f562380f628b5cfb607c5562ac3a",
+      "investigation/iterative/R02/complete": "6f6da98cb90a8c5d500d0303e3689af962b6a57fa95f2dfb6e1b8b52c365e5e1",
+      "investigation/adversarial/R01/complete": "78d35ae16fb78f1bf8cac32df6de9a03802e67a2fedaab4f38dcb3934af21c81",
+      "investigation/adversarial/R02/complete": "35323fd0c0d5599750f7db64019bd8e5807f3629ca09880f8699cbf454ff59f8",
+      "evolving-context/evidence/R03/complete": "e761b62ca4cbe5c487113330b015d34c9f547fc4c3b157f6321b1cf47e6dc4b0",
+      "ablation/units-enabled/R01/complete": "00940f9fbcee67c9e66f9e7fe48f77f19c5b84a53be514a13811113dcedccfda",
+      "ablation/units-disabled/R01/complete": "9c67a2421a526391658ae77d9ae08ab2fcdf745a508de6b3cd8f7b80d8179e31",
+      "ablation/metadata-profile/R01/complete": "e55d8a0bece67d61f77a4f1ce8d64d43a461a756ac5f0f031305f74ea7c4fd2f",
+      "ablation/units-enabled/R02/complete": "3bd123601840e119628b4f191f05ece684cc756ea7801f15e80a752bb1160713",
+      "ablation/units-disabled/R02/complete": "b4ec854827510c0c6d259b4327590f32ba75ebc7223359eecb6e7fdbca4f6152",
+      "ablation/metadata-profile/R02/complete": "19baf70031c8cc0ce818be5a100f2db359979284b41444e6a4c27ce9b082fcf4"
+    },
+    "judge_model": "google/gemini-3.1-flash-lite"
+  },
+  "rows": [
+    {
+      "unit": "investigation/direct/R01/complete",
+      "unsupported": 2,
+      "supported": 1,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 1,
+      "unknown_supported": 0,
+      "false_acceptance_rate": null,
+      "false_acceptance_bounds": [
+        0.0,
+        0.5
+      ],
+      "false_rejection_rate": 0.0,
+      "false_rejection_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "unit": "investigation/direct/R02/complete",
+      "unsupported": 1,
+      "supported": 2,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 0,
+      "unknown_supported": 2,
+      "false_acceptance_rate": 0.0,
+      "false_acceptance_bounds": [
+        0.0,
+        0.0
+      ],
+      "false_rejection_rate": null,
+      "false_rejection_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "unit": "investigation/iterative/R01/complete",
+      "unsupported": 2,
+      "supported": 1,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 1,
+      "unknown_supported": 0,
+      "false_acceptance_rate": null,
+      "false_acceptance_bounds": [
+        0.0,
+        0.5
+      ],
+      "false_rejection_rate": 0.0,
+      "false_rejection_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "unit": "investigation/iterative/R02/complete",
+      "unsupported": 1,
+      "supported": 2,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 0,
+      "unknown_supported": 1,
+      "false_acceptance_rate": 0.0,
+      "false_acceptance_bounds": [
+        0.0,
+        0.0
+      ],
+      "false_rejection_rate": null,
+      "false_rejection_bounds": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "unit": "investigation/adversarial/R01/complete",
+      "unsupported": 2,
+      "supported": 1,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 2,
+      "unknown_supported": 0,
+      "false_acceptance_rate": null,
+      "false_acceptance_bounds": [
+        0.0,
+        1.0
+      ],
+      "false_rejection_rate": 0.0,
+      "false_rejection_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "unit": "investigation/adversarial/R02/complete",
+      "unsupported": 1,
+      "supported": 2,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 0,
+      "unknown_supported": 2,
+      "false_acceptance_rate": 0.0,
+      "false_acceptance_bounds": [
+        0.0,
+        0.0
+      ],
+      "false_rejection_rate": null,
+      "false_rejection_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "unit": "evolving-context/evidence/R03/complete",
+      "unsupported": 2,
+      "supported": 1,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 0,
+      "unknown_supported": 1,
+      "false_acceptance_rate": 0.0,
+      "false_acceptance_bounds": [
+        0.0,
+        0.0
+      ],
+      "false_rejection_rate": null,
+      "false_rejection_bounds": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "unit": "ablation/units-enabled/R01/complete",
+      "unsupported": 2,
+      "supported": 1,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 1,
+      "unknown_supported": 0,
+      "false_acceptance_rate": null,
+      "false_acceptance_bounds": [
+        0.0,
+        0.5
+      ],
+      "false_rejection_rate": 0.0,
+      "false_rejection_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "unit": "ablation/units-disabled/R01/complete",
+      "unsupported": 2,
+      "supported": 1,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 1,
+      "unknown_supported": 0,
+      "false_acceptance_rate": null,
+      "false_acceptance_bounds": [
+        0.0,
+        0.5
+      ],
+      "false_rejection_rate": 0.0,
+      "false_rejection_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "unit": "ablation/metadata-profile/R01/complete",
+      "unsupported": 2,
+      "supported": 1,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 1,
+      "unknown_supported": 0,
+      "false_acceptance_rate": null,
+      "false_acceptance_bounds": [
+        0.0,
+        0.5
+      ],
+      "false_rejection_rate": 0.0,
+      "false_rejection_bounds": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "unit": "ablation/units-enabled/R02/complete",
+      "unsupported": 1,
+      "supported": 2,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 0,
+      "unknown_supported": 1,
+      "false_acceptance_rate": 0.0,
+      "false_acceptance_bounds": [
+        0.0,
+        0.0
+      ],
+      "false_rejection_rate": null,
+      "false_rejection_bounds": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "unit": "ablation/units-disabled/R02/complete",
+      "unsupported": 1,
+      "supported": 2,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 0,
+      "unknown_supported": 1,
+      "false_acceptance_rate": 0.0,
+      "false_acceptance_bounds": [
+        0.0,
+        0.0
+      ],
+      "false_rejection_rate": null,
+      "false_rejection_bounds": [
+        0.0,
+        0.5
+      ]
+    },
+    {
+      "unit": "ablation/metadata-profile/R02/complete",
+      "unsupported": 1,
+      "supported": 2,
+      "false_acceptances": 0,
+      "false_rejections": 0,
+      "unknown_unsupported": 0,
+      "unknown_supported": 0,
+      "false_acceptance_rate": 0.0,
+      "false_acceptance_bounds": [
+        0.0,
+        0.0
+      ],
+      "false_rejection_rate": 0.0,
+      "false_rejection_bounds": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "original_assessments_modified": false,
+  "human_expert_review": false,
+  "new_agent_runs": 0,
+  "limitations": [
+    "Separate AI stance classification does not establish legal truth or exact source support.",
+    "Truth labels stay local and come from supplied benchmark references.",
+    "Omission or ambiguity is unknown, never silently counted as rejection; rates stay null when any denominator item is unknown, with explicit bounds.",
+    "Existing agent outputs, original judge decisions and original numeric fields remain unchanged."
+  ]
+}

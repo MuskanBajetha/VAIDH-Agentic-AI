@@ -1,0 +1,26 @@
+{
+  "observed_at": "2026-12-27T03:49:15.049457+00:00",
+  "model": "openai/gpt-oss-20b",
+  "assignment_trial": false,
+  "http_status": 200,
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "99",
+    "x-ratelimit-remaining-tokens": "7910",
+    "x-ratelimit-reset-requests": "14m24s",
+    "x-ratelimit-reset-tokens": "674ms"
+  },
+  "usage": {
+    "queue_time": 0.250640467,
+    "prompt_tokens": 74,
+    "prompt_time": 0.003660541,
+    "completion_tokens": 16,
+    "completion_time": 0.016969173,
+    "total_tokens": 90,
+    "total_time": 0.020629714,
+    "completion_tokens_details": {
+      "reasoning_tokens": 5
+    }
+  }
+}

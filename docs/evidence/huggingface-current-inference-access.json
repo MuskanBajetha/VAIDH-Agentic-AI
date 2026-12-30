@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "inference_permission_names": [
+      "inference.serverless.write",
+      "inference.endpoints.infer.write"
+    ],
+    "is_pro": false
+  },
+  "models": {
+    "models_count": 108,
+    "zero_price_models": []
+  }
+}

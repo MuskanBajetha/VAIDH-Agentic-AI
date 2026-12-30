@@ -1,0 +1,41 @@
+{
+  "model": "prime-intellect/intellect-4:free",
+  "endpoint": "primeintellect/mxfp8",
+  "observed_at": "2026-12-26T08:29:39.596625+00:00",
+  "fixture": "synthetic-source-version-approval-v1",
+  "assignment_trial": false,
+  "schema_sha256": "f25324a179043e54dd6c19edf4b54682f4af8ffa6bfaa8d026266c76e9f29d4e",
+  "request_sha256": "4e8ab3a1332355f5f3b031c54ea2edd93326b112b53b85b9b0773a7545fcee44",
+  "inference_requests": 1,
+  "provider": "PrimeIntellect",
+  "returned_model": "prime-intellect/intellect-4:free",
+  "usage": {
+    "prompt_tokens": 321,
+    "completion_tokens": 2000,
+    "total_tokens": 2321,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 2000,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "finish_reason": "length",
+  "content": "",
+  "status": "invalid_or_transport_failure",
+  "error": "Model did not return a valid JSON object",
+  "passed": false,
+  "elapsed_seconds": 8.906
+}

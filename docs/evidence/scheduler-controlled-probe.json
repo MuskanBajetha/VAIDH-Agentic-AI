@@ -1,0 +1,576 @@
+{
+  "observed_at": "2026-12-26T13:53:19.616928+00:00",
+  "engine_fingerprint": "37b87e2f522c8d5be1c28a32bd9b9d10d22fbffb3b9a6bfca02e2cab2d540729",
+  "kind": "controlled_deterministic_scheduler_demonstration",
+  "artificial_delay_seconds_per_read": 0.08,
+  "rows": [
+    {
+      "mode": "sequential",
+      "outcome": "success",
+      "wall_seconds": 0.281,
+      "independent_read_overlap_seconds": 0,
+      "dependent_read_after_prerequisites": true,
+      "actual_model_calls": 0,
+      "intervals": {
+        "alpha": {
+          "tool_start": 1798293199.033326,
+          "tool_end": 1798293199.115321
+        },
+        "beta": {
+          "tool_start": 1798293199.122398,
+          "tool_end": 1798293199.203937
+        },
+        "verify": {
+          "tool_start": 1798293199.203937,
+          "tool_end": 1798293199.292754
+        }
+      },
+      "trace": [
+        {
+          "event": "context_selected",
+          "original_chars": 60,
+          "policy": "evidence",
+          "selected": {
+            "lessons": [],
+            "memory": {},
+            "records": [],
+            "sessions": []
+          },
+          "selected_chars": 60,
+          "time": "2026-12-26T13:53:19.025936+00:00"
+        },
+        {
+          "actor": "SchedulerMatter",
+          "event": "request_start",
+          "goal": "Read two independent sources, then the dependent verification source.",
+          "investigation": "iterative",
+          "memory": "evidence",
+          "orchestration": "sequential",
+          "profile": "plain",
+          "prompt": "manual",
+          "time": "2026-12-26T13:53:19.025936+00:00"
+        },
+        {
+          "event": "scripted_planner_step",
+          "purpose": "agent_step",
+          "time": "2026-12-26T13:53:19.025936+00:00"
+        },
+        {
+          "decision": "Controlled explicit dependency plan.",
+          "event": "plan",
+          "tasks": [
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "alpha"
+            },
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "beta"
+            },
+            {
+              "depends_on": [
+                "alpha",
+                "beta"
+              ],
+              "objective": "Read the permitted source.",
+              "task_id": "verify"
+            }
+          ],
+          "time": "2026-12-26T13:53:19.025936+00:00"
+        },
+        {
+          "event": "task_start",
+          "task_id": "alpha",
+          "time": "2026-12-26T13:53:19.025936+00:00",
+          "tool": "read_document"
+        },
+        {
+          "actor": "SchedulerMatter",
+          "args": {
+            "document_id": "alpha-source",
+            "version": "v1"
+          },
+          "event": "tool_start",
+          "task": "alpha",
+          "time": "2026-12-26T13:53:19.033326+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-4a92c471f379"
+        },
+        {
+          "elapsed_seconds": 0.078,
+          "event": "tool_end",
+          "result": {
+            "document": {
+              "id": "alpha-source",
+              "matter": "SchedulerMatter",
+              "org": "SchedulerOrg",
+              "source_key": "alpha-source:v1",
+              "text": "A fictional source for the first independent read.",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          },
+          "status": "ok",
+          "task": "alpha",
+          "time": "2026-12-26T13:53:19.115321+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-4a92c471f379"
+        },
+        {
+          "event": "task_completed",
+          "status": "done",
+          "task_id": "alpha",
+          "time": "2026-12-26T13:53:19.116331+00:00"
+        },
+        {
+          "event": "scripted_planner_step",
+          "purpose": "agent_step",
+          "time": "2026-12-26T13:53:19.118449+00:00"
+        },
+        {
+          "decision": "Controlled explicit dependency plan.",
+          "event": "plan",
+          "tasks": [
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "alpha"
+            },
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "beta"
+            },
+            {
+              "depends_on": [
+                "alpha",
+                "beta"
+              ],
+              "objective": "Read the permitted source.",
+              "task_id": "verify"
+            }
+          ],
+          "time": "2026-12-26T13:53:19.119851+00:00"
+        },
+        {
+          "event": "task_start",
+          "task_id": "beta",
+          "time": "2026-12-26T13:53:19.121127+00:00",
+          "tool": "read_document"
+        },
+        {
+          "actor": "SchedulerMatter",
+          "args": {
+            "document_id": "beta-source",
+            "version": "v1"
+          },
+          "event": "tool_start",
+          "task": "beta",
+          "time": "2026-12-26T13:53:19.122398+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-b1991bc97998"
+        },
+        {
+          "elapsed_seconds": 0.078,
+          "event": "tool_end",
+          "result": {
+            "document": {
+              "id": "beta-source",
+              "matter": "SchedulerMatter",
+              "org": "SchedulerOrg",
+              "source_key": "beta-source:v1",
+              "text": "A fictional source for the second independent read.",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          },
+          "status": "ok",
+          "task": "beta",
+          "time": "2026-12-26T13:53:19.203937+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-b1991bc97998"
+        },
+        {
+          "event": "task_completed",
+          "status": "done",
+          "task_id": "beta",
+          "time": "2026-12-26T13:53:19.203937+00:00"
+        },
+        {
+          "event": "scripted_planner_step",
+          "purpose": "agent_step",
+          "time": "2026-12-26T13:53:19.203937+00:00"
+        },
+        {
+          "decision": "Controlled explicit dependency plan.",
+          "event": "plan",
+          "tasks": [
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "alpha"
+            },
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "beta"
+            },
+            {
+              "depends_on": [
+                "alpha",
+                "beta"
+              ],
+              "objective": "Read the permitted source.",
+              "task_id": "verify"
+            }
+          ],
+          "time": "2026-12-26T13:53:19.203937+00:00"
+        },
+        {
+          "event": "task_start",
+          "task_id": "verify",
+          "time": "2026-12-26T13:53:19.203937+00:00",
+          "tool": "read_document"
+        },
+        {
+          "actor": "SchedulerMatter",
+          "args": {
+            "document_id": "verification-source",
+            "version": "v1"
+          },
+          "event": "tool_start",
+          "task": "verify",
+          "time": "2026-12-26T13:53:19.203937+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-760afc1fb98f"
+        },
+        {
+          "elapsed_seconds": 0.094,
+          "event": "tool_end",
+          "result": {
+            "document": {
+              "id": "verification-source",
+              "matter": "SchedulerMatter",
+              "org": "SchedulerOrg",
+              "source_key": "verification-source:v1",
+              "text": "A fictional source for the dependent verification read.",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          },
+          "status": "ok",
+          "task": "verify",
+          "time": "2026-12-26T13:53:19.292754+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-760afc1fb98f"
+        },
+        {
+          "event": "task_completed",
+          "status": "done",
+          "task_id": "verify",
+          "time": "2026-12-26T13:53:19.292754+00:00"
+        },
+        {
+          "event": "scripted_planner_step",
+          "purpose": "agent_step",
+          "time": "2026-12-26T13:53:19.292754+00:00"
+        },
+        {
+          "decision": "",
+          "event": "plan",
+          "tasks": [
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "alpha"
+            },
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "beta"
+            },
+            {
+              "depends_on": [
+                "alpha",
+                "beta"
+              ],
+              "objective": "Read the permitted source.",
+              "task_id": "verify"
+            }
+          ],
+          "time": "2026-12-26T13:53:19.292754+00:00"
+        },
+        {
+          "claims": [],
+          "event": "verified_claims",
+          "time": "2026-12-26T13:53:19.298115+00:00"
+        },
+        {
+          "event": "request_complete",
+          "facts": {},
+          "outcome": "success",
+          "time": "2026-12-26T13:53:19.303220+00:00"
+        }
+      ]
+    },
+    {
+      "mode": "adaptive",
+      "outcome": "success",
+      "wall_seconds": 0.297,
+      "independent_read_overlap_seconds": 0.0804,
+      "dependent_read_after_prerequisites": true,
+      "actual_model_calls": 0,
+      "intervals": {
+        "alpha": {
+          "tool_start": 1798293199.332525,
+          "tool_end": 1798293199.483165
+        },
+        "beta": {
+          "tool_start": 1798293199.402749,
+          "tool_end": 1798293199.52998
+        },
+        "verify": {
+          "tool_start": 1798293199.53385,
+          "tool_end": 1798293199.615922
+        }
+      },
+      "trace": [
+        {
+          "event": "context_selected",
+          "original_chars": 60,
+          "policy": "evidence",
+          "selected": {
+            "lessons": [],
+            "memory": {},
+            "records": [],
+            "sessions": []
+          },
+          "selected_chars": 60,
+          "time": "2026-12-26T13:53:19.317386+00:00"
+        },
+        {
+          "actor": "SchedulerMatter",
+          "event": "request_start",
+          "goal": "Read two independent sources, then the dependent verification source.",
+          "investigation": "iterative",
+          "memory": "evidence",
+          "orchestration": "adaptive",
+          "profile": "plain",
+          "prompt": "manual",
+          "time": "2026-12-26T13:53:19.317386+00:00"
+        },
+        {
+          "event": "scripted_planner_step",
+          "purpose": "agent_step",
+          "time": "2026-12-26T13:53:19.317386+00:00"
+        },
+        {
+          "decision": "Controlled explicit dependency plan.",
+          "event": "plan",
+          "tasks": [
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "alpha"
+            },
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "beta"
+            },
+            {
+              "depends_on": [
+                "alpha",
+                "beta"
+              ],
+              "objective": "Read the permitted source.",
+              "task_id": "verify"
+            }
+          ],
+          "time": "2026-12-26T13:53:19.317386+00:00"
+        },
+        {
+          "event": "task_start",
+          "task_id": "alpha",
+          "time": "2026-12-26T13:53:19.329005+00:00",
+          "tool": "read_document"
+        },
+        {
+          "event": "task_start",
+          "task_id": "beta",
+          "time": "2026-12-26T13:53:19.331016+00:00",
+          "tool": "read_document"
+        },
+        {
+          "actor": "SchedulerMatter",
+          "args": {
+            "document_id": "alpha-source",
+            "version": "v1"
+          },
+          "event": "tool_start",
+          "task": "alpha",
+          "time": "2026-12-26T13:53:19.332525+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-7fe03560fe76"
+        },
+        {
+          "actor": "SchedulerMatter",
+          "args": {
+            "document_id": "beta-source",
+            "version": "v1"
+          },
+          "event": "tool_start",
+          "task": "beta",
+          "time": "2026-12-26T13:53:19.402749+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-69ad47eafb38"
+        },
+        {
+          "elapsed_seconds": 0.157,
+          "event": "tool_end",
+          "result": {
+            "document": {
+              "id": "alpha-source",
+              "matter": "SchedulerMatter",
+              "org": "SchedulerOrg",
+              "source_key": "alpha-source:v1",
+              "text": "A fictional source for the first independent read.",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          },
+          "status": "ok",
+          "task": "alpha",
+          "time": "2026-12-26T13:53:19.483165+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-7fe03560fe76"
+        },
+        {
+          "event": "task_completed",
+          "status": "done",
+          "task_id": "alpha",
+          "time": "2026-12-26T13:53:19.512866+00:00"
+        },
+        {
+          "elapsed_seconds": 0.204,
+          "event": "tool_end",
+          "result": {
+            "document": {
+              "id": "beta-source",
+              "matter": "SchedulerMatter",
+              "org": "SchedulerOrg",
+              "source_key": "beta-source:v1",
+              "text": "A fictional source for the second independent read.",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          },
+          "status": "ok",
+          "task": "beta",
+          "time": "2026-12-26T13:53:19.529980+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-69ad47eafb38"
+        },
+        {
+          "event": "task_completed",
+          "status": "done",
+          "task_id": "beta",
+          "time": "2026-12-26T13:53:19.529980+00:00"
+        },
+        {
+          "event": "task_start",
+          "task_id": "verify",
+          "time": "2026-12-26T13:53:19.531691+00:00",
+          "tool": "read_document"
+        },
+        {
+          "actor": "SchedulerMatter",
+          "args": {
+            "document_id": "verification-source",
+            "version": "v1"
+          },
+          "event": "tool_start",
+          "task": "verify",
+          "time": "2026-12-26T13:53:19.533850+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-bcf73c73ede7"
+        },
+        {
+          "elapsed_seconds": 0.078,
+          "event": "tool_end",
+          "result": {
+            "document": {
+              "id": "verification-source",
+              "matter": "SchedulerMatter",
+              "org": "SchedulerOrg",
+              "source_key": "verification-source:v1",
+              "text": "A fictional source for the dependent verification read.",
+              "version": "v1",
+              "visibility": "matter_shared"
+            }
+          },
+          "status": "ok",
+          "task": "verify",
+          "time": "2026-12-26T13:53:19.615922+00:00",
+          "tool": "read_document",
+          "tool_call_id": "tool-bcf73c73ede7"
+        },
+        {
+          "event": "task_completed",
+          "status": "done",
+          "task_id": "verify",
+          "time": "2026-12-26T13:53:19.616928+00:00"
+        },
+        {
+          "event": "scripted_planner_step",
+          "purpose": "agent_step",
+          "time": "2026-12-26T13:53:19.616928+00:00"
+        },
+        {
+          "decision": "",
+          "event": "plan",
+          "tasks": [
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "alpha"
+            },
+            {
+              "depends_on": [],
+              "objective": "Read the permitted source.",
+              "task_id": "beta"
+            },
+            {
+              "depends_on": [
+                "alpha",
+                "beta"
+              ],
+              "objective": "Read the permitted source.",
+              "task_id": "verify"
+            }
+          ],
+          "time": "2026-12-26T13:53:19.616928+00:00"
+        },
+        {
+          "claims": [],
+          "event": "verified_claims",
+          "time": "2026-12-26T13:53:19.616928+00:00"
+        },
+        {
+          "event": "request_complete",
+          "facts": {},
+          "outcome": "success",
+          "time": "2026-12-26T13:53:19.616928+00:00"
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "Plan is scripted; no model planning, answer quality or live-model speedup is measured.",
+    "The only injected latency is an80millisecond delay inside each permitted read; actual local source reads and dependency scheduling execute.",
+    "Earlier real-model orchestration comparisons showed no observed overlap and remain unchanged."
+  ],
+  "model_calls_made": 0
+}

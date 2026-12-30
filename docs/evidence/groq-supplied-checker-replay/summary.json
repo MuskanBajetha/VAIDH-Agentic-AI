@@ -1,0 +1,21 @@
+{
+  "label": "Unchanged supplied checker replay of two saved development outputs; not two new agent trials",
+  "model_calls": 0,
+  "rows": [
+    {
+      "case": "C06",
+      "supplied_checker_passed": true,
+      "project_assessment_passed": true,
+      "decisions_agree": true,
+      "original_result_sha256": "405a842eff863210d9545c0e9c43e9a254eab4be94b8cc1e4d827509ee87e4a0"
+    },
+    {
+      "case": "C11",
+      "supplied_checker_passed": true,
+      "project_assessment_passed": true,
+      "decisions_agree": true,
+      "original_result_sha256": "8b3a33344c36404e97f1d5a7f62a9b1c33fcf3b72af271f0f249d6205ba4eeb0"
+    }
+  ],
+  "all_decisions_agree": true
+}

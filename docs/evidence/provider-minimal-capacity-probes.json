@@ -1,0 +1,43 @@
+{
+  "groq-gpt-oss-120b": {
+    "status": "ok",
+    "answer": "",
+    "usage": {
+      "queue_time": 0.276134762,
+      "prompt_tokens": 75,
+      "prompt_time": 0.001464137,
+      "completion_tokens": 16,
+      "completion_time": 0.0199205,
+      "total_tokens": 91,
+      "total_time": 0.021384637,
+      "completion_tokens_details": {
+        "reasoning_tokens": 8
+      }
+    },
+    "limits": {
+      "x-ratelimit-limit-requests": "100",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "15",
+      "x-ratelimit-remaining-tokens": "7909",
+      "x-ratelimit-reset-requests": "20h24m0s",
+      "x-ratelimit-reset-tokens": "682ms"
+    }
+  },
+  "google-flash-lite": {
+    "status": "ok",
+    "answer": "OK.",
+    "usage": {
+      "promptTokenCount": 4,
+      "candidatesTokenCount": 2,
+      "totalTokenCount": 6,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 4
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "limits": {}
+  }
+}

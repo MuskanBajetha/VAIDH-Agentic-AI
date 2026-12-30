@@ -1,0 +1,28 @@
+--- action-contracts-v18/llm.py
++++ research-stages-v19/llm.py
+@@ -50,7 +50,11 @@
+     return build_schema(available,read_only)
+ 
+ def strict_purpose_schema(purpose,available=None,read_only=False,payload=None):
+-    if purpose=='agent_step':return strict_agent_schema(available,read_only)
++    if purpose=='agent_step':
++        schema=strict_agent_schema(available,read_only)
++        if (payload or {}).get('required_research_step'):
++            choices=schema['properties']['step']['anyOf'];schema['properties']['step']['anyOf']=[v for v in choices if 'action' in v['properties']]
++        return schema
+     if purpose=='research_synthesis':
+         from .native_schema import final_schema,anchored_final_schema
+         observed=(payload or {}).get('observed_evidence',{})
+@@ -204,7 +208,11 @@
+                 observed=payload.get('observed_evidence',{})
+                 try:return decode_anchored_final(step,observed['quote_anchors'],read_only) if 'quote_anchors' in observed else decode_final(step,read_only)
+                 except NativeWireError as exc:raise ModelError(str(exc),repairable=True) from exc
+-            return decode_agent_step(step,strict=strict,available=payload.get('available_tools') if isinstance(payload,dict) else None,read_only=read_only) if purpose=='agent_step' else step
++            if purpose=='agent_step':
++                decoded=decode_agent_step(step,strict=strict,available=payload.get('available_tools') if isinstance(payload,dict) else None,read_only=read_only)
++                if payload.get('required_research_step') and not decoded.get('actions'):raise ModelError('Required research stage needs an observed tool action',repairable=True)
++                return decoded
++            return step
+         except (urllib.error.URLError, TimeoutError, KeyError, IndexError, OSError,ValueError) as exc:
+             # A generated-but-rejected 400 can have consumed provider tokens. Keep its reservation conservatively.
+             if not (isinstance(exc,urllib.error.HTTPError) and exc.code==400):pacer.finish(reservation)

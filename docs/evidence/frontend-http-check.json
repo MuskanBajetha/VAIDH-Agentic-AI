@@ -1,0 +1,45 @@
+{
+  "observed_at": "2026-12-26T04:17:10.101841+00:00",
+  "checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 2016,
+      "content_type": "text/html"
+    },
+    {
+      "path": "/style.css",
+      "status": 200,
+      "bytes": 10877,
+      "content_type": "text/css"
+    },
+    {
+      "path": "/app.js",
+      "status": 200,
+      "bytes": 24658,
+      "content_type": "application/javascript"
+    },
+    {
+      "path": "/api/bootstrap",
+      "status": 200,
+      "bytes": 12947,
+      "content_type": "application/json"
+    },
+    {
+      "path": "/api/results",
+      "status": 200,
+      "bytes": 38559,
+      "content_type": "application/json"
+    },
+    {
+      "path": "/api/story-status",
+      "status": 200,
+      "bytes": 12,
+      "content_type": "application/json"
+    }
+  ],
+  "visual_browser_verified": false,
+  "visual_limitation": "CUA kernel cannot start due to Windows sandbox helper failure",
+  "javascript_syntax": "node --check web/app.js passed",
+  "llm_calls_made": 0
+}

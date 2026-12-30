@@ -1,0 +1,29 @@
+--- google31-native-v17/tools.py
++++ action-contracts-v18/tools.py
+@@ -2,6 +2,7 @@
+ from .store import permitted, doc_key, doc_id, latest_documents, utc, fingerprint, identifier
+ from .corpus import Corpus, terms, units
+ from .fact_schema import canonical_fact
++from .action_contracts import GUIDANCE,validate_proposal,ContractError
+ 
+ class ToolError(RuntimeError): pass
+ class CommittedTimeout(RuntimeError): pass
+@@ -14,7 +15,7 @@
+  'read_memory':'Read permitted active memory. args: optional query.',
+  'write_memory':'Write or delete a sourced fact. args: key, value, sources [document_id:version or id], optional delete. Use canonical unscoped keys (e.g. responsible, format, hearing); matter scope is stored separately. For format keep the complete style and document type. Unrelated facts remain.',
+  'list_tasks':'Inspect actual saved tasks, calendar, and pending proposals. No args.',
+- 'prepare_action':'Prepare sandbox action, NOT execution. args: intent_id, payload (dict), sources (list of IDs/versions), optional action_id. For existing exact approval use approval_id.',
++ 'prepare_action':'Prepare sandbox action, NOT execution. args: intent_id, payload (dict), sources (list of IDs/versions), optional action_id. For existing exact approval use approval_id. '+GUIDANCE,
+  'apply_action':'Execute exact current trusted approval only. args: approval_id. Never infer approval, invent IDs, or pass a changed payload.',
+  'search_court':'Search public judgments. args: query, profile (plain or metadata), top_k, mode auto/lexical/vector.',
+  'read_court':'Read exact court passage. args: document_id, version, start, end.',
+@@ -146,6 +147,9 @@
+                 approval=self._find_approval(approval_id); current,sources=current_approval(s,approval)
+                 if not current: return {'status':'needs_approval','reason':'Source superseded; fresh exact approval required'}
+                 payload=approval.get('payload',approval); action_id=approval.get('action_id',action_id)
++            if not approval_id:
++                try:validate_proposal(payload)
++                except ContractError as exc:raise ToolError(str(exc)) from exc
+             if not sources: raise ToolError('Proposal requires source provenance')
+             current={doc_key(d) for d in latest_documents(s['documents'])}
+             if not set(sources).issubset(current): raise ToolError('Proposal source is not current')

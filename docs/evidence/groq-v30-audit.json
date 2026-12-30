@@ -1,0 +1,161 @@
+{
+  "observed_at": "2026-12-27T02:46:00.200509+00:00",
+  "candidate": "candidate-groq-routing-v30",
+  "runs": [
+    {
+      "run": "results\\resume-validation\\C06",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "R1",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "R3",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 2,
+          "source_id": "R2",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 4055,
+          "output_tokens": 466
+        }
+      ]
+    },
+    {
+      "run": "results\\resume-validation\\C10",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3800,
+          "output_tokens": 213
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3854,
+          "output_tokens": 267
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3962,
+          "output_tokens": 357
+        }
+      ]
+    },
+    {
+      "run": "results\\resume-validation\\C11",
+      "outcome": "failed",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3763,
+          "output_tokens": 664
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3952,
+          "output_tokens": 544
+        }
+      ]
+    },
+    {
+      "run": "results\\resume-validation\\S03",
+      "outcome": "failed",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 413",
+          "input_tokens": null,
+          "output_tokens": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "runs": 4,
+    "all_databases_ok": true,
+    "all_exports_match": true,
+    "duplicate_ledger_ids": 0,
+    "claims": 4,
+    "exact_claims": 4
+  },
+  "limitations": [
+    "Exact source spans do not establish claim support or legal accuracy.",
+    "Structural receipt matching does not establish complete task success.",
+    "Includes infrastructure-blocked attempts; usage may be missing for provider errors.",
+    "No original result, assessment, score or state was modified."
+  ]
+}

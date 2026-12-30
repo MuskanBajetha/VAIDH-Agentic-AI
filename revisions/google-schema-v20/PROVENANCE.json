@@ -1,0 +1,22 @@
+{
+  "base": "research-stages-v19",
+  "offline_tests": 172,
+  "live_status": "synthetic_schema_probe_and_R02_source_review_completed",
+  "hashes": {
+    "action_contracts.py": "63a33a5815d322b0209e4e32cd55260e39e417141007078eecb217cb9e79323f",
+    "agent.py": "2b2109f0ff2332eb3aa3559fb913f922456fc6a0e7de4086fc936a9d19338dab",
+    "batch.py": "5434b9de2f9110c6514483e41864653d8a37ae5869a1c4224dc5dc65afe732f9",
+    "config.py": "1ca00269cca20c020267405eedf922e4f6ab60eb475c88e3db40ff65b27552e6",
+    "corpus.py": "1c365d51dd52ecac015c453c969a111025a97c3bec2bd7e812dd731816552c99",
+    "llm.py": "5c96cc26057150a15e8fee5dc6002fa8601922cdd83cace76ed4d8a5d174f6d7",
+    "native_schema.py": "dccb57a9e6b07b4f14e663c5135644a89eefdb086c59b77d72e6775a853f8114",
+    "rate_limit.py": "c7be802501e7983de854864720b840241129ce88578fe20287464dbae5220976",
+    "research_stages.py": "1675584bf1701a1dbb88013d177802930def12469e117fd6395d2d2cf8d72122",
+    "research_synthesis.py": "f25646cbe309e2950accda3646da5edc0df51da481c82ab5600eb7165fe3f349",
+    "runner.py": "b2fe383970337bb04a81534425fe20f47264a501e2304e4014499fff7a12275d",
+    "run_all.py": "239ad68a5de462c6668a300c993db26e804a48aea4eb03d742f810e4fa23ab2e",
+    "tools.py": "ab961fccddb974b33ef13edee7b4b8997f07d18b1af2cf35e5edddf84b672bdd"
+  },
+  "original_v1_v2_and_v17_results_modified": false,
+  "uses_case_answers_in_agent_logic": false
+}

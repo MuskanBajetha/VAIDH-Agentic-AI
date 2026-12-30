@@ -1,0 +1,19 @@
+--- transport-v2/batch.py
++++ integrated-v7/batch.py
+@@ -21,14 +21,14 @@
+ 
+ def provider_issue(detail,artifact=None):
+     low=str(detail).lower();delay=retry_delay(str(detail))
+-    if ('rate_limit' in low or '429' in low or 'rate limit' in low) and any(x in low for x in ('requests per day','tokens per day','(rpd)','(tpd)')):
++    if ('rate_limit' in low or '429' in low or 'rate limit' in low) and any(x in low for x in ('requests per day','tokens per day','(rpd)','(tpd)','free-models-per-day','free_model_daily_requests','daily free request')):
+         return ProviderPause('daily_quota',str(detail),max(60,delay+5) if delay is not None else 3600,artifact)
+     if 'http 429' in low or 'rate_limit_exceeded' in low or 'rate limit reached' in low:
+         limit=re.search(r'limit\s+([\d,]+)',low);requested=re.search(r'requested\s+([\d,]+)',low)
+         if limit and requested and int(requested.group(1).replace(',',''))>int(limit.group(1).replace(',','')):return ProviderPause('configuration',str(detail),0,artifact)
+         return ProviderPause('rate_limit',str(detail),max(5,delay+5) if delay is not None else 65,artifact)
+     if any(x in low for x in ('http 500','http 502','http 503','http 504','unavailable |','high demand','network/transport failure','urlerror','timeout error','timeouterror')):return ProviderPause('transient',str(detail),max(30,delay or 0),artifact)
+-    if any(x in low for x in ('http 401','http 402','http 403','http 404','model_not_found','missing groq_api_key','missing google_api_key','missing hf_token')):return ProviderPause('configuration',str(detail),0,artifact)
++    if any(x in low for x in ('http 401','http 402','http 403','http 404','model_not_found','missing groq_api_key','missing google_api_key','missing hf_token','missing openrouter_api_key')):return ProviderPause('configuration',str(detail),0,artifact)
+     return None
+ 
+ def result_issue(result):

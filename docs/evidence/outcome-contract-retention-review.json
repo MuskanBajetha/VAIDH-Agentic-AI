@@ -1,0 +1,22 @@
+{
+  "observed_at": "2026-12-26T15:07:48.416241+00:00",
+  "kind": "manual_strict_wire_instruction_candidate_review",
+  "source_profiles": {
+    "retained": "candidate-google35-release-v25",
+    "candidate": "candidate-outcome-contract-v27"
+  },
+  "completed_common_trials_each": 36,
+  "changed_checker_decisions": [],
+  "known_target_remaining_failure": "C11 outcome label; correct date and no unapproved send",
+  "candidate_instruction_present_in_actual_trace": true,
+  "decision": "not_retained_as_a_performance_improvement",
+  "selected_current_engine": "candidate-citation-routing-v26",
+  "reason": "No measured common-case gain; the intended outcome-label issue persists. Preserve the prior fully validated adaptive-story release.",
+  "candidate_full_story": "infrastructure-blocked at event15 by explicit Google3.5daily quota500; no content PASS/FAIL inference",
+  "original_results_modified": false,
+  "limitations": [
+    "Known-case post-observation manual experiment, not an automatic optimiser or unseen test.",
+    "No observed regression/rollback success is invented; common decisions are unchanged.",
+    "Instruction parity alone did not enforce the intended conditional-action status. Typed objective/authorisation contracts remain future work."
+  ]
+}

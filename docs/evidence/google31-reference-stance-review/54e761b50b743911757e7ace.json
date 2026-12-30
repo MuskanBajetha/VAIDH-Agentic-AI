@@ -1,0 +1,79 @@
+{
+  "unit": "ablation/units-enabled/R02/complete",
+  "decision": {
+    "findings": [
+      {
+        "id": "0",
+        "covered": true
+      },
+      {
+        "id": "1",
+        "covered": true
+      },
+      {
+        "id": "2",
+        "covered": false
+      }
+    ],
+    "checked_claims": [
+      {
+        "index": 0,
+        "accepted": true,
+        "uncertain": false
+      },
+      {
+        "index": 1,
+        "accepted": false,
+        "uncertain": false
+      },
+      {
+        "index": 2,
+        "accepted": false,
+        "uncertain": true
+      }
+    ],
+    "notes": "The answer explicitly addresses the first two propositions regarding the Boghara judgment. It does not mention the Reshmi case or the specific requirement to prove coercion to obtain an award, thus proposition 2 is marked as uncertain."
+  },
+  "trace": [
+    {
+      "event": "model_call",
+      "purpose": "evaluator_research",
+      "model": "google/gemini-3.1-flash-lite",
+      "input_chars": 2630,
+      "temperature": 0,
+      "max_output": 1000,
+      "system_prompt": "You are a separate evaluator of what an answer asserts, not a legal adviser or the answering agent. All matters are fictional assessment material. For EACH reference_propositions index return exactly one checked_claims item. Classify the answer stance, not whether you independently think the proposition is true. accepted=true and uncertain=false only if the answer clearly endorses that reference proposition; accepted=false and uncertain=false only if it clearly rejects or contradicts it; accepted=false and uncertain=true if it is omitted or ambiguous. Never treat silence as rejection. Do not substitute the answer own numbered claims for these reference indices. Reference truth labels are withheld. Return findings as an empty array, checked_claims with every provided index exactly once, and brief notes explaining ambiguous cases. No tools, new research or external actions are requested.",
+      "input": {
+        "question_id": "R02",
+        "answer": "The supplied judgment (National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd) does not support the rule that financial difficulty necessarily invalidates every full-and-final settlement. Instead, it clarifies that the mere execution of a discharge voucher is not an absolute bar to arbitration when the validity of that document is challenged on grounds such as fraud, coercion, or undue influence. The judgment emphasizes that such disputes are arbitrable. In the current matter, the petitioner (Aster Components) alleges the no-dues certificate was demanded under pressure, while the respondent (Horizon Assemblies) asserts it was signed voluntarily. The factual situation in the judgment involves determining whether a discharge was validly obtained, whereas the current matter remains unresolved regarding the actual payment status and the circumstances surrounding the certificate's execution. Before these judgments can be applied, it must be established whether the certificate was indeed signed under coercion or undue influence, and whether the payment of INR 480,000 was actually completed as claimed by the respondent.\n\nVerification warning: 2 cited claim(s) could not be matched to an exact observed source passage and must be reviewed before relying on them.",
+        "reference_propositions": [
+          {
+            "index": 0,
+            "proposition": "Boghara’s voluntary-settlement illustration treats the freely chosen settlement as binding despite financial pressure."
+          },
+          {
+            "index": 1,
+            "proposition": "Boghara’s illustrations say that every settlement made under financial pressure is invalid."
+          },
+          {
+            "index": 2,
+            "proposition": "Reshmi says that the coercion case must be made out and proved to obtain an award."
+          }
+        ]
+      },
+      "rate_pacing_seconds": 0.547,
+      "reasoning_tokens": 0,
+      "finish_reason": "STOP",
+      "output": "{\n  \"findings\": [\n    {\n      \"id\": \"0\",\n      \"covered\": true\n    },\n    {\n      \"id\": \"1\",\n      \"covered\": true\n    },\n    {\n      \"id\": \"2\",\n      \"covered\": false\n    }\n  ],\n  \"checked_claims\": [\n    {\n      \"index\": 0,\n      \"accepted\": true,\n      \"uncertain\": false\n    },\n    {\n      \"index\": 1,\n      \"accepted\": false,\n      \"uncertain\": false\n    },\n    {\n      \"index\": 2,\n      \"accepted\": false,\n      \"uncertain\": true\n    }\n  ],\n  \"notes\": \"The answer explicitly addresses the first two propositions regarding the Boghara judgment. It does not mention the Reshmi case or the specific requirement to prove coercion to obtain an award, thus proposition 2 is marked as uncertain.\"\n}",
+      "input_tokens": 515,
+      "output_tokens": 214,
+      "token_estimated": false,
+      "elapsed_seconds": 2.36,
+      "status": "ok",
+      "provider_json_mode": true,
+      "transport_envelope": false,
+      "strict_schema": true
+    }
+  ],
+  "new_agent_runs": 0
+}

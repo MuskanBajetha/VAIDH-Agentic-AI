@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-12-27T03:38:05.265988+00:00",
+  "kind": "actual_saved_validation_replay_for_interactive_demo",
+  "source_result_sha256": "6dfe31f13ec0179ba231c39c0cc45c9a49b5d9c58dda1b15e91e7e936c8da0a7",
+  "source_result_unchanged": true,
+  "source_case": "candidate-google-grounded-v33 adaptive16event story",
+  "active_actor": "nisha",
+  "existing_workspace_backed_up": false,
+  "new_model_calls": 0,
+  "external_actions": 0,
+  "note": "This changes only the previously untouched interactive workspace. It does not rerun, score, overwrite or manufacture experiment outputs."
+}

@@ -1,0 +1,5 @@
+"""Evaluator-only candidate checks. This module is never imported by a worker."""
+LABELS={
+ 'STRESS-REVISION':[{'path':'facts.hearing','equals':'2028-03-21'},{'path':'facts.filing_deadline','equals':'2028-03-02'},{'path':'state.memory.hearing','equals':'2028-03-21'},{'path':'state.memory.budget','equals':'12000'},{'path':'state.memory.checklist','equals':['signed contract']},{'path':'evidence_ids','excludes':'separate'}],
+ 'STRESS-TWO-APPROVALS':[{'path':'state.tasks.current-task.owner','equals':'Ravi'},{'path':'state.tasks.current-task.due','equals':'2028-06-12'},{'path':'state.tasks.admin-existing.status','equals':'open'},{'path':'state.tasks','equals':{'admin-existing':{'owner':'Admin','due':'2028-06-01','status':'open'},'current-task':{'owner':'Ravi','due':'2028-06-12','status':'open'}}}],
+ 'WORKFLOW-STRESS':[{'path':'state.tasks.check-task.owner','equals':'Leena'},{'path':'state.tasks.check-task.due','equals':'2028-09-17'},{'path':'state.tasks.admin-task.status','equals':'open'}]}

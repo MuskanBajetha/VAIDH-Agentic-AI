@@ -1,0 +1,22 @@
+{
+  "observed_at": "2026-12-27T03:54:24.969129+00:00",
+  "model": "groq/openai/gpt-oss-120b",
+  "batch": "groq-proposed-v35",
+  "status": "paused",
+  "planned": 18,
+  "completed": 4,
+  "passed": 3,
+  "failed": 1,
+  "unscored_or_not_run": 14,
+  "pending_unit": "common/proposed/C05/1",
+  "blocker": {
+    "started_at": 1798343041.9572685,
+    "status": "infrastructure_blocked",
+    "kind": "daily_quota",
+    "detail": "Model request failed (HTTP 429): rate_limit_exceeded | tokens | Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01map15d62e2xr1qzjwm33wqcn` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197520, Requested 4488. Please try again in 14m27.456s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",
+    "artifact": "D:\\VAIDH_Agentic_AI_Assignment\\.runtime\\candidate-groq-layout-v35\\results\\common\\proposed-C05-t1-20261227-091401-d113cd",
+    "finished_at": 1798343161.6437361
+  },
+  "retry_at": 1798344034.0997362,
+  "note": "Actual200000token daily bucket reached. Retry hint is enough refill for the next requested call, not a guaranteed full daily reset. Completed C03 FAIL stays FAIL. No account rotation or new credential request is needed for the working primary Google profile."
+}

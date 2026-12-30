@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "endpoint": "nvidia",
+      "status": "provider_blocked",
+      "http_status": 429,
+      "checks_passed": null,
+      "checks_total": null,
+      "passed": false,
+      "elapsed_seconds": 0.469,
+      "error": "429 | Rate limit exceeded: free-models-per-day. Add 10 credits to unlock 1000 free model requests per day: https://openrouter.ai/settings/credits?utm_source=api&utm_campaign=free_daily_limit",
+      "provider_detail": "",
+      "finish_reason": null,
+      "usage": null
+    }
+  ],
+  "limitations": [
+    "One synthetic case per model, not a legal-quality benchmark or proof of global best model.",
+    "No assignment reference answers, private data or original scores were modified.",
+    "Endpoint pinning and price caps were used; no paid fallback."
+  ]
+}

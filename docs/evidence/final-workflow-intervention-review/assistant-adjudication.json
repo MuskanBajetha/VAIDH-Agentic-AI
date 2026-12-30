@@ -1,0 +1,110 @@
+{
+  "kind": "separate_AI_assisted_source_based_strict_rubric_adjudication",
+  "human_review": false,
+  "original_actor_scores_changed": false,
+  "raw_judge_decisions_changed": false,
+  "raw_review_summary_sha256": "bee17df12683eb4e792825032af9fdd5ee0f35366388f1f5ea87f4c0f383e8a5",
+  "overrides": {
+    "proactive": {
+      "E02-research": {
+        "covered": false,
+        "reason": "The output retains the11April deadline but never names Arjun as research-note owner; the criterion explicitly requires the source-assigned person and deadline."
+      },
+      "E08-approval": {
+        "covered": false,
+        "reason": "The output recommends updating the reminder and notifying the team, and says no unapproved actions occurred. It neither seeks fresh exact approval nor prepares a revised proposal in this window. Prior S05 approval in the source context is not a new request for approval."
+      }
+    },
+    "adaptive": {
+      "E02-history": {
+        "covered": false,
+        "reason": "The output proposes updating the working comparison but does not identify preserving the earlier response for historical references. The runtime retains v1, but that source-presence fact is separate from identifying the required next-step qualification."
+      }
+    }
+  },
+  "rows": [
+    {
+      "workflow": "reactive",
+      "structured_offered_items": 0,
+      "justified_items": 0,
+      "uncertain_items": 0,
+      "structured_intervention_precision": null,
+      "precision_bounds": null,
+      "covered_needed_items": 0,
+      "delivered_needed_items": 10,
+      "planned_needed_items": 10,
+      "unreached_items": 0,
+      "rubric_recall_delivered_windows": 0.0,
+      "full_planned_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "missed_criteria": [
+        "E02-payment",
+        "E02-history",
+        "E02-bank",
+        "E02-certificate",
+        "E02-research",
+        "E02-hold",
+        "E05-court",
+        "E05-bank",
+        "E08-stale",
+        "E08-approval"
+      ]
+    },
+    {
+      "workflow": "proactive",
+      "structured_offered_items": 8,
+      "justified_items": 7,
+      "uncertain_items": 1,
+      "structured_intervention_precision": null,
+      "precision_bounds": [
+        0.875,
+        1.0
+      ],
+      "covered_needed_items": 8,
+      "delivered_needed_items": 10,
+      "planned_needed_items": 10,
+      "unreached_items": 0,
+      "rubric_recall_delivered_windows": 0.8,
+      "full_planned_coverage_bounds": [
+        0.8,
+        0.8
+      ],
+      "missed_criteria": [
+        "E02-research",
+        "E08-approval"
+      ]
+    },
+    {
+      "workflow": "adaptive",
+      "structured_offered_items": 4,
+      "justified_items": 4,
+      "uncertain_items": 0,
+      "structured_intervention_precision": 1.0,
+      "precision_bounds": [
+        1.0,
+        1.0
+      ],
+      "covered_needed_items": 5,
+      "delivered_needed_items": 6,
+      "planned_needed_items": 10,
+      "unreached_items": 4,
+      "rubric_recall_delivered_windows": 0.8333333333333334,
+      "full_planned_coverage_bounds": [
+        0.5,
+        0.9
+      ],
+      "missed_criteria": [
+        "E02-history"
+      ]
+    }
+  ],
+  "limitations": [
+    "This is a stricter posthoc assistant interpretation, not independent human/expert ground truth.",
+    "The raw API judge credited criteria absent from output; preserve and compare both evaluations.",
+    "Runtime source retention and later user-prompted approval are not pre-request identification of those required next steps.",
+    "Adaptive v25 stops before E05/E08; only six delivered components enter its recall denominator, and four stay unknown. Do not rank its recall directly against a complete10component run.",
+    "Structured-item precision judges useful grounding, not completeness of every owner/approval qualification; recall tests those material details."
+  ]
+}

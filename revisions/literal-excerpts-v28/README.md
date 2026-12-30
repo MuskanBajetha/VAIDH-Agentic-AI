@@ -1,0 +1,2 @@
+# Literal excerpts v28
+Isolated development from v26, pinned Groq GPT-OSS120B. Two declared changes: literal trailing-ellipsis repair only for a unique original source substring; explicit conditional-action completion instruction. Original model quote and repair trace retained; no missing text reconstructed and no unsupported claim promoted to supported. All prior scores remain untouched. New provider results are separate.

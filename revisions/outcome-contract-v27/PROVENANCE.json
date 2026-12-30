@@ -1,0 +1,17 @@
+{
+  "parent": "citation-routing-v26",
+  "fingerprint": "40db37f79c3c2486eaca07b1046ff972a2c579e43e1bad0d13d6603b450b829d",
+  "provider": "google",
+  "model": "gemini-3.5-flash-lite",
+  "offline_tests": 191,
+  "change": "generic strict-wire blocked-action outcome instruction restored; no outcome post-processing",
+  "case_ids_or_expected_values_added": false,
+  "live_status": "common36complete; adaptive story daily-quota blocked at15",
+  "common": {
+    "proposed": "17/18",
+    "baseline": "9/18",
+    "decision_vector_unchanged_from_v25": true
+  },
+  "retained": false,
+  "reason": "No measured common-case improvement; intended C11label issue persists"
+}

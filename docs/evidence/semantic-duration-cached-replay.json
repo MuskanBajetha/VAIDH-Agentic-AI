@@ -1,0 +1,21 @@
+{
+  "label": "cached output normalization/checker replay; not a new real-model trial",
+  "model_calls": 0,
+  "source_sha256": "299de525d749d99bed174392097d1a9f734bc2f5b678c14221c6c7d9817b56ac",
+  "original_passed": false,
+  "original_facts": {
+    "exception_notice_period": 3,
+    "notice_days": 14
+  },
+  "replayed_facts": {
+    "exception_days": 3,
+    "notice_days": 14
+  },
+  "cached_checker_passed": true,
+  "original_result_and_assessment_modified": false,
+  "source_identity_preserved": true,
+  "limitations": [
+    "Tests captured model-supplied values and existing semantic field contract, not new agent reliability.",
+    "Original v30 FAIL remains FAIL; this cached pass is not added to benchmark totals."
+  ]
+}

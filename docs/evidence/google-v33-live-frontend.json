@@ -1,0 +1,39 @@
+{
+  "observed_at": "2026-12-27T03:55:19.151651+00:00",
+  "label": "Actual frontend request with real Google inference, separate from the frozen benchmark",
+  "provider": "google",
+  "model": "gemini-3.5-flash-lite",
+  "http_status": 200,
+  "goal": "List the current saved calendar entries with their owner and date. Do not create, update, or send anything.",
+  "elapsed_seconds": 8.5,
+  "result": {
+    "outcome": "success",
+    "answer": "The current saved calendar entries are:\n1. Internal file-management training (Event ID: CAL-TRAINING-01) - Owner: dev, Date/Time: 2026-04-16T16:00:00+05:30.\n2. Hearing preparation \u2014 Aster Components (Event ID: hearing-reminder-02) - Owner: nisha, Hearing Date/Time: 2026-04-23T11:00:00+05:30 (Reminder set for 2026-04-22T10:00:00+05:30).",
+    "evidence_ids": [],
+    "rejected_evidence_ids": [],
+    "claims": [],
+    "clarification_questions": [],
+    "next_steps": [],
+    "facts": {
+      "calendar_entries": [
+        "CAL-TRAINING-01",
+        "hearing-reminder-02"
+      ]
+    },
+    "plan": [
+      {
+        "task_id": "list_calendar_entries",
+        "objective": "List current saved calendar entries with their owner and date.",
+        "depends_on": [],
+        "tool": "list_tasks"
+      }
+    ],
+    "evidence_references": {
+      "evidence_ids": [],
+      "rejected_evidence_ids": []
+    }
+  },
+  "changed_effect_fields": [],
+  "effect_state_unchanged": true,
+  "human_review": false
+}

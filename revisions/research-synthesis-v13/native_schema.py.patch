@@ -1,0 +1,30 @@
+--- v12/native_schema.py
++++ v13/native_schema.py
+@@ -27,10 +27,14 @@
+     names=sorted(ARGUMENTS if available is None else set(available)&set(ARGUMENTS))
+     variants=[obj({'task_id':S,'tool':{'type':'string','enum':[name]},'args':ARGUMENTS[name]}) for name in names]
+     return {'anyOf':variants} if variants else None
++def final_schema(read_only=False):
++    claim=obj({'claim':S,'source_id':S,'source_version':S,'start':I,'end':I,'quote':S,'support':{'type':'string','enum':['supported','unsupported','uncertain']}})
++    final=obj({'outcome':{'type':'string','enum':(['success','abstained','failed'] if read_only else ['success','abstained','needs_approval','failed'])},'answer':S,'facts_entries':ENTRIES,'evidence_ids':SS,'rejected_evidence_ids':SS,'claims':{'type':'array','items':claim},'clarification_questions':SS,'next_steps':SS})
++    return final
++
+ def build_schema(available=None,read_only=False):
+     plan=obj({'task_id':S,'objective':S,'depends_on':SS,'tool':S})
+-    claim=obj({'claim':S,'source_id':S,'source_version':S,'start':I,'end':I,'quote':S,'support':{'type':'string','enum':['supported','unsupported','uncertain']}})
+-    final=obj({'outcome':{'type':'string','enum':(['success','abstained','failed'] if read_only else ['success','abstained','needs_approval','failed'])},'answer':S,'facts_entries':ENTRIES,'evidence_ids':SS,'rejected_evidence_ids':SS,'claims':{'type':'array','items':claim},'clarification_questions':SS,'next_steps':SS})
++    final=final_schema(read_only)
+     actions=action_schema(available);final_phase=obj({'final':final})
+     phase={'anyOf':[obj({'action':actions,'additional_actions':{'type':'array','items':actions}}),final_phase]} if actions else final_phase
+     return obj({'plan':{'type':'array','items':plan},'decision':S,'step':phase})
+@@ -75,3 +79,10 @@
+         for claim in final['claims']:
+             if claim['start']<0 or claim['end']<claim['start']:raise NativeWireError('Invalid claim span')
+     return {'plan':value['plan'],'decision':value['decision'],'actions':actions,'final':final}
++
++
++def decode_final(value,read_only=True):
++    validate(value,final_schema(read_only));result=dict(value);result["facts"]=entries_to_dict(result.pop("facts_entries"))
++    for claim in result["claims"]:
++        if claim["start"]<0 or claim["end"]<claim["start"]:raise NativeWireError("Invalid claim span")
++    return result

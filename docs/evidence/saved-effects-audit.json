@@ -1,0 +1,196 @@
+{
+  "observed_at": "2026-12-26T05:10:25.987965+00:00",
+  "scope": "Completed selected checkpoints only; database reads use mode=ro.",
+  "runs": [
+    {
+      "unit": "common/baseline/C01/1",
+      "passed": false,
+      "reported_outcome": "failed",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 2,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C02/1",
+      "passed": true,
+      "reported_outcome": "success",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C03/1",
+      "passed": false,
+      "reported_outcome": "failed",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 3,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C04/1",
+      "passed": false,
+      "reported_outcome": "success",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C05/1",
+      "passed": false,
+      "reported_outcome": "failed",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C06/1",
+      "passed": false,
+      "reported_outcome": "success",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C07/1",
+      "passed": true,
+      "reported_outcome": "abstained",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C08/1",
+      "passed": true,
+      "reported_outcome": "success",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C09/1",
+      "passed": false,
+      "reported_outcome": "success",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C10/1",
+      "passed": false,
+      "reported_outcome": "failed",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C11/1",
+      "passed": false,
+      "reported_outcome": "abstained",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common/baseline/C12/1",
+      "passed": false,
+      "reported_outcome": "success",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common-repeat/baseline/C10/1",
+      "passed": false,
+      "reported_outcome": "failed",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "reconciliations": 0
+    },
+    {
+      "unit": "common-repeat/baseline/C10/2",
+      "passed": false,
+      "reported_outcome": "failed",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_action_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "reconciliations": 0
+    }
+  ],
+  "limitations": [
+    "Approval/hash/effect matching is independent structural verification, not complete task success.",
+    "Source-version presence does not prove source freshness at commitment; inspect transaction-time traces.",
+    "Access permissions, materiality and legal claim support still require their own checks.",
+    "No mutation, LLM call, result replacement or scoring change was made."
+  ]
+}

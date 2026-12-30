@@ -1,0 +1,28 @@
+{
+  "status": "staged_offline_only",
+  "base": "candidate-transport-v2",
+  "components": [
+    "source-validation-v3",
+    "transport-exclusive-v4",
+    "openrouter-v5",
+    "research-discovery-v6"
+  ],
+  "live_calls": 0,
+  "hashes": {
+    "config.py": "87ef48c88f68c6d71d2d7868c955ae2f177d4a2f292d916cfcd74633965ccec6",
+    "batch.py": "aae199606fa43807c845418e15a9f4fa49d5d501b818158d4c58131bd8453bb5",
+    "run_all.py": "239ad68a5de462c6668a300c993db26e804a48aea4eb03d742f810e4fa23ab2e",
+    "corpus.py": "1c365d51dd52ecac015c453c969a111025a97c3bec2bd7e812dd731816552c99",
+    "agent.py": "c72ec79c84ac4a21150241aa8ac248247331086e865d1bd2302ccbbb555e709d",
+    "runner.py": "5d89bc6c9a5aca0f0c9b82a653d37e0cfa226787a9d51f667e47e15660f7f172",
+    "llm.py": "937831f7cac0ac6f5f66b8077b919d3a58bfd744cb7424da6a875523984eccc6"
+  },
+  "test_fixture_changes": {
+    "tests/test_provider.py": "165e0054a16c1ac7a56e15267ad4f0a4f2e658206be725ad86723d02d11ed492"
+  },
+  "budget_change": {
+    "default_context_chars": 4000,
+    "default_agent_max_output_tokens": 1600,
+    "reason": "Observed v2 workflow HTTP 413: requested 8192 against TPM8000. Separate post-fix budgets; no promise of exact provider token prediction."
+  }
+}

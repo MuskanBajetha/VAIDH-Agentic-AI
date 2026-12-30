@@ -1,0 +1,40 @@
+{
+  "observed_at": "2026-12-27T04:33:16.293578+00:00",
+  "candidate": "candidate-groq-person-v37",
+  "change": "Responsible-person memory removes only a leading professional role before an explicit name. Other slots, role-only values and organisation-like strings remain literal; permission checks unchanged.",
+  "offline_tests_passed": 231,
+  "live_focused_check": {
+    "status": "complete",
+    "groups": {
+      "common-proposed": "complete"
+    },
+    "completed_units": 1,
+    "tracked_units": 1,
+    "completed_evaluated_runs": 1,
+    "passed": 1,
+    "failed": 0,
+    "identity": {
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "fingerprint": "135d0ae6f88d43df55033308a18557e6ea2987722155897a6fbaafb59f01e7ec",
+      "context_chars": 1000,
+      "output_cap": 2048,
+      "worker_timeout_seconds": 420,
+      "orchestrator_sha256": "92da02710ad35071705c31ec9dd0576cadaec9edf8a815a55850404612be4c06",
+      "approaches": [
+        "proposed"
+      ],
+      "planned_units": 1,
+      "repair_gate": "C03 first; stop after its completed failure if the ingestion repair does not pass",
+      "label": "known-case proposed-only development, no current Groq baseline or unseen claim"
+    },
+    "run_paths": [
+      "D:\\VAIDH_Agentic_AI_Assignment\\.runtime\\candidate-groq-person-v37\\results\\common\\proposed-C03-t1-20261227-100233-722fa6\\result.json"
+    ]
+  },
+  "prior_failures_preserved": true,
+  "full_benchmark_rerun": false,
+  "google_primary_unchanged": true,
+  "launcher": "run_groq.ps1 selects v37 on its next launch; already-running v35 UI is not hot-updated",
+  "package": "Existing ZIP predates this repair; repair source and evidence are in workspace."
+}

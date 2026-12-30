@@ -1,0 +1,62 @@
+--- transport-v2/llm.py
++++ openrouter-v5/llm.py
+@@ -1,4 +1,4 @@
+-import json, re, time, urllib.request, urllib.error
++import json, os, re, time, urllib.request, urllib.error
+ from .config import settings
+ 
+ class ModelError(RuntimeError):
+@@ -20,7 +20,7 @@
+         detail='Non-JSON HTTP error (possibly gateway/proxy/CDN); check provider access and network.'
+         if 'cloudflare' in locals().get('raw','').lower(): detail='Non-JSON Cloudflare gateway response; check provider access and network.'
+     if secret: detail=detail.replace(secret,'[REDACTED]')
+-    detail=re.sub(r'(?i)\b(?:gsk_|hf_|AIza)[A-Za-z0-9_\-]{8,}','[REDACTED]',detail)
++    detail=re.sub(r'(?i)\b(?:sk-or-v1-|gsk_|hf_|AIza)[A-Za-z0-9_\-]{8,}','[REDACTED]',detail)
+     detail=re.sub(r'(?i)Bearer\s+[A-Za-z0-9._\-]+','Bearer [REDACTED]',detail)
+     return ' '.join(detail.split())[:600] or 'No provider error detail was returned.'
+ 
+@@ -112,7 +112,7 @@
+ class LLM:
+     def __init__(self, log, temperature=0.1, max_output=3200, provider=None, model=None):
+         self.settings = settings(provider,model); self.log = log
+-        self.temperature = temperature; self.max_output = max_output; self.json_mode=True;self.envelope_mode=False;self.strict_mode=self.settings['provider']=='groq' and self.settings['model'] in ('openai/gpt-oss-20b','openai/gpt-oss-120b')
++        self.temperature = temperature; self.max_output = max_output; self.json_mode=True;self.envelope_mode=False;self.strict_mode=(self.settings['provider']=='groq' and self.settings['model'] in ('openai/gpt-oss-20b','openai/gpt-oss-120b')) or self.settings['provider']=='openrouter'
+     @property
+     def ready(self): return bool(self.settings['key'])
+     @property
+@@ -139,7 +139,11 @@
+                 body={'systemInstruction':{'parts':[{'text':system}]},'contents':[{'parts':[{'text':prompt}]}],
+                     'generationConfig':{'temperature':self.temperature,'maxOutputTokens':self.max_output,'responseMimeType':'application/json'}}
+             else:
+-                url='https://api.groq.com/openai/v1/chat/completions' if cfg['provider']=='groq' else 'https://router.huggingface.co/v1/chat/completions'
++                endpoints={'groq':'https://api.groq.com/openai/v1/chat/completions','huggingface':'https://router.huggingface.co/v1/chat/completions','openrouter':'https://openrouter.ai/api/v1/chat/completions'}
++                if cfg['provider'] not in endpoints:raise ModelError('Unsupported chat provider')
++                if cfg['provider']=='openrouter' and cfg['model']!='openai/gpt-oss-120b:free':
++                    raise ModelError('This staged fallback is restricted to openai/gpt-oss-120b:free; select a separate reviewed revision for another model.')
++                url=endpoints[cfg['provider']]
+                 headers={'Authorization':'Bearer '+cfg['key'],'Content-Type':'application/json'}
+                 body={'model':cfg['model'],'messages':[{'role':'system','content':system},{'role':'user','content':prompt}],
+                       'temperature':self.temperature,'max_tokens':self.max_output}
+@@ -155,6 +159,13 @@
+                         body.pop('response_format',None)
+                         body['tools']=[{'type':'function','function':{'name':'submit_agent_step','description':'Submit ONE agent step using the direct plan, decision, actions and final fields. Local action names are descriptors; do not invoke other functions.','parameters':{'type':'object','properties':{'plan':{'type':'array','items':{'type':'object'}},'decision':{'type':'string'},'actions':{'type':'array','items':{'type':'object'}},'final':{'description':'Final result object, or null when action descriptors are present.','anyOf':[{'type':'object'},{'type':'null'}]}}}}}]
+                         body['tool_choice']={'type':'function','function':{'name':'submit_agent_step'}}
++                if cfg['provider']=='openrouter':
++                    body['provider']={'require_parameters':True,'allow_fallbacks':False,'max_price':{'prompt':0,'completion':0,'request':0}}
++                    endpoint=os.getenv('OPENROUTER_PROVIDER','').strip()
++                    if endpoint:body['provider']['only']=[endpoint]
++                    body['reasoning']={'effort':'low','exclude':True}
++                    if strict:body['response_format']={'type':'json_schema','json_schema':{'name':'legal_'+purpose,'strict':True,'schema':schema}}
++                    elif self.json_mode:body['response_format']={'type':'json_object'}
+             headers.update({'Accept':'application/json','User-Agent':'VAIDH-Legal-Workspace/0.1'})
+             request=urllib.request.Request(url, data=json.dumps(body).encode(),headers=headers,method='POST')
+             reservation,waited=pacer.reserve(int((len(system)+len(prompt))/3.5)+900);meta['rate_pacing_seconds']=waited
+@@ -169,6 +180,8 @@
+                 if self.envelope_mode and purpose=='agent_step' and msg.get('tool_calls'):
+                     fn=msg['tool_calls'][0].get('function',{}); envelope=json.loads(fn.get('arguments','{}')) if fn.get('name')=='submit_agent_step' else {};text=json.dumps(envelope,ensure_ascii=False)
+                 it=usage.get('prompt_tokens'); ot=usage.get('completion_tokens')
++            if cfg['provider']=='openrouter':
++                meta['routed_provider']=result.get('provider');meta['returned_model']=result.get('model');meta['routing_policy']='free-only, required parameters, no endpoint fallback'
+             meta.update(output=text, input_tokens=it if it is not None else (len(system)+len(prompt))//4,
+                         output_tokens=ot if ot is not None else len(text)//4, token_estimated=it is None or ot is None,
+                         elapsed_seconds=round(time.monotonic()-started,3),status='ok')

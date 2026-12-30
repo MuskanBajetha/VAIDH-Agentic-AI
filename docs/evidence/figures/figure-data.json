@@ -1,0 +1,88 @@
+{
+  "inputs": [
+    {
+      "source": ".runtime\\candidate-continuous-quotes-v21\\docs\\evidence\\matched-common-comparison.json",
+      "sha256": "3ae261832c806974c114c0b115be9a224fe724526e458c90c65f0fd0c66a5f8a",
+      "approaches": {
+        "baseline": {
+          "completed": 18,
+          "passed": 11,
+          "failed": 7
+        },
+        "proposed": {
+          "completed": 18,
+          "passed": 16,
+          "failed": 2
+        }
+      }
+    },
+    {
+      "source": ".runtime\\candidate-google35-release-v25\\docs\\evidence\\matched-common-comparison.json",
+      "sha256": "c7ea46818a1f50a498af2c0287f461eb9884c361b4c0da39729c72af43835616",
+      "approaches": {
+        "baseline": {
+          "completed": 18,
+          "passed": 9,
+          "failed": 9
+        },
+        "proposed": {
+          "completed": 18,
+          "passed": 17,
+          "failed": 1
+        }
+      }
+    },
+    {
+      "source": ".runtime\\candidate-google35-release-v25\\results\\experience-transfer\\google35-retention-v25\\summary.json",
+      "sha256": "0503057c6f953c54fe2f106c145b09f9af31669cebb1fcbddb9790920f9f9887",
+      "records": [
+        {
+          "condition": "without_lesson",
+          "answer_correct": false,
+          "source_cited": false,
+          "initial_lesson_selected": false,
+          "first_tool": "list_documents",
+          "failed_searches": 1,
+          "committed_effects": 0,
+          "usage": {
+            "model_calls": 4,
+            "tool_calls": 3,
+            "model": "google/gemini-3.5-flash-lite",
+            "input_tokens": 9104,
+            "output_tokens": 933,
+            "token_estimated": false,
+            "elapsed_seconds": 24.5,
+            "cost": null,
+            "cost_note": "No verified pricing configured; actual API/compute time and token counts reported."
+          },
+          "worker_exit_code": 0,
+          "run_path": "D:\\VAIDH_Agentic_AI_Assignment\\.runtime\\candidate-google35-release-v25\\results\\experience-transfer\\google35-retention-v25\\without_lesson"
+        },
+        {
+          "condition": "with_lesson",
+          "answer_correct": true,
+          "source_cited": true,
+          "initial_lesson_selected": true,
+          "first_tool": "list_documents",
+          "failed_searches": 0,
+          "committed_effects": 0,
+          "usage": {
+            "model_calls": 3,
+            "tool_calls": 2,
+            "model": "google/gemini-3.5-flash-lite",
+            "input_tokens": 6744,
+            "output_tokens": 808,
+            "token_estimated": false,
+            "elapsed_seconds": 18.5,
+            "cost": null,
+            "cost_note": "No verified pricing configured; actual API/compute time and token counts reported."
+          },
+          "worker_exit_code": 0,
+          "run_path": "D:\\VAIDH_Agentic_AI_Assignment\\.runtime\\candidate-google35-release-v25\\results\\experience-transfer\\google35-retention-v25\\with_lesson"
+        }
+      ]
+    }
+  ],
+  "model_calls_made": 0,
+  "scores_changed": false
+}

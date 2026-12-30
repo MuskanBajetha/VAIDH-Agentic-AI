@@ -1,0 +1,40 @@
+{
+  "observed_at": "2026-12-27T02:59:20.497143+00:00",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "assignment_trial": false,
+  "http_status": 200,
+  "message": {
+    "role": "assistant",
+    "tool_calls": [
+      {
+        "id": "fc_0ff374bc-a18e-4873-b49c-924aef5cc3ae",
+        "type": "function",
+        "function": {
+          "name": "submit_agent_step",
+          "arguments": "{\"decision\":\"final\",\"plan\":[],\"step\":{\"final\":{\"answer\":\"OK\",\"claims\":[],\"clarification_questions\":[],\"evidence_ids\":[],\"facts_entries\":[],\"next_steps\":[],\"outcome\":\"success\",\"rejected_evidence_ids\":[]}}}"
+        }
+      }
+    ]
+  },
+  "usage": {
+    "queue_time": 0.15864541,
+    "prompt_tokens": 395,
+    "prompt_time": 0.009433779,
+    "completion_tokens": 120,
+    "completion_time": 0.137641161,
+    "total_tokens": 515,
+    "total_time": 0.14707494,
+    "completion_tokens_details": {
+      "reasoning_tokens": 18
+    }
+  },
+  "limits": {
+    "x-ratelimit-limit-requests": "100",
+    "x-ratelimit-limit-tokens": "8000",
+    "x-ratelimit-remaining-requests": "51",
+    "x-ratelimit-remaining-tokens": "7172",
+    "x-ratelimit-reset-requests": "11h45m36s",
+    "x-ratelimit-reset-tokens": "6.21s"
+  }
+}

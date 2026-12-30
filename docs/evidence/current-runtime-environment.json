@@ -1,0 +1,21 @@
+{
+  "python": "3.11.9",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.4.6",
+    "torch": "2.16.0+cpu",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.27.1",
+    "huggingface-hub": "2.8.0",
+    "safetensors": "0.8.0",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "tokenizers": "0.23.3"
+  },
+  "playwright_core": "1.66.1",
+  "node": "v22.23.5",
+  "query_encoder": {
+    "model_id": "BAAI/bge-m3",
+    "compatible_query_encoder_revision": "5617a9f61b028005a4858fdac845db406aefb181"
+  }
+}

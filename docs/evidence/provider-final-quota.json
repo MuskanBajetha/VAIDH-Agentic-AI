@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-12-26T14:57:40.195463+00:00",
+  "provider": "google",
+  "model": "gemini-3.5-flash-lite",
+  "http_status": 429,
+  "daily_request_limit": 500,
+  "reported_reset_utc": "2026-12-27T08:00:00.480292+00:00",
+  "reported_reset_ist": "2026-12-27T13:30:00.480292+05:30",
+  "estimate_note": "Provider-reported retry estimate, not a guarantee; no new key or account rotation attempted.",
+  "google31": "previously reached its separate500requests/day cap",
+  "raw_redacted_error": "429 | RESOURCE_EXHAUSTED | You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 17h2m20.284828589s."
+}

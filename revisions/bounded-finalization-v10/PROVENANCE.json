@@ -1,0 +1,15 @@
+{
+  "base": "native-json-v9",
+  "change": "Reserve last model call for a final-only schema; block tool execution during finalization; leave durable-session ingestion intact.",
+  "hashes": {
+    "agent.py": "b918637547af8ffbbe5261436edf5c21966b1d2f4035319a7a34111d96f881d5",
+    "batch.py": "aae199606fa43807c845418e15a9f4fa49d5d501b818158d4c58131bd8453bb5",
+    "config.py": "1ca00269cca20c020267405eedf922e4f6ab60eb475c88e3db40ff65b27552e6",
+    "corpus.py": "1c365d51dd52ecac015c453c969a111025a97c3bec2bd7e812dd731816552c99",
+    "llm.py": "2d180e34e23a3e5395d45421d2697671c5798924423b3a35a3997f6abf197541",
+    "native_schema.py": "fd7e62ab2529db4a6777d70a8dcf1edf805bed58b41090c6337acb5050ee2e59",
+    "runner.py": "5d89bc6c9a5aca0f0c9b82a653d37e0cfa226787a9d51f667e47e15660f7f172",
+    "run_all.py": "239ad68a5de462c6668a300c993db26e804a48aea4eb03d742f810e4fa23ab2e"
+  },
+  "live_calls": 0
+}

@@ -1,0 +1,5 @@
+# Citation routing v26
+
+Isolated continuation of discovery-previews-v24, using Google3.5 before first inference. Exact public citation anchors explicitly supplied in request metadata are opened via the existing read_court interface before broad discovery. Routing validates versions and offsets, deduplicates and caps at two reads within the normal tool budget. Original local text is retrieved; user-supplied quote text is not treated as authoritative. No source IDs, case answers or evaluation labels are hardcoded.
+
+Requests without cited_evidence take the unchanged path. The measured17/18common benchmark belongs to v25 and must not be relabelled a new v26 trial. Prior failed adaptive full story remains preserved. All191offline tests pass in the actual runtime. Targeted S03prefetch reads the supplied original first and returns a substantive answer; its unmatched quote remains flagged. Full adaptive16event story PASSes with one exact revised effect, stale approval blocked, actual restart and no duplicates. Final story claims2/2exact. These are separate known-case repair validations; human semantic/legal review remains outstanding.

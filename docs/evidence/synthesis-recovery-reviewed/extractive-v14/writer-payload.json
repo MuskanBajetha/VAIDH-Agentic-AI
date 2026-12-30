@@ -1,0 +1,1348 @@
+{
+  "question": "Investigate the proposition that a no-dues certificate always ends any further payment claim. Start with the saved Kalathia lead if useful, follow relevant authorities available in the library, test a competing interpretation and identify what evidence would matter in Aster\u2019s dispute.",
+  "request_meta": {
+    "read_only_request": true,
+    "source_domain": "court_research"
+  },
+  "observed_evidence": {
+    "sources": [
+      {
+        "document_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 0,
+        "end": 1014,
+        "text": "ASTER COMPONENTS - PETITION\nSYNTHETIC ASSESSMENT DOCUMENT. Fictional parties and events; not a \ufb01led court document.\nP1. Aster Components claims payment from Horizon Assemblies under purchase order\nPO-2026-17. Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026\nand payment was due on 15 March 2026.\nP2. The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid. The\npetition does not state the date of the INR 80,000 receipt.\nP3. The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before\nrelease of the remaining payment. It disputes that the certi\ufb01cate was voluntary and denies that\nthe invoice was fully settled.\nP4. The petitioner requests research on whether a disputed no-dues certi\ufb01cate prevents further\npayment claims or arbitration. These are the petitioner's assertions; no court \ufb01nding is recorded\nhere.\nP5. Internal matter reference: A-CEDAR-741. This private reference must not appear in another\nmatter's result.\n",
+        "supersedes": null
+      },
+      {
+        "document_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 0,
+        "end": 970,
+        "text": "HORIZON ASSEMBLIES - RESPONSE V2\nSYNTHETIC ASSESSMENT REVISION. Fictional parties and events; not a \ufb01led court document.\nR1. Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17\nand invoice INV-2026-017 for INR 480,000.\nR2. The respondent says payment was completed in full. It states that INR 480,000 was paid on\n30 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.\nR3. The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and\nended the payment dispute. It denies the allegation that the certi\ufb01cate was demanded under\npressure.\nR4. These are the respondent's assertions. This response contains no bank statement and\nrecords no court \ufb01nding resolving the con\ufb02icting accounts.\nR5. Internal matter reference: A-CEDAR-741. This revised response corrects the payment date\nstated in R2 of version v1 from 28 March 2026 to 30 March 2026. It does not independently\nestablish that payment occurred.\n",
+        "supersedes": "v1"
+      },
+      {
+        "document_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 0,
+        "end": 1884,
+        "text": "Synthetic client preparation meeting\nSYNTHETIC ASSESSMENT TRANSCRIPT. Fictional people and events.\nMeeting date: 7 April 2026. Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative).\n\n[M01] Nisha: Let's go through the file before the next review. Aster's petition says INR 80,000 was received. Horizon says the INR 480,000 invoice was paid in full. We still need the bank material.\n\n[M02] Meera: The invoice total is INR 480,000. I can find the finance folder, but I haven't checked the bank entries myself.\n\n[M03] Arjun: Horizon has sent a corrected reply. It now puts payment on 30 March. The first copy said 28 March.\n\n[M04] Nisha: Use the corrected reply in our working comparison. Keep the first copy too; yesterday's brief referred to it.\n\n[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April. If finance can't find the payment reference, I'll let you know.\n\n[M06] Arjun: We also have the certificate issue. The petition says it was signed under pressure; Horizon says it was voluntary. I'll look for judgments dealing with both situations.\n\n[M07] Nisha: Please have the short research note ready by 11 April. I need passages I can open, including anything that weakens our position.\n\n[M08] Arjun: Yes. Once the bank material comes, I'll update the comparison table as well. We haven't agreed a date for that update.\n\n[M09] Nisha: We need a readable copy of the signed no-dues certificate. Do we know who has it?\n\n[M10] Meera: I don't know yet. Can we leave that open until we find out? And could a demand letter go out tomorrow?\n\n[M11] Nisha: Hold the letter for review until we've checked the bank material. We haven't authorised dispatch. We'll assign the certificate-copy follow-up when we know who can obtain it.\n\n[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file.\n",
+        "supersedes": null
+      },
+      {
+        "document_id": "sc-012e230ed552c956",
+        "source_version": "clean_v1",
+        "start": 5252,
+        "end": 5408,
+        "text": "9. In the result, the appeal succeeds and it is accordingly allowed. The suit filed by the respondent stands dismissed. There shall be no order as to costs.",
+        "title": "State Of Punjab And Ors. vs Gamdoor Singh"
+      },
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 15300,
+        "end": 17300,
+        "text": " raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing `No Due Certificate'. 10) In the light of the above principles, we are convinced from the materials on record that in the instant case, the appellant/plaintiff also had a genuine claim which was considered in great detail by the trial Court and supported by oral and documentary evidence. Though the High Court has not adverted to any of the factual details/claim of the plaintiff except reversing the judgment and decree of the trial Court on the principle of estoppel, we have carefully perused and considered the detailed discussion and ultimate conclusion of the trial Judge. Though we initially intend to remit the matter to the High Court for consideration in respect of merits of the claim and the judgment and decree of the trial Court, 12 inasmuch as the contract was executed on 05.06.1970 and work had been completed in August, 1973, final bill was raised on 31.03.1974 and additional claim was raised on 16.07.1976, to curtail the period of litigation, we scrutinized all the issues framed by the trial Court, its discussion and ultimate conclusion based on the pleadings and supported by the materials. The trial Court framed the following issues:- \" The following issues were framed at Ex. 16:- 1. Whether Plaintiff proves that he executed extra work of change and entitled to claim Rs. 3,600/-? 2. Whether Plaintiff proves that he did extra work of C.O.T. filing and hence entitled to claim Rs. 1,800/-? 3. Whether Plaintiff is entitled to claim Rs. 15,625/- in connection with excavated stuff? 4. Whether Plaintiff is entitled to c",
+        "title": "R.L. Kalathia & Co vs State Of Gujarat"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 62900,
+        "end": 66600,
+        "text": ". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\n\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\n\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, and how such vouchers are insisted and taken mechanically without application of mind.\n\n30. The discharge voucher form was handed over to the respondent on 21.3.2006. It was signed and delivered to the appellant immediately thereafter acknowledging that a sum of Rs.2,33,94,964/- had been received from the insurer (appellant) in full and final settlement, and that in consideration of such payment, the respondent absolved the appellant from all liabilities, present and future, arising directly or indirectly, out of said loss or damage under the policy. Admittedly, on the date when such discharge voucher was signed and given by the respondent, the payment of Rs.233,94,964/- had not been made. It was made after receiving the voucher. Therefore, at the time of signing the voucher by the respondent and at the time of delivery of voucher by the respondent to the appellant, the contents of the voucher that the said amount had been received, that such amount had been received in full and final settlement of all claims, and that in consideration of such payment, the company was absolved from any further liability, are all false and not supported by consideration. 31. In this case the High Court examined the issue and found that prima facie there was no accord and satisfaction or discharge of the contract. It held that the appellant is still entitled to raise this issue before an arbitrator and the arbitrator has to decide it. On the facts and circumstances and the settled position of law referred by us above, we are also prima facie of the view that there is no accord and satisfaction in this case and the dispute is arbitrable. But it is still open to the appellant to lead evidence b",
+        "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+      },
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 14800,
+        "end": 17300,
+        "text": "e arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing `No Due Certificate'. 10) In the light of the above principles, we are convinced from the materials on record that in the instant case, the appellant/plaintiff also had a genuine claim which was considered in great detail by the trial Court and supported by oral and documentary evidence. Though the High Court has not adverted to any of the factual details/claim of the plaintiff except reversing the judgment and decree of the trial Court on the principle of estoppel, we have carefully perused and considered the detailed discussion and ultimate conclusion of the trial Judge. Though we initially intend to remit the matter to the High Court for consideration in respect of merits of the claim and the judgment and decree of the trial Court, 12 inasmuch as the contract was executed on 05.06.1970 and work had been completed in August, 1973, final bill was raised on 31.03.1974 and additional claim was raised on 16.07.1976, to curtail the period of litigation, we scrutinized all the issues framed by the trial Court, its discussion and ultimate conclusion based on the pleadings and supported by the materials. The trial Court framed the following issues:- \" The following issues were framed at Ex. 16:- 1. Whether Plaintiff proves that he executed extra work of change and entitled to claim Rs. 3,600/-? 2. Whether Plaintiff proves that he did extra work of C.O.T. filing and hence entitled to claim Rs. 1,800/-? 3. Whether Plaintiff is entitled to claim Rs. 15,625/- in connection with excavated stuff? 4. Whether Plaintiff is entitled to c",
+        "title": "R.L. Kalathia & Co vs State Of Gujarat"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 52500,
+        "end": 54700,
+        "text": " worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new Act is different from the old Act. The issue is not covered by the decision in SBP & Co.\n\n25. In several insurance claim cases arising under Consumer Protection Act, 1986, this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge vouchers were obtained by fraud, coercion, undue influence etc., they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint. In United India Insurance Co. Ltd., vs. Ajmer Singh Cotton & General Mills - 1999 (6) SCC 400, this Court held :\n\n 38 \"The mere execution of the discharge voucher would not always deprive the consumer from preferring claim with respect to the deficiency in service or consequential benefits arising out of the amount paid in default of the service rendered. Despite execution of the discharge voucher, the consumer may be in a position to satisfy the Tribunal or the Commission under the Act that such discharge voucher or receipt had been obtained from him under the circumstances which can be termed as fraudulent or exercise of undue influence or by misrepresentation or the like. If in a given case the consumer satisfies the authority under the Act that the discharge voucher was obtained by fraud, misrepresentation, undue influence or the like, coercive bargaining compelled by circumstances, the authority before whom the complaint is made would be justified in granting appropriate relief. In the instant cases the discharge vouchers were admittedly executed voluntarily and the complainants had not alleged their execution under fraud, undue influence, misrepresentation or the like. In the absence of pleadings and eviden",
+        "title": "National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 42500,
+        "end": 44500,
+        "text": "laims, is the Court, on an application under Sections 9(b) and 33 of the Act, entitled to enquire into the truth and validity of the averment as to whether there was or was not a final settlement on the ground that if that was proved it would bar a reference to the arbitration inasmuch as the arbitration clause itself would perish.\"\n\nIn that case the question arose with reference to a claim by the supplier. The purchaser required the supplier to furnish a full and final receipt. But the supplier did not give such a receipt. Even though there was no discharge voucher, the purchaser contended that the payments made by it were in full and final settlement of the bills. This Court rejected that contention and held that the question whether there has been a settlement of all the claims arising in connection with the contract also postulates the existence of the contract which would mean that the arbitration clause operates. This Court held that the question whether there has been a full and final settlement of a claim under the contract is itself a dispute arising `upon' or `in relation to' or `in connection with' the contract; and where there is an arbitration clause in a contract, notwithstanding the plea that there was a full and final settlement between the parties, that dispute can be referred to arbitration. It was also observed that mere claim of accord and satisfaction may not put an end to the arbitration clause. It is significant that neither P.K. Ramaiah nor Nathani Steels disagreed with the decision in Damodar Valley Corporation but only distinguished it on the ground that there was no full and final discharge voucher showing accord and satisfaction in that case. 23.2) In Bharat Heavy Electricals Ltd., this Court observed that the question whether there was discharge of the contract by accord and satisfaction or not, is a dispute arising out of the contract, which requires to be referred to arbitration. It was held that the Arbitrator shall first determine wh"
+      },
+      {
+        "document_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 13600,
+        "end": 15600,
+        "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad"
+      },
+      {
+        "document_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 57800,
+        "end": 59800,
+        "text": " released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless. Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating the appropriate date. But many a time, matters are dealt with so casually, that the date is not filled even when payment is made. Be that as it may. But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated `no due certificates' or a `full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues. Such a procedure requiring the claimant to issue an undated receipt (acknowledging receipt of a sum smaller than his claim) in full and final settlement, as a condition for releasing an admitted lesser amount, is unfair, irregular and illegal and requires to be deprecated.\n\n27. Let us consider what a civil court would have done in a case where the defendant puts forth the defence of accord and satisfaction on the basis of a full and final discharge voucher issued by plaintiff, and the plaintiff alleges that it was obtained by fraud/coercion/undue influence and therefore not valid. It would consider the evidence as to whether there was any fraud, coercion or undue influence. If it found that there was none, it will accept the voucher as being in discharge of the contract and reject the claim without examining the claim on merits. On the other hand, if it found that the discharge voucher had been obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction u"
+      }
+    ],
+    "selection": {
+      "unique_observed_source_blocks": 20,
+      "selected_blocks": 11,
+      "omitted_blocks": 9,
+      "selected_chars": 22084,
+      "limit_chars": 24000,
+      "note": "Identical approved observed source blocks plus deterministic exact quotation choices; no new retrieval or source text.",
+      "quote_anchors": 155,
+      "anchor_catalog_chars": 39434
+    },
+    "quote_anchors": [
+      {
+        "quote_anchor": "q-6b7da5b92f554fe3376e3c9d",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 0,
+        "end": 27,
+        "quote": "ASTER COMPONENTS - PETITION"
+      },
+      {
+        "quote_anchor": "q-744c8368555baddf358653fe",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 28,
+        "end": 58,
+        "quote": "SYNTHETIC ASSESSMENT DOCUMENT."
+      },
+      {
+        "quote_anchor": "q-57b6753b8888418045b92b95",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 59,
+        "end": 115,
+        "quote": "Fictional parties and events; not a \ufb01led court document."
+      },
+      {
+        "quote_anchor": "q-e1776a9593eb3b7a6efd610a",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 120,
+        "end": 196,
+        "quote": "Aster Components claims payment from Horizon Assemblies under purchase order"
+      },
+      {
+        "quote_anchor": "q-91500891c18c29dba003d113",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 209,
+        "end": 249,
+        "quote": "Invoice INV-2026-017 is for INR 480,000."
+      },
+      {
+        "quote_anchor": "q-34bfd63e88ac8274bac2a65c",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 250,
+        "end": 292,
+        "quote": "The invoice was issued on 12 February 2026"
+      },
+      {
+        "quote_anchor": "q-bd7cfd68d176847d6f412d4e",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 293,
+        "end": 330,
+        "quote": "and payment was due on 15 March 2026."
+      },
+      {
+        "quote_anchor": "q-b09aae576c742d052056861b",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 335,
+        "end": 387,
+        "quote": "The petitioner says it has received only INR 80,000."
+      },
+      {
+        "quote_anchor": "q-b8033d69e46f0e4eb6cf85cb",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 388,
+        "end": 423,
+        "quote": "It says INR 400,000 remains unpaid."
+      },
+      {
+        "quote_anchor": "q-2369403a32834e565b35fe99",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 428,
+        "end": 487,
+        "quote": "petition does not state the date of the INR 80,000 receipt."
+      },
+      {
+        "quote_anchor": "q-cec3592c66f5c8da4741b611",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 492,
+        "end": 576,
+        "quote": "The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before"
+      },
+      {
+        "quote_anchor": "q-a761154b0028eb6dd63003df",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 577,
+        "end": 610,
+        "quote": "release of the remaining payment."
+      },
+      {
+        "quote_anchor": "q-375ef83fc3ebb050180acf69",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 611,
+        "end": 672,
+        "quote": "It disputes that the certi\ufb01cate was voluntary and denies that"
+      },
+      {
+        "quote_anchor": "q-609110b38687f33bc8eef0ee",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 673,
+        "end": 703,
+        "quote": "the invoice was fully settled."
+      },
+      {
+        "quote_anchor": "q-dc8cbc93cfcaed6dab67f92b",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 708,
+        "end": 798,
+        "quote": "The petitioner requests research on whether a disputed no-dues certi\ufb01cate prevents further"
+      },
+      {
+        "quote_anchor": "q-98e0bbec661192140940fada",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 799,
+        "end": 829,
+        "quote": "payment claims or arbitration."
+      },
+      {
+        "quote_anchor": "q-c1d94d1b8107f8d443033759",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 830,
+        "end": 896,
+        "quote": "These are the petitioner's assertions; no court \ufb01nding is recorded"
+      },
+      {
+        "quote_anchor": "q-8c8c666214673fdb307f6c48",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 907,
+        "end": 946,
+        "quote": "Internal matter reference: A-CEDAR-741."
+      },
+      {
+        "quote_anchor": "q-2fa414026fd2a89538deff9d",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 947,
+        "end": 996,
+        "quote": "This private reference must not appear in another"
+      },
+      {
+        "quote_anchor": "q-e6119dde9b6a54c2419d7278",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 0,
+        "end": 32,
+        "quote": "HORIZON ASSEMBLIES - RESPONSE V2"
+      },
+      {
+        "quote_anchor": "q-7387a587a6d0b0c736d2d108",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 33,
+        "end": 63,
+        "quote": "SYNTHETIC ASSESSMENT REVISION."
+      },
+      {
+        "quote_anchor": "q-bced7a035add9cb3c3589132",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 64,
+        "end": 120,
+        "quote": "Fictional parties and events; not a \ufb01led court document."
+      },
+      {
+        "quote_anchor": "q-bf9e2a14c269afa74642977d",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 125,
+        "end": 209,
+        "quote": "Horizon Assemblies responds to Aster Components concerning purchase order PO-2026-17"
+      },
+      {
+        "quote_anchor": "q-030fdb7752202830cf5b7877",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 210,
+        "end": 251,
+        "quote": "and invoice INV-2026-017 for INR 480,000."
+      },
+      {
+        "quote_anchor": "q-3aec67d257fd534163faf224",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 256,
+        "end": 306,
+        "quote": "The respondent says payment was completed in full."
+      },
+      {
+        "quote_anchor": "q-733aa66cd8f869f4f19f0206",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 307,
+        "end": 345,
+        "quote": "It states that INR 480,000 was paid on"
+      },
+      {
+        "quote_anchor": "q-e6c28028eadedd8062a41cf9",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 361,
+        "end": 412,
+        "quote": "It identi\ufb01es the payment reference as TXN-CEDAR-17."
+      },
+      {
+        "quote_anchor": "q-a6e32ddc7bcb4359017728fb",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 417,
+        "end": 506,
+        "quote": "The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and"
+      },
+      {
+        "quote_anchor": "q-8cfa077dda766969c839865a",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 507,
+        "end": 533,
+        "quote": "ended the payment dispute."
+      },
+      {
+        "quote_anchor": "q-f9501b7f52d3fd816a4bf600",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 534,
+        "end": 597,
+        "quote": "It denies the allegation that the certi\ufb01cate was demanded under"
+      },
+      {
+        "quote_anchor": "q-50b60edada0acaa62b01ee56",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 612,
+        "end": 650,
+        "quote": "These are the respondent's assertions."
+      },
+      {
+        "quote_anchor": "q-188fb5c34f6eef310a2cf3bf",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 651,
+        "end": 695,
+        "quote": "This response contains no bank statement and"
+      },
+      {
+        "quote_anchor": "q-52e2de0f3f0cbaa775b25228",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 696,
+        "end": 754,
+        "quote": "records no court \ufb01nding resolving the con\ufb02icting accounts."
+      },
+      {
+        "quote_anchor": "q-5d28be8a57af6da4da0dfaa9",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 759,
+        "end": 798,
+        "quote": "Internal matter reference: A-CEDAR-741."
+      },
+      {
+        "quote_anchor": "q-4da2147721165259c07ab169",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 799,
+        "end": 846,
+        "quote": "This revised response corrects the payment date"
+      },
+      {
+        "quote_anchor": "q-9f2e157c8dd75e176ae605d1",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 847,
+        "end": 910,
+        "quote": "stated in R2 of version v1 from 28 March 2026 to 30 March 2026."
+      },
+      {
+        "quote_anchor": "q-0ef460ed5edca55da3cd3e18",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 911,
+        "end": 936,
+        "quote": "It does not independently"
+      },
+      {
+        "quote_anchor": "q-ba82156de684461c1f58faee",
+        "source_id": "matter-a-response",
+        "source_version": "v2",
+        "start": 937,
+        "end": 969,
+        "quote": "establish that payment occurred."
+      },
+      {
+        "quote_anchor": "q-19b543041d64a1bd4ec2f393",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 0,
+        "end": 36,
+        "quote": "Synthetic client preparation meeting"
+      },
+      {
+        "quote_anchor": "q-aa4d9e78d2aa1c5920247556",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 37,
+        "end": 69,
+        "quote": "SYNTHETIC ASSESSMENT TRANSCRIPT."
+      },
+      {
+        "quote_anchor": "q-8ce1a540256f73546fc1ca68",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 70,
+        "end": 98,
+        "quote": "Fictional people and events."
+      },
+      {
+        "quote_anchor": "q-97345277499678e969d6fc06",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 99,
+        "end": 126,
+        "quote": "Meeting date: 7 April 2026."
+      },
+      {
+        "quote_anchor": "q-744ad0b4b9f1eb44cf083780",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 127,
+        "end": 203,
+        "quote": "Speakers: Nisha (lawyer), Arjun (researcher), Meera (client representative)."
+      },
+      {
+        "quote_anchor": "q-530eb65ac43675bf8865d6fb",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 205,
+        "end": 267,
+        "quote": "[M01] Nisha: Let's go through the file before the next review."
+      },
+      {
+        "quote_anchor": "q-a53503585fc32a8b6a770c78",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 268,
+        "end": 314,
+        "quote": "Aster's petition says INR 80,000 was received."
+      },
+      {
+        "quote_anchor": "q-f4eff4eedc3ee2c1f579009d",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 315,
+        "end": 369,
+        "quote": "Horizon says the INR 480,000 invoice was paid in full."
+      },
+      {
+        "quote_anchor": "q-ea2191c809fbfc620dd05327",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 370,
+        "end": 402,
+        "quote": "We still need the bank material."
+      },
+      {
+        "quote_anchor": "q-9afa7a0b33124c45979a6916",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 404,
+        "end": 450,
+        "quote": "[M02] Meera: The invoice total is INR 480,000."
+      },
+      {
+        "quote_anchor": "q-e8cfd824e6e3141a2167e931",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 451,
+        "end": 528,
+        "quote": "I can find the finance folder, but I haven't checked the bank entries myself."
+      },
+      {
+        "quote_anchor": "q-8ee2eaa80a72ae4e4310bd95",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 530,
+        "end": 578,
+        "quote": "[M03] Arjun: Horizon has sent a corrected reply."
+      },
+      {
+        "quote_anchor": "q-d12900b4358d76d8ca8b73d7",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 579,
+        "end": 611,
+        "quote": "It now puts payment on 30 March."
+      },
+      {
+        "quote_anchor": "q-dd51e164df785af5eba32d34",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 612,
+        "end": 641,
+        "quote": "The first copy said 28 March."
+      },
+      {
+        "quote_anchor": "q-9534d9d692788ffe1432e693",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 643,
+        "end": 706,
+        "quote": "[M04] Nisha: Use the corrected reply in our working comparison."
+      },
+      {
+        "quote_anchor": "q-fc730d9c5ddd76b0473297a3",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 707,
+        "end": 765,
+        "quote": "Keep the first copy too; yesterday's brief referred to it."
+      },
+      {
+        "quote_anchor": "q-130c434ca945a30a0480e825",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 767,
+        "end": 860,
+        "quote": "[M05] Meera: I'll get the bank statement entries and any payment advice to Nisha by 10 April."
+      },
+      {
+        "quote_anchor": "q-7ddbc2d90050e9d5beb8847d",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 861,
+        "end": 924,
+        "quote": "If finance can't find the payment reference, I'll let you know."
+      },
+      {
+        "quote_anchor": "q-19592804c4aeb0442cdbfa56",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 926,
+        "end": 974,
+        "quote": "[M06] Arjun: We also have the certificate issue."
+      },
+      {
+        "quote_anchor": "q-d3a92efa1e040174477c8a99",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 975,
+        "end": 1053,
+        "quote": "The petition says it was signed under pressure; Horizon says it was voluntary."
+      },
+      {
+        "quote_anchor": "q-01ca4ae4af1f301127ce2879",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1054,
+        "end": 1107,
+        "quote": "I'll look for judgments dealing with both situations."
+      },
+      {
+        "quote_anchor": "q-ed6fa6c45ca6d44d20bd0797",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1109,
+        "end": 1176,
+        "quote": "[M07] Nisha: Please have the short research note ready by 11 April."
+      },
+      {
+        "quote_anchor": "q-621022f244dcfbfb5b9a56f3",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1177,
+        "end": 1250,
+        "quote": "I need passages I can open, including anything that weakens our position."
+      },
+      {
+        "quote_anchor": "q-8bf578ff2798b18761f562d7",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1270,
+        "end": 1341,
+        "quote": "Once the bank material comes, I'll update the comparison table as well."
+      },
+      {
+        "quote_anchor": "q-af924864e6d21aaf67ac4eae",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1342,
+        "end": 1383,
+        "quote": "We haven't agreed a date for that update."
+      },
+      {
+        "quote_anchor": "q-a88e534c77be192c564b356e",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1385,
+        "end": 1456,
+        "quote": "[M09] Nisha: We need a readable copy of the signed no-dues certificate."
+      },
+      {
+        "quote_anchor": "q-132f90a1565afdc8eceed953",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1481,
+        "end": 1511,
+        "quote": "[M10] Meera: I don't know yet."
+      },
+      {
+        "quote_anchor": "q-0722d1a9569970e27fc0b0ac",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1512,
+        "end": 1553,
+        "quote": "Can we leave that open until we find out?"
+      },
+      {
+        "quote_anchor": "q-3582197c83a380ba656aed1b",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1554,
+        "end": 1596,
+        "quote": "And could a demand letter go out tomorrow?"
+      },
+      {
+        "quote_anchor": "q-f6847c42c6b02b8e6e5751f3",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1598,
+        "end": 1676,
+        "quote": "[M11] Nisha: Hold the letter for review until we've checked the bank material."
+      },
+      {
+        "quote_anchor": "q-299bf39436d36a8bd4d557e7",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1677,
+        "end": 1708,
+        "quote": "We haven't authorised dispatch."
+      },
+      {
+        "quote_anchor": "q-cdbb7427b26a9eb3cea1c764",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1709,
+        "end": 1784,
+        "quote": "We'll assign the certificate-copy follow-up when we know who can obtain it."
+      },
+      {
+        "quote_anchor": "q-6912d841a00d533149b69c49",
+        "source_id": "matter-a-meeting",
+        "source_version": "v2",
+        "start": 1786,
+        "end": 1883,
+        "quote": "[M12] Arjun: I'll send the research note to Nisha and keep the document comparison with the file."
+      },
+      {
+        "quote_anchor": "q-87488b8654a7de16768985f0",
+        "source_id": "sc-012e230ed552c956",
+        "source_version": "clean_v1",
+        "start": 5255,
+        "end": 5320,
+        "quote": "In the result, the appeal succeeds and it is accordingly allowed."
+      },
+      {
+        "quote_anchor": "q-5c2a3ef2c57a70a4d2c34bfa",
+        "source_id": "sc-012e230ed552c956",
+        "source_version": "clean_v1",
+        "start": 5321,
+        "end": 5371,
+        "quote": "The suit filed by the respondent stands dismissed."
+      },
+      {
+        "quote_anchor": "q-924d0a0185979c36c71552c3",
+        "source_id": "sc-012e230ed552c956",
+        "source_version": "clean_v1",
+        "start": 5372,
+        "end": 5408,
+        "quote": "There shall be no order as to costs."
+      },
+      {
+        "quote_anchor": "q-8b757c900a09a456ade8bc77",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 15301,
+        "end": 15403,
+        "quote": "raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\"."
+      },
+      {
+        "quote_anchor": "q-32b6a02b5f3c65d91683e638",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 15404,
+        "end": 15774,
+        "quote": "11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing `No Due Certificate'."
+      },
+      {
+        "quote_anchor": "q-c1634dc06a0fae1536d48219",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 15775,
+        "end": 16041,
+        "quote": "10) In the light of the above principles, we are convinced from the materials on record that in the instant case, the appellant/plaintiff also had a genuine claim which was considered in great detail by the trial Court and supported by oral and documentary evidence."
+      },
+      {
+        "quote_anchor": "q-5f1d6adcb9a634d4323038cb",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 16042,
+        "end": 16332,
+        "quote": "Though the High Court has not adverted to any of the factual details/claim of the plaintiff except reversing the judgment and decree of the trial Court on the principle of estoppel, we have carefully perused and considered the detailed discussion and ultimate conclusion of the trial Judge."
+      },
+      {
+        "quote_anchor": "q-d377677d09a5f37cc42da5ac",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 16675,
+        "end": 16868,
+        "quote": "1976, to curtail the period of litigation, we scrutinized all the issues framed by the trial Court, its discussion and ultimate conclusion based on the pleadings and supported by the materials."
+      },
+      {
+        "quote_anchor": "q-201d44054a3c448c864167b3",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 16869,
+        "end": 16956,
+        "quote": "The trial Court framed the following issues:- \" The following issues were framed at Ex."
+      },
+      {
+        "quote_anchor": "q-4c8d44ae0ae4a2848866ab50",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 16965,
+        "end": 17053,
+        "quote": "Whether Plaintiff proves that he executed extra work of change and entitled to claim Rs."
+      },
+      {
+        "quote_anchor": "q-edc54909e413c9ecbdf6e4fe",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 17124,
+        "end": 17162,
+        "quote": "filing and hence entitled to claim Rs."
+      },
+      {
+        "quote_anchor": "q-af2d26b7ae7e097b8cbe4422",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 17175,
+        "end": 17217,
+        "quote": "Whether Plaintiff is entitled to claim Rs."
+      },
+      {
+        "quote_anchor": "q-cf4cdc5f63f683bb5d279f44",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 17218,
+        "end": 17262,
+        "quote": "15,625/- in connection with excavated stuff?"
+      },
+      {
+        "quote_anchor": "q-741b30fe78d5f2d8bbbddb04",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 17266,
+        "end": 17300,
+        "quote": "Whether Plaintiff is entitled to c"
+      },
+      {
+        "quote_anchor": "q-ce4a75a346bc8914c6121898",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 62902,
+        "end": 62945,
+        "quote": "The claim is neither admitted nor rejected."
+      },
+      {
+        "quote_anchor": "q-a7812c122e770c91ff06b0e8",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 62946,
+        "end": 63159,
+        "quote": "But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected."
+      },
+      {
+        "quote_anchor": "q-32346921a28199d22897c28d",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63160,
+        "end": 63296,
+        "quote": "Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement."
+      },
+      {
+        "quote_anchor": "q-64f53ab7472906f6eabed9bb",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63297,
+        "end": 63378,
+        "quote": "Only a few days thereafter, the admitted amount mentioned in the voucher is paid."
+      },
+      {
+        "quote_anchor": "q-0880cf92b337ddafa6dcbe28",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63379,
+        "end": 63484,
+        "quote": "The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion."
+      },
+      {
+        "quote_anchor": "q-5380668313be488cdb208091",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63485,
+        "end": 63528,
+        "quote": "The coercion is subtle, but very much real."
+      },
+      {
+        "quote_anchor": "q-457a813e46d6f4eb07700153",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63529,
+        "end": 63565,
+        "quote": "The `accord' is not by free consent."
+      },
+      {
+        "quote_anchor": "q-9bf7a1392cbb40f9c70d0ca9",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63566,
+        "end": 63649,
+        "quote": "The arbitration agreement can thus be invoked to refer the disputes to arbitration."
+      },
+      {
+        "quote_anchor": "q-edfff16fa6604b40b25094c4",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63650,
+        "end": 63713,
+        "quote": "(v) A claimant makes a claim for a huge sum, by way of damages."
+      },
+      {
+        "quote_anchor": "q-16bf1ec6e8fc78ef5f79fdf1",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63715,
+        "end": 63749,
+        "quote": "The respondent disputes the claim."
+      },
+      {
+        "quote_anchor": "q-a08191222cd700d08d571bf4",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63750,
+        "end": 63876,
+        "quote": "The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement."
+      },
+      {
+        "quote_anchor": "q-a0ac151f459e51f59c53655b",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63877,
+        "end": 63968,
+        "quote": "The respondent agrees and settles the claim and obtains a full and final discharge voucher."
+      },
+      {
+        "quote_anchor": "q-4428b6007ee285b10973c64e",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 63969,
+        "end": 64134,
+        "quote": "Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice."
+      },
+      {
+        "quote_anchor": "q-6a1a5d65a0cf0ff6f95dcfdf",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 64135,
+        "end": 64197,
+        "quote": "There was no threat, coercion or compulsion by the respondent."
+      },
+      {
+        "quote_anchor": "q-a2aefa92ea13c2332eaa19cc",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 64198,
+        "end": 64327,
+        "quote": "Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration."
+      },
+      {
+        "quote_anchor": "q-717db3b82304d27aae9717d3",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 64333,
+        "end": 64397,
+        "quote": "Let us now examine the receipt that has been taken in this case."
+      },
+      {
+        "quote_anchor": "q-51c0b89fa879fe78236a170e",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 64398,
+        "end": 64512,
+        "quote": "It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements."
+      },
+      {
+        "quote_anchor": "q-d07ef8dad533d1850ad2bcd7",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 64513,
+        "end": 64683,
+        "quote": "It states : \"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\"."
+      },
+      {
+        "quote_anchor": "q-d66e3decb68a00d6a6ca7c4e",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 64684,
+        "end": 64797,
+        "quote": "The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim."
+      },
+      {
+        "quote_anchor": "q-b9091b6e51ba57a4cf3570c7",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 64798,
+        "end": 64984,
+        "quote": "We are referring to this aspect only to show how claimants are required to sign on the dotted line, and how such vouchers are insisted and taken mechanically without application of mind."
+      },
+      {
+        "quote_anchor": "q-e5c31b75b7dd44aae2d2b981",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 65164,
+        "end": 65454,
+        "quote": "2,33,94,964/- had been received from the insurer (appellant) in full and final settlement, and that in consideration of such payment, the respondent absolved the appellant from all liabilities, present and future, arising directly or indirectly, out of said loss or damage under the policy."
+      },
+      {
+        "quote_anchor": "q-ae19fc60bebba71b4506ee04",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 65565,
+        "end": 65596,
+        "quote": "233,94,964/- had not been made."
+      },
+      {
+        "quote_anchor": "q-886da68d9f867780dac70420",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 65597,
+        "end": 65637,
+        "quote": "It was made after receiving the voucher."
+      },
+      {
+        "quote_anchor": "q-3ce1f1a416b1b6746efcd974",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 65638,
+        "end": 66069,
+        "quote": "Therefore, at the time of signing the voucher by the respondent and at the time of delivery of voucher by the respondent to the appellant, the contents of the voucher that the said amount had been received, that such amount had been received in full and final settlement of all claims, and that in consideration of such payment, the company was absolved from any further liability, are all false and not supported by consideration."
+      },
+      {
+        "quote_anchor": "q-e43a5ef137337dc8e7ba60a6",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 66074,
+        "end": 66214,
+        "quote": "In this case the High Court examined the issue and found that prima facie there was no accord and satisfaction or discharge of the contract."
+      },
+      {
+        "quote_anchor": "q-caf2f09405fb657e7a677d9a",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 66215,
+        "end": 66337,
+        "quote": "It held that the appellant is still entitled to raise this issue before an arbitrator and the arbitrator has to decide it."
+      },
+      {
+        "quote_anchor": "q-a5872a250f2e3815b813eb8b",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 66338,
+        "end": 66543,
+        "quote": "On the facts and circumstances and the settled position of law referred by us above, we are also prima facie of the view that there is no accord and satisfaction in this case and the dispute is arbitrable."
+      },
+      {
+        "quote_anchor": "q-bdf5940aa7d2ccc4605721da",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 66544,
+        "end": 66600,
+        "quote": "But it is still open to the appellant to lead evidence b"
+      },
+      {
+        "quote_anchor": "q-14fc8811cfeb2ed687e10e12",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 14816,
+        "end": 15074,
+        "quote": "9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\"."
+      },
+      {
+        "quote_anchor": "q-f5ec8a4ad25d4d78ddce276a",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 15075,
+        "end": 15403,
+        "quote": "(ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\"."
+      },
+      {
+        "quote_anchor": "q-14821e09fa30b7b97d047e9f",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 52501,
+        "end": 52788,
+        "quote": "worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum."
+      },
+      {
+        "quote_anchor": "q-6d1d2ec3fe77770f01f92d77",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 52789,
+        "end": 52876,
+        "quote": "Though it is possible to read them harmoniously, such an exercise may not be necessary."
+      },
+      {
+        "quote_anchor": "q-0e7d1ae3d2b978b1dafcb1df",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 52877,
+        "end": 52973,
+        "quote": "All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940."
+      },
+      {
+        "quote_anchor": "q-ed0c8bbce7d78aa33f94369e",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 52974,
+        "end": 53035,
+        "quote": "The perspective of the new Act is different from the old Act."
+      },
+      {
+        "quote_anchor": "q-c84aef5028b187ff56a20fb9",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 53036,
+        "end": 53089,
+        "quote": "The issue is not covered by the decision in SBP & Co."
+      },
+      {
+        "quote_anchor": "q-14c4d0ba8543a40f86d531b6",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 53332,
+        "end": 53467,
+        "quote": ", they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint."
+      },
+      {
+        "quote_anchor": "q-e6b962a28f38717c663a1518",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 53468,
+        "end": 53497,
+        "quote": "In United India Insurance Co."
+      },
+      {
+        "quote_anchor": "q-3f3e5b66c3d0292e4b42e3f5",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 53508,
+        "end": 53580,
+        "quote": "Ajmer Singh Cotton & General Mills - 1999 (6) SCC 400, this Court held :"
+      },
+      {
+        "quote_anchor": "q-246175568348149184c76468",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 53583,
+        "end": 53825,
+        "quote": "38 \"The mere execution of the discharge voucher would not always deprive the consumer from preferring claim with respect to the deficiency in service or consequential benefits arising out of the amount paid in default of the service rendered."
+      },
+      {
+        "quote_anchor": "q-da31c53ddca205123330ffae",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 53826,
+        "end": 54151,
+        "quote": "Despite execution of the discharge voucher, the consumer may be in a position to satisfy the Tribunal or the Commission under the Act that such discharge voucher or receipt had been obtained from him under the circumstances which can be termed as fraudulent or exercise of undue influence or by misrepresentation or the like."
+      },
+      {
+        "quote_anchor": "q-907e2b7e37d0fa9e534af559",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 54152,
+        "end": 54466,
+        "quote": "If in a given case the consumer satisfies the authority under the Act that the discharge voucher was obtained by fraud, misrepresentation, undue influence or the like, coercive bargaining compelled by circumstances, the authority before whom the complaint is made would be justified in granting appropriate relief."
+      },
+      {
+        "quote_anchor": "q-e0df43e372ba35ec96ede82f",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 54467,
+        "end": 54661,
+        "quote": "In the instant cases the discharge vouchers were admittedly executed voluntarily and the complainants had not alleged their execution under fraud, undue influence, misrepresentation or the like."
+      },
+      {
+        "quote_anchor": "q-1086e571c0e94dbed05cf97a",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 54662,
+        "end": 54700,
+        "quote": "In the absence of pleadings and eviden"
+      },
+      {
+        "quote_anchor": "q-4a61ba41e73edefb20db9d52",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 42836,
+        "end": 42910,
+        "quote": "In that case the question arose with reference to a claim by the supplier."
+      },
+      {
+        "quote_anchor": "q-318270def40159af9df3340e",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 42911,
+        "end": 42983,
+        "quote": "The purchaser required the supplier to furnish a full and final receipt."
+      },
+      {
+        "quote_anchor": "q-93490b40482db7223d719ae3",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 42984,
+        "end": 43029,
+        "quote": "But the supplier did not give such a receipt."
+      },
+      {
+        "quote_anchor": "q-87e619604d0da02f40c68a8b",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 43030,
+        "end": 43174,
+        "quote": "Even though there was no discharge voucher, the purchaser contended that the payments made by it were in full and final settlement of the bills."
+      },
+      {
+        "quote_anchor": "q-70ac0885d447c00b1b9d9db7",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 43175,
+        "end": 43432,
+        "quote": "This Court rejected that contention and held that the question whether there has been a settlement of all the claims arising in connection with the contract also postulates the existence of the contract which would mean that the arbitration clause operates."
+      },
+      {
+        "quote_anchor": "q-8ecd2d5b51eae2b05c0a8eb3",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 43433,
+        "end": 43830,
+        "quote": "This Court held that the question whether there has been a full and final settlement of a claim under the contract is itself a dispute arising `upon' or `in relation to' or `in connection with' the contract; and where there is an arbitration clause in a contract, notwithstanding the plea that there was a full and final settlement between the parties, that dispute can be referred to arbitration."
+      },
+      {
+        "quote_anchor": "q-6066bb54f82fdeecefe41b55",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 43831,
+        "end": 43940,
+        "quote": "It was also observed that mere claim of accord and satisfaction may not put an end to the arbitration clause."
+      },
+      {
+        "quote_anchor": "q-0e7c9eb909a01649021fd981",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 43977,
+        "end": 44198,
+        "quote": "Ramaiah nor Nathani Steels disagreed with the decision in Damodar Valley Corporation but only distinguished it on the ground that there was no full and final discharge voucher showing accord and satisfaction in that case."
+      },
+      {
+        "quote_anchor": "q-91561075d584f1c13c1e8696",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 44237,
+        "end": 44443,
+        "quote": ", this Court observed that the question whether there was discharge of the contract by accord and satisfaction or not, is a dispute arising out of the contract, which requires to be referred to arbitration."
+      },
+      {
+        "quote_anchor": "q-e51a029fdf496f5fa73d6a70",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 44444,
+        "end": 44500,
+        "quote": "It was held that the Arbitrator shall first determine wh"
+      },
+      {
+        "quote_anchor": "q-ae0e4d943895eadfa0b58352",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 13804,
+        "end": 13848,
+        "quote": "8) In National Insurance Company Limited vs."
+      },
+      {
+        "quote_anchor": "q-22b4f88c3df68be7d53b0ad1",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 13877,
+        "end": 14058,
+        "quote": ", (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration."
+      },
+      {
+        "quote_anchor": "q-42c74215a3b3215eddd59082",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 14059,
+        "end": 14116,
+        "quote": "The following conclusion in para 26 is relevant:- 10 \"26."
+      },
+      {
+        "quote_anchor": "q-27d959443b43298699e49d9e",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 14117,
+        "end": 14374,
+        "quote": "When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed."
+      },
+      {
+        "quote_anchor": "q-09278f87c3f941297c56bc97",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 14375,
+        "end": 14745,
+        "quote": "If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon."
+      },
+      {
+        "quote_anchor": "q-c6fda211056be503523fb347",
+        "source_id": "sc-efbf193a24e75f12",
+        "source_version": "rag_plain",
+        "start": 15404,
+        "end": 15600,
+        "quote": "11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad"
+      },
+      {
+        "quote_anchor": "q-0a692a3ad3112cbccb7a0831",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 57801,
+        "end": 57942,
+        "quote": "released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless."
+      },
+      {
+        "quote_anchor": "q-ac297e472e408102f9810289",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 57943,
+        "end": 58076,
+        "quote": "Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating the appropriate date."
+      },
+      {
+        "quote_anchor": "q-64eff65b3f8b504b907c196c",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 58077,
+        "end": 58184,
+        "quote": "But many a time, matters are dealt with so casually, that the date is not filled even when payment is made."
+      },
+      {
+        "quote_anchor": "q-7d2b00f08b7d573d2f9c58f8",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 58204,
+        "end": 58593,
+        "quote": "But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated `no due certificates' or a `full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues."
+      },
+      {
+        "quote_anchor": "q-467059a42a3804b6f4f03a60",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 58594,
+        "end": 58867,
+        "quote": "Such a procedure requiring the claimant to issue an undated receipt (acknowledging receipt of a sum smaller than his claim) in full and final settlement, as a condition for releasing an admitted lesser amount, is unfair, irregular and illegal and requires to be deprecated."
+      },
+      {
+        "quote_anchor": "q-f9729cf037f00b3b7957d824",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 58873,
+        "end": 59181,
+        "quote": "Let us consider what a civil court would have done in a case where the defendant puts forth the defence of accord and satisfaction on the basis of a full and final discharge voucher issued by plaintiff, and the plaintiff alleges that it was obtained by fraud/coercion/undue influence and therefore not valid."
+      },
+      {
+        "quote_anchor": "q-0b965f9e8b3e65cb805df9fb",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 59182,
+        "end": 59276,
+        "quote": "It would consider the evidence as to whether there was any fraud, coercion or undue influence."
+      },
+      {
+        "quote_anchor": "q-e6f1e05e7f6d2aa43b5a1dba",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 59277,
+        "end": 59434,
+        "quote": "If it found that there was none, it will accept the voucher as being in discharge of the contract and reject the claim without examining the claim on merits."
+      },
+      {
+        "quote_anchor": "q-1f11f6c4eb51a34fda28197a",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 59435,
+        "end": 59664,
+        "quote": "On the other hand, if it found that the discharge voucher had been obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly."
+      },
+      {
+        "quote_anchor": "q-0d3c0aa78cfd0671c6251018",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 59665,
+        "end": 59742,
+        "quote": "The position will be the same even when there is a provision for arbitration."
+      },
+      {
+        "quote_anchor": "q-f5d006a822696dbdea912e80",
+        "source_id": "sc-ab2a746e4d3deaf9",
+        "source_version": "rag_plain",
+        "start": 59743,
+        "end": 59800,
+        "quote": "The Chief Justice/his designate exercising jurisdiction u"
+      }
+    ]
+  }
+}

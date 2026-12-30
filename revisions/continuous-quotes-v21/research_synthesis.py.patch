@@ -1,0 +1,20 @@
+--- google-schema-v20/research_synthesis.py
++++ continuous-quotes-v21/research_synthesis.py
+@@ -7,9 +7,14 @@
+     anchors=[];seen=set()
+     for source in sources:
+         text=source['text'];base=source['start']
+-        # Retain sentence-ending punctuation and exact Unicode/source whitespace.
+-        for match in re.finditer(r'[^.!?\n]+(?:[.!?]+(?=\s|$)|(?=\n|$))',text):
+-            lo,hi=match.span()
++        # Preserve soft-wrapped clauses. Small whole paragraphs also cover abbreviations.
++        spans=[]
++        for paragraph in re.finditer(r'\S[\s\S]*?(?=\n[ \t]*\n|\Z)',text):
++            pstart,pend=paragraph.span()
++            if 24<=pend-pstart<=640:spans.append((pstart,pend))
++            for sentence in re.finditer(r'[^.!?]+(?:[.!?]+(?=\s|$)|$)',paragraph.group()):
++                spans.append((pstart+sentence.start(),pstart+sentence.end()))
++        for lo,hi in spans:
+             while lo<hi and text[lo].isspace():lo+=1
+             while hi>lo and text[hi-1].isspace():hi-=1
+             # Long runs are split into contiguous whitespace-delimited spans.

@@ -1,0 +1,8 @@
+{
+  "original_raw_checks_unchanged": true,
+  "payment_check_limitation": "The original prompt explicitly allowed boolean or null payment_confirmed. False can legitimately mean confirmation is absent, so the null-only check is ambiguous and must not be presented as proof of a semantic failure.",
+  "exact_raw_spans": 0,
+  "unique_exact_quote_texts": 4,
+  "claims_total": 4,
+  "interpretation": "All four quote strings occur uniquely in the provided sources; their model offsets are wrong and are eligible for the existing deterministic exact-anchor repair. This does not prove legal claim support."
+}

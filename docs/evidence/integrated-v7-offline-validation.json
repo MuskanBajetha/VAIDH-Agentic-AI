@@ -1,0 +1,27 @@
+{
+  "observed_at": "2026-12-26T08:00:29.640885+00:00",
+  "working_directory": "candidate-integrated-groq-v7",
+  "suite": "unittest discover -s tests -q",
+  "tests_run": 121,
+  "passed": true,
+  "suite_api_calls": 0,
+  "identity": {
+    "fingerprint": "35de98fc2ceb4a08b38f1710c4c5c5f9100f477f3aa4fd8ddc489b3abb31aa7e",
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "context_chars": 4000,
+    "agent_output_tokens": 1600,
+    "local_embeddings": true,
+    "groq_tpm_limit": 8000
+  },
+  "execution_thread_environment": {
+    "OMP_NUM_THREADS": "2",
+    "MKL_NUM_THREADS": "2"
+  },
+  "live_smoke": "PASS, 2 model calls, no provider errors",
+  "live_research": "Genuine cosine_bge_m3 retrieval of 4 hits and three court reads; final model call daily-token-quota blocked",
+  "limitations": [
+    "Post-fix developmental probes; not unseen or a replacement for frozen v2 outcomes.",
+    "Offline suite success does not establish complete model task performance."
+  ]
+}

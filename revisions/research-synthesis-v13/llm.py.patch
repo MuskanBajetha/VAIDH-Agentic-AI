@@ -1,0 +1,23 @@
+--- v12/llm.py
++++ v13/llm.py
+@@ -44,6 +44,9 @@
+ 
+ def strict_purpose_schema(purpose,available=None,read_only=False):
+     if purpose=='agent_step':return strict_agent_schema(available,read_only)
++    if purpose=='research_synthesis':
++        from .native_schema import final_schema
++        return final_schema(read_only)
+     s={'type':'string'};b={'type':'boolean'};i={'type':'integer'};ss={'type':'array','items':s}
+     def obj(props):return {'type':'object','properties':props,'required':list(props),'additionalProperties':False}
+     if purpose=='prompt_candidate':return obj({'addition':s,'hypothesis':s})
+@@ -184,6 +187,10 @@
+             pacer.finish(reservation,meta['input_tokens']+meta['output_tokens']);reservation=None
+             meta['provider_json_mode']=self.json_mode;meta['transport_envelope']=self.envelope_mode;meta['strict_schema']=strict;self.log('model_call', **meta)
+             step=parse_json(text)
++            if purpose=='research_synthesis' and strict:
++                from .native_schema import decode_final,NativeWireError
++                try:return decode_final(step,read_only)
++                except NativeWireError as exc:raise ModelError(str(exc),repairable=True) from exc
+             return decode_agent_step(step,strict=strict,available=payload.get('available_tools') if isinstance(payload,dict) else None,read_only=read_only) if purpose=='agent_step' else step
+         except (urllib.error.URLError, TimeoutError, KeyError, IndexError, OSError,ValueError) as exc:
+             # A generated-but-rejected 400 can have consumed provider tokens. Keep its reservation conservatively.

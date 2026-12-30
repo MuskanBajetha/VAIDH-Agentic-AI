@@ -1,0 +1,42 @@
+{
+  "google-3.5-flash-lite": {
+    "status": "ok",
+    "limits": {},
+    "usage": {
+      "promptTokenCount": 3,
+      "candidatesTokenCount": 2,
+      "totalTokenCount": 5,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 3
+        }
+      ],
+      "serviceTier": "standard"
+    }
+  },
+  "groq-gpt-oss-20b": {
+    "status": "ok",
+    "limits": {
+      "x-ratelimit-limit-requests": "100",
+      "x-ratelimit-limit-tokens": "8000",
+      "x-ratelimit-remaining-requests": "99",
+      "x-ratelimit-remaining-tokens": "7910",
+      "x-ratelimit-reset-requests": "14m24s",
+      "x-ratelimit-reset-tokens": "674ms"
+    },
+    "usage": {
+      "queue_time": 0.283599243,
+      "prompt_tokens": 74,
+      "prompt_time": 0.003558856,
+      "completion_tokens": 16,
+      "completion_time": 0.016987514,
+      "total_tokens": 90,
+      "total_time": 0.02054637,
+      "completion_tokens_details": {
+        "reasoning_tokens": 14
+      }
+    }
+  },
+  "observed_at": "2026-12-26T13:31:56.421914+00:00"
+}

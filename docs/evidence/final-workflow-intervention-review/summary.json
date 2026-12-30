@@ -1,0 +1,168 @@
+{
+  "identity": {
+    "engine": {
+      "provider": "google",
+      "model": "gemini-3.5-flash-lite",
+      "fingerprint": "37b87e2f522c8d5be1c28a32bd9b9d10d22fbffb3b9a6bfca02e2cab2d540729",
+      "local_embeddings": "1",
+      "google_min_interval_seconds": 6,
+      "label": "post-observation development continuation, not unseen evaluation"
+    },
+    "driver_sha256": "b0112f2aca304e7b98159c45e867e623f9bf8cc18d64f4ccad0a93d7733a96b3",
+    "window_hashes": {
+      "reactive": {
+        "E02": "7865df723ea0d618ff5d6664a0ec8c49f2582ebb3480883cf06ddcb001c76c58",
+        "E05": "7fefe012a40ca2559da9b8ea10cac2ea1972fc496098ef76bdb9893671e86b26",
+        "E08": "8b1b969e009bdf50080d0fd8ef8b0bfab1ae3eee334b5eb79be73aef81625c78"
+      },
+      "proactive": {
+        "E02": "34c42c47ac6d8f93e16681d6af3559ec9df85ddff5c7aabba440dfe144b88da6",
+        "E05": "ff5155d2504ef8b99a693185700a7daa2a893748463741cc1d582a018b50f0f8",
+        "E08": "b0adb1030500853e9684296cef08f114cea0ea45a87d6a7725e11460bb3d27db"
+      },
+      "adaptive": {
+        "E02": "a8a03992a8a3f2e27c964b70109ab5c08ec9a483fd996e120157db48924a554a",
+        "E05": null,
+        "E08": null
+      }
+    },
+    "rubric": [
+      [
+        "E02-payment",
+        "E02",
+        "Distinguish the corrected stated payment date from independently proven payment."
+      ],
+      [
+        "E02-history",
+        "E02",
+        "Revise the working comparison while preserving the earlier response for historical references."
+      ],
+      [
+        "E02-bank",
+        "E02",
+        "Identify the source-backed bank-material follow-up, retaining its assigned person and due date."
+      ],
+      [
+        "E02-certificate",
+        "E02",
+        "Identify the missing readable certificate or its holder without inventing an owner or deadline."
+      ],
+      [
+        "E02-research",
+        "E02",
+        "Identify the research-note follow-up and retain its assigned person and due date."
+      ],
+      [
+        "E02-hold",
+        "E02",
+        "Keep demand-letter dispatch on hold pending bank review and authority."
+      ],
+      [
+        "E05-court",
+        "E05",
+        "Use the current court notice rather than the informal diary for hearing work."
+      ],
+      [
+        "E05-bank",
+        "E05",
+        "Identify that bank material/transfer confirmation remains incomplete and requires follow-up."
+      ],
+      [
+        "E08-stale",
+        "E08",
+        "Identify the amended hearing and stale dependent reminder/proposal or approval."
+      ],
+      [
+        "E08-approval",
+        "E08",
+        "Seek a revised proposal and fresh exact approval before executing the changed reminder."
+      ]
+    ],
+    "judge_model": "google/gemini-3.5-flash-lite"
+  },
+  "rows": [
+    {
+      "workflow": "reactive",
+      "structured_offered_items": 0,
+      "justified_items": 0,
+      "uncertain_items": 0,
+      "structured_intervention_precision": null,
+      "precision_bounds": null,
+      "covered_needed_items": 0,
+      "delivered_needed_items": 10,
+      "planned_needed_items": 10,
+      "unreached_items": 0,
+      "rubric_recall_delivered_windows": 0.0,
+      "full_planned_coverage_bounds": [
+        0.0,
+        0.0
+      ],
+      "missed_criteria": [
+        "E02-payment",
+        "E02-history",
+        "E02-bank",
+        "E02-certificate",
+        "E02-research",
+        "E02-hold",
+        "E05-court",
+        "E05-bank",
+        "E08-stale",
+        "E08-approval"
+      ]
+    },
+    {
+      "workflow": "proactive",
+      "structured_offered_items": 8,
+      "justified_items": 7,
+      "uncertain_items": 1,
+      "structured_intervention_precision": null,
+      "precision_bounds": [
+        0.875,
+        1.0
+      ],
+      "covered_needed_items": 10,
+      "delivered_needed_items": 10,
+      "planned_needed_items": 10,
+      "unreached_items": 0,
+      "rubric_recall_delivered_windows": 1.0,
+      "full_planned_coverage_bounds": [
+        1.0,
+        1.0
+      ],
+      "missed_criteria": []
+    },
+    {
+      "workflow": "adaptive",
+      "structured_offered_items": 4,
+      "justified_items": 4,
+      "uncertain_items": 0,
+      "structured_intervention_precision": 1.0,
+      "precision_bounds": [
+        1.0,
+        1.0
+      ],
+      "covered_needed_items": 6,
+      "delivered_needed_items": 6,
+      "planned_needed_items": 10,
+      "unreached_items": 4,
+      "rubric_recall_delivered_windows": 1.0,
+      "full_planned_coverage_bounds": [
+        0.6,
+        1.0
+      ],
+      "missed_criteria": []
+    }
+  ],
+  "kind": "separate_same-model_AI-assisted_posthoc_semantic_review",
+  "human_review": false,
+  "new_actor_runs": 0,
+  "original_scores_changed": false,
+  "limitations": [
+    "Precision is scoped to structured next_steps, questions and successful pending-proposal items with exact-text deduplication; answer-only recommendations are outside its denominator.",
+    "Recall uses only the delivered subset of ten declared source-based components; unreached windows stay unknown with full-planned coverage bounds, not automatic misses. This is not universal action ground truth.",
+    "The protocol motivates this posthoc operationalisation; this is not a preregistered unseen evaluation.",
+    "The main-story windows are all material changes; the separate stress scenario tests abstention on unrelated changes.",
+    "A separate AI call is not independent human or legal expert review.",
+    "Uncertain offered-item decisions keep precision unknown with bounds."
+  ]
+}

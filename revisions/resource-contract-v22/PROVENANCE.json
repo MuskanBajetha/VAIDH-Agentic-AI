@@ -1,0 +1,17 @@
+{
+  "parent_revision": "continuous-quotes-v21",
+  "fingerprint": "84384b48ddaaa858e3fd7ee68cefdd5c93d1d55dfa2666cd51394206e5d0e3f1",
+  "offline_tests": 180,
+  "live_validation": {
+    "R03": "success; 6/6 exact original source spans",
+    "R02": "two preserved provider timeouts; incomplete",
+    "adaptive_story": "PASS 16/16 events; one exact calendar effect; no duplicates; one narrative citation flagged uncertain"
+  },
+  "changes": [
+    "Public-tool observations supply resource document enums",
+    "Manifest supplies resource unit enums",
+    "Bound failed forced resource attempts",
+    "Deepcopy per-request schemas to prevent global mutation"
+  ],
+  "evaluation_labels_added_to_agent": false
+}

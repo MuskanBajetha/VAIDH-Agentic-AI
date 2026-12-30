@@ -1,0 +1,18 @@
+{
+  "base": "source-anchors-v12",
+  "change": "Separate source-only final research writing from the planner/tool loop",
+  "offline_tests": 146,
+  "live_status": "not_run_pending_specific_payload_approval",
+  "hashes": {
+    "agent.py": "074a572b2fc678d0cb7de6d3b4749d1567a0935f90666ea57388991141791ec4",
+    "batch.py": "aae199606fa43807c845418e15a9f4fa49d5d501b818158d4c58131bd8453bb5",
+    "config.py": "1ca00269cca20c020267405eedf922e4f6ab60eb475c88e3db40ff65b27552e6",
+    "corpus.py": "1c365d51dd52ecac015c453c969a111025a97c3bec2bd7e812dd731816552c99",
+    "llm.py": "9aca62a16ee71ab88945d9c1c8138aba8c7b30c2b4b98e900c3aa30bbb78ebb3",
+    "native_schema.py": "53add29f3dec63ab6ace18b8f9b652b57cf2c9edd1ec720bf78b8a90907a08cb",
+    "research_synthesis.py": "a468ba255d3b3a248b26a0d07e5be046a5d5b8cb0f3511220e89562d728637e8",
+    "runner.py": "b2fe383970337bb04a81534425fe20f47264a501e2304e4014499fff7a12275d",
+    "run_all.py": "239ad68a5de462c6668a300c993db26e804a48aea4eb03d742f810e4fa23ab2e"
+  },
+  "live_calls": 0
+}

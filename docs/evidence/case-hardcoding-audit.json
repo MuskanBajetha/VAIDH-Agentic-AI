@@ -1,0 +1,66 @@
+{
+  "scope": "Common-case hardcoded-answer audit; static source and worker-boundary inspection",
+  "findings": [
+    {
+      "candidate": "candidate-google-grounded-v33",
+      "worker_import_closure": [
+        "action_contracts",
+        "agent",
+        "citation_routing",
+        "claim_grounding",
+        "config",
+        "corpus",
+        "fact_schema",
+        "literal_excerpts",
+        "llm",
+        "named_sources",
+        "native_schema",
+        "rate_limit",
+        "research_stages",
+        "research_synthesis",
+        "store",
+        "tools",
+        "worker"
+      ],
+      "evaluation_modules_in_closure": [],
+      "specific_fixture_literal_hits": []
+    },
+    {
+      "candidate": "candidate-groq-person-v37",
+      "worker_import_closure": [
+        "action_contracts",
+        "agent",
+        "citation_routing",
+        "claim_grounding",
+        "config",
+        "corpus",
+        "fact_schema",
+        "literal_excerpts",
+        "llm",
+        "named_sources",
+        "native_schema",
+        "rate_limit",
+        "research_stages",
+        "research_synthesis",
+        "session_memory",
+        "source_layout",
+        "store",
+        "tools",
+        "worker"
+      ],
+      "evaluation_modules_in_closure": [],
+      "specific_fixture_literal_hits": []
+    }
+  ],
+  "manual_findings": [
+    "Common result generated before evaluation; expected labels stay on evaluator side.",
+    "Worker gets goal/config/session metadata, not common-case labels/assertions.",
+    "Source-derived formatting/outcome/approval rules exist; no case-ID answer lookup found.",
+    "Research writer includes fixed legal subject guidance about certificates and voluntary settlement; not a neutral uninformed prompt."
+  ],
+  "limitations": [
+    "Not proof against every possible leak.",
+    "Known cases informed development; reported 18/18 is not an unseen evaluation."
+  ],
+  "model_calls": 0
+}

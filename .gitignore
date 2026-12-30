@@ -1,0 +1,31 @@
+drdoom/
+.env
+__pycache__/
+*.py[cod]
+.runtime/
+results/
+*.sqlite3
+
+.env.*
+!.env.example
+output/*.zip
+output/*.zip.tmp
+.venv/
+venv/
+.aws/
+.codex/
+.agents/
+
+# Local conversation handoffs and personal review exports
+docs/CODEX_HANDOFF.md
+docs/RESUME_TOMORROW.md
+docs/AUTONOMOUS_PROGRESS.md
+docs/ACTIVE_VALIDATION.md
+docs/CONTINUATION_2026-12-27.md
+docs/history/
+docs/evidence/user-source-review/
+output/package-plan.json
+output/review-script-check.js
+
+# Temporary rendering and inspection files
+tmp/

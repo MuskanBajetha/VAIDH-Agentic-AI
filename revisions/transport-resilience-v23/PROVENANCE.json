@@ -1,0 +1,21 @@
+{
+  "parent": "resource-contract-v22",
+  "fingerprint": "bd0414a0ca5a999f347fdce92ea5e780f0d294b0e8c73f8e315943802e8bd3a3",
+  "offline_tests": 183,
+  "changes": [
+    "Classify transient socket/connection/URL errors retryable without fake HTTP status",
+    "Explicit120second timeout in new runtime only"
+  ],
+  "business_logic_unchanged": {
+    "agent.py": true,
+    "store.py": true,
+    "tools.py": true,
+    "action_contracts.py": true,
+    "research_stages.py": true,
+    "research_synthesis.py": true,
+    "native_schema.py": true,
+    "runner.py": true,
+    "corpus.py": true
+  },
+  "live_validation": "pending"
+}

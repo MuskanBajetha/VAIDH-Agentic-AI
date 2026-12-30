@@ -1,0 +1,14 @@
+--- transport-v2/config.py
++++ openrouter-v5/config.py
+@@ -26,8 +26,9 @@
+     provider = (provider_override or os.getenv('LLM_PROVIDER', 'google')).lower()
+     config = {'groq': ('GROQ_API_KEY','GROQ_MODEL','openai/gpt-oss-120b'),
+               'google': ('GOOGLE_API_KEY','GOOGLE_MODEL','gemini-3.5-flash-lite'),
+-              'huggingface': ('HF_TOKEN','HF_MODEL','Qwen/Qwen2.5-72B-Instruct')}
+-    if provider not in config: raise ValueError('LLM_PROVIDER must be groq, google or huggingface')
++              'huggingface': ('HF_TOKEN','HF_MODEL','Qwen/Qwen2.5-72B-Instruct'),
++              'openrouter': ('OPENROUTER_API_KEY','OPENROUTER_MODEL','openai/gpt-oss-120b:free')}
++    if provider not in config: raise ValueError('LLM_PROVIDER must be groq, google, huggingface or openrouter')
+     key, model, default = config[provider]
+     return {'provider':provider, 'key':os.getenv(key,''), 'key_name':key,
+             'model':model_override or os.getenv(model, default), 'timeout':float(os.getenv('LLM_TIMEOUT_SECONDS','60'))}

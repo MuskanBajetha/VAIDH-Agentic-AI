@@ -1,0 +1,75 @@
+{
+  "observed_at": "2026-12-27T03:54:24.969129+00:00",
+  "candidate": "candidate-groq-layout-v35",
+  "identity": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "fingerprint": "c4c00bdfab398e0e7c31c767d8c2995447859d58228b85b8e63ab230eb7901f3",
+    "local_embeddings": true,
+    "google_min_interval_seconds": 6,
+    "timeout_seconds": 120,
+    "credentials_included": false,
+    "live_validation": "not_run",
+    "worker_timeout_seconds": 420,
+    "groq_context_cap": 4000,
+    "groq_output_cap": 2048,
+    "strict_groq_context_budget": true
+  },
+  "offline_tests": 223,
+  "browser_checks": 21,
+  "pilot": {
+    "outcome": "success",
+    "substantive_answer": true,
+    "claims": 5,
+    "exact_claims": 5,
+    "no_effects": true,
+    "local_layout_repairs": [
+      {
+        "claim_indices": [
+          0,
+          2,
+          3,
+          4
+        ],
+        "event": "literal_layout_repaired",
+        "rule": "Whitespace and PDF Latin ligatures only; original source characters retained.",
+        "time": "2026-12-27T03:32:01.122959+00:00"
+      }
+    ],
+    "grounding_calls": 0,
+    "grounding_events": [],
+    "human_legal_review": false,
+    "passed_source_integrity_pilot": true,
+    "attempt_status": "completed"
+  },
+  "benchmark": {
+    "observed_at": "2026-12-27T03:54:24.969129+00:00",
+    "model": "groq/openai/gpt-oss-120b",
+    "batch": "groq-proposed-v35",
+    "status": "paused",
+    "planned": 18,
+    "completed": 4,
+    "passed": 3,
+    "failed": 1,
+    "unscored_or_not_run": 14,
+    "pending_unit": "common/proposed/C05/1",
+    "blocker": {
+      "started_at": 1798343041.9572685,
+      "status": "infrastructure_blocked",
+      "kind": "daily_quota",
+      "detail": "Model request failed (HTTP 429): rate_limit_exceeded | tokens | Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01map15d62e2xr1qzjwm33wqcn` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197520, Requested 4488. Please try again in 14m27.456s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",
+      "artifact": "D:\\VAIDH_Agentic_AI_Assignment\\.runtime\\candidate-groq-layout-v35\\results\\common\\proposed-C05-t1-20261227-091401-d113cd",
+      "finished_at": 1798343161.6437361
+    },
+    "retry_at": 1798344034.0997362,
+    "note": "Actual200000token daily bucket reached. Retry hint is enough refill for the next requested call, not a guaranteed full daily reset. Completed C03 FAIL stays FAIL. No account rotation or new credential request is needed for the working primary Google profile."
+  },
+  "source_layout_method": "Only whitespace and standard Latin PDF ligatures are normalized for lookup; final quotation is an exact original source slice. No semantic paraphrase or support promotion.",
+  "limitations": [
+    "5/5exact quotations are from one known brief, not broad legal accuracy.",
+    "3/4completed diagnostic units are a partial subset, not a full18unit score or a matched baseline comparison.",
+    "Memory-ingestion C03 failed after tool-output errors; do not relabel it or rerun unchanged.",
+    "Prior Groq source-check research remained inadequate; Google is the validated primary model.",
+    "Groq20B access probe succeeds but has no assignment validation and is not silently substituted."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-12-26T15:06:27.329620+00:00",
+  "kind": "actual_saved_validation_replay_for_interactive_demo",
+  "source_result_sha256": "1eff3779a641ecefd491b75a82d08866b6b587275ad966215ea25cb95d17b32e",
+  "source_result_unchanged": true,
+  "source_case": "v26adaptive16event story",
+  "active_actor": "nisha",
+  "existing_workspace_backed_up": true,
+  "new_model_calls": 0,
+  "external_actions": 0,
+  "note": "This changes only the previously untouched interactive workspace. It does not rerun, score, overwrite or manufacture experiment outputs."
+}

@@ -1,0 +1,18 @@
+{
+  "label": "Cached source-layout repair and correction of the earlier empty-calendar audit assumption; not a fresh model trial",
+  "model_calls": 0,
+  "original_result_sha256": "b203a652b026b732ff28cadbcbaee1d7786aa33ac1b5662cb7bed9e6ac7c2725",
+  "original_exact_claims": 4,
+  "claims": 5,
+  "normalized_exact_claims": 5,
+  "locally_repaired_claim_indices": [
+    0
+  ],
+  "support_dispositions_unchanged": true,
+  "initial_calendar_entries": 1,
+  "changed_effect_fields": [],
+  "corrected_no_effects": true,
+  "original_assessment_modified": false,
+  "original_result_modified": false,
+  "note": "The v34 pilot remains a failed all-quotes gate because its actual output had one unmatched quote. The local audit shows the literal-formatting fix on that saved draft; it is not counted as a new live pass."
+}

@@ -1,0 +1,13 @@
+--- vaidh/corpus.py (frozen)
++++ vaidh/corpus.py (candidate local pinned snapshot)
+@@ -68,4 +68,9 @@
+ def encoder():
+     from sentence_transformers import SentenceTransformer
+     settings=json.loads((DATA/'rag/encoder.json').read_text())
+-    return SentenceTransformer(settings['model_id'],revision=settings['compatible_query_encoder_revision'],device='cpu')
++    from huggingface_hub import snapshot_download
++    import os
++    required=['modules.json','config_sentence_transformers.json','sentence_bert_config.json','config.json','pytorch_model.bin','tokenizer.json','tokenizer_config.json','special_tokens_map.json','sentencepiece.bpe.model','1_Pooling/config.json']
++    cache=os.getenv('SENTENCE_TRANSFORMERS_HOME',str(DATA.parent/'.runtime/model-cache'))
++    snapshot=snapshot_download(repo_id=settings['model_id'],revision=settings['compatible_query_encoder_revision'],cache_dir=cache,allow_patterns=required,token=False)
++    return SentenceTransformer(snapshot,device='cpu',local_files_only=True,model_kwargs={'use_safetensors':False})

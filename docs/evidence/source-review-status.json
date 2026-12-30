@@ -1,0 +1,11 @@
+{
+  "scope": "34 structured claims in the frozen Google v33 common comparison",
+  "reviewed": 34,
+  "unreviewed": 0,
+  "decisions": {
+    "supported": 34
+  },
+  "origin": "User-entered review with AI-provided suggestions and reasons; not independent expert review.",
+  "agent_support_disagreements": 1,
+  "raw_export": "Retained locally; personal reviewer export excluded from Git."
+}

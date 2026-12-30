@@ -1,0 +1,17 @@
+{
+  "base": "research-synthesis-v13",
+  "offline_tests": 152,
+  "live_status": "writer_output_truncated_unscored",
+  "hashes": {
+    "agent.py": "88a6abad363189144b4b55e52e97830f8485e1a5a5f9cf8074f913c591216bc6",
+    "batch.py": "aae199606fa43807c845418e15a9f4fa49d5d501b818158d4c58131bd8453bb5",
+    "config.py": "1ca00269cca20c020267405eedf922e4f6ab60eb475c88e3db40ff65b27552e6",
+    "corpus.py": "1c365d51dd52ecac015c453c969a111025a97c3bec2bd7e812dd731816552c99",
+    "llm.py": "4c199972514a34f4341587463cc7101f7a870341877c1de529d0d196345f0b2d",
+    "native_schema.py": "6043a4449c4f9364047edadb552a84d9e78c0be63bf48dabfa8c6bcdf45aa783",
+    "research_synthesis.py": "038d107e322e3436a62cbe6c65a20b660235830784a05e81b6f5e47ad4b9bbba",
+    "runner.py": "b2fe383970337bb04a81534425fe20f47264a501e2304e4014499fff7a12275d",
+    "run_all.py": "239ad68a5de462c6668a300c993db26e804a48aea4eb03d742f810e4fa23ab2e"
+  },
+  "original_evaluations_modified": false
+}

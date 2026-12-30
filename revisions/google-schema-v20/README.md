@@ -1,0 +1,7 @@
+# Google serving-schema compatibility v20
+
+Separate revision after Google rejected the v19 writer grammar with too many serving states. Quote choices use compact payload-local IDs; final claims still retain canonical source IDs, explicit editions and original offsets/text. Google's transport grammar omits counted length/array/numeric bounds, while the full original schema and quote membership/span validation remain enforced locally. Object keys, types, required fields and enums remain constrained remotely. The full schema is never mutated. An unchanged complexity400 is a configuration failure, not a reason to repeatedly ask the model to repair its response. This follows Google's documented structured-output guidance.
+
+Optional hearing_at in an unapproved calendar proposal must include time/timezone when supplied. Exact trusted approval handling stays unchanged. No case facts or labels are introduced.
+
+All172 offline checks pass in the actual runtime. A fixed synthetic140-choice serving probe completed successfully with an exact selected quote. The subsequent actual R02 run completed five model/six tool calls, two successful NLP-resource reads, two searches, original follow-up and source-only writer. All six generated citations exactly match sources. A separate same-model AI review accepted6/6claims and covered4/4criteria; this is not human legal review or a general success estimate. Some quotes ended at soft line breaks, motivating v21. Original failures remain unchanged.

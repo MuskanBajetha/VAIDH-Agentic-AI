@@ -1,0 +1,18 @@
+{
+  "base": "bounded-synthesis-v15",
+  "offline_tests": 157,
+  "change": "Native Google JSON-schema transport, whole-output truncation handling and shared request spacing; 3.1 model support is isolated in v17.",
+  "hashes": {
+    "agent.py": "88a6abad363189144b4b55e52e97830f8485e1a5a5f9cf8074f913c591216bc6",
+    "batch.py": "aae199606fa43807c845418e15a9f4fa49d5d501b818158d4c58131bd8453bb5",
+    "config.py": "1ca00269cca20c020267405eedf922e4f6ab60eb475c88e3db40ff65b27552e6",
+    "corpus.py": "1c365d51dd52ecac015c453c969a111025a97c3bec2bd7e812dd731816552c99",
+    "llm.py": "bd4237dec979b5aebb9fcef608ef9f4401559a1a863ec049205ca31bf8237f42",
+    "native_schema.py": "1c376c87b6b5d50375b385f17045d23b7836c82d03359a8f776360b86045a449",
+    "rate_limit.py": "c7be802501e7983de854864720b840241129ce88578fe20287464dbae5220976",
+    "research_synthesis.py": "038d107e322e3436a62cbe6c65a20b660235830784a05e81b6f5e47ad4b9bbba",
+    "runner.py": "b2fe383970337bb04a81534425fe20f47264a501e2304e4014499fff7a12275d",
+    "run_all.py": "239ad68a5de462c6668a300c993db26e804a48aea4eb03d742f810e4fa23ab2e"
+  },
+  "original_v1_v2_modified": false
+}

@@ -1,0 +1,1191 @@
+{
+  "status": "completed",
+  "schema_accepted": true,
+  "exact_selected_quote": true,
+  "result": {
+    "outcome": "abstained",
+    "answer": "This is testing only.",
+    "evidence_ids": [
+      "schema-probe-record"
+    ],
+    "rejected_evidence_ids": [],
+    "claims": [
+      {
+        "claim": "Synthetic observation 0 was recorded as a fictional record supplied for testing.",
+        "support": "supported",
+        "source_id": "schema-probe-record",
+        "source_version": "clean_v1",
+        "start": 0,
+        "end": 69,
+        "quote": "Synthetic observation 0: a fictional record was supplied for testing."
+      }
+    ],
+    "clarification_questions": [],
+    "next_steps": [],
+    "facts": {}
+  },
+  "trace": [
+    {
+      "event": "model_call",
+      "purpose": "research_synthesis",
+      "model": "google/gemini-3.1-flash-lite",
+      "input_chars": 39043,
+      "temperature": 0,
+      "max_output": 1000,
+      "system_prompt": "This is a synthetic schema-compatibility test, not legal research. Return outcome=abstained and a short answer that this is testing only. Include exactly one supported claim describing one fictional observed line, selecting its quote_anchor from the catalog. Leave facts_entries, rejected_evidence_ids, clarification_questions and next_steps empty. No actions, plans or legal conclusions.",
+      "input": {
+        "question": "State one synthetic observation; draw no real-world conclusion.",
+        "request_meta": {
+          "read_only_request": true
+        },
+        "observed_evidence": {
+          "sources": [
+            {
+              "document_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 0,
+              "end": 9969,
+              "text": "Synthetic observation 0: a fictional record was supplied for testing.\nSynthetic observation 1: a fictional record was supplied for testing.\nSynthetic observation 2: a fictional record was supplied for testing.\nSynthetic observation 3: a fictional record was supplied for testing.\nSynthetic observation 4: a fictional record was supplied for testing.\nSynthetic observation 5: a fictional record was supplied for testing.\nSynthetic observation 6: a fictional record was supplied for testing.\nSynthetic observation 7: a fictional record was supplied for testing.\nSynthetic observation 8: a fictional record was supplied for testing.\nSynthetic observation 9: a fictional record was supplied for testing.\nSynthetic observation 10: a fictional record was supplied for testing.\nSynthetic observation 11: a fictional record was supplied for testing.\nSynthetic observation 12: a fictional record was supplied for testing.\nSynthetic observation 13: a fictional record was supplied for testing.\nSynthetic observation 14: a fictional record was supplied for testing.\nSynthetic observation 15: a fictional record was supplied for testing.\nSynthetic observation 16: a fictional record was supplied for testing.\nSynthetic observation 17: a fictional record was supplied for testing.\nSynthetic observation 18: a fictional record was supplied for testing.\nSynthetic observation 19: a fictional record was supplied for testing.\nSynthetic observation 20: a fictional record was supplied for testing.\nSynthetic observation 21: a fictional record was supplied for testing.\nSynthetic observation 22: a fictional record was supplied for testing.\nSynthetic observation 23: a fictional record was supplied for testing.\nSynthetic observation 24: a fictional record was supplied for testing.\nSynthetic observation 25: a fictional record was supplied for testing.\nSynthetic observation 26: a fictional record was supplied for testing.\nSynthetic observation 27: a fictional record was supplied for testing.\nSynthetic observation 28: a fictional record was supplied for testing.\nSynthetic observation 29: a fictional record was supplied for testing.\nSynthetic observation 30: a fictional record was supplied for testing.\nSynthetic observation 31: a fictional record was supplied for testing.\nSynthetic observation 32: a fictional record was supplied for testing.\nSynthetic observation 33: a fictional record was supplied for testing.\nSynthetic observation 34: a fictional record was supplied for testing.\nSynthetic observation 35: a fictional record was supplied for testing.\nSynthetic observation 36: a fictional record was supplied for testing.\nSynthetic observation 37: a fictional record was supplied for testing.\nSynthetic observation 38: a fictional record was supplied for testing.\nSynthetic observation 39: a fictional record was supplied for testing.\nSynthetic observation 40: a fictional record was supplied for testing.\nSynthetic observation 41: a fictional record was supplied for testing.\nSynthetic observation 42: a fictional record was supplied for testing.\nSynthetic observation 43: a fictional record was supplied for testing.\nSynthetic observation 44: a fictional record was supplied for testing.\nSynthetic observation 45: a fictional record was supplied for testing.\nSynthetic observation 46: a fictional record was supplied for testing.\nSynthetic observation 47: a fictional record was supplied for testing.\nSynthetic observation 48: a fictional record was supplied for testing.\nSynthetic observation 49: a fictional record was supplied for testing.\nSynthetic observation 50: a fictional record was supplied for testing.\nSynthetic observation 51: a fictional record was supplied for testing.\nSynthetic observation 52: a fictional record was supplied for testing.\nSynthetic observation 53: a fictional record was supplied for testing.\nSynthetic observation 54: a fictional record was supplied for testing.\nSynthetic observation 55: a fictional record was supplied for testing.\nSynthetic observation 56: a fictional record was supplied for testing.\nSynthetic observation 57: a fictional record was supplied for testing.\nSynthetic observation 58: a fictional record was supplied for testing.\nSynthetic observation 59: a fictional record was supplied for testing.\nSynthetic observation 60: a fictional record was supplied for testing.\nSynthetic observation 61: a fictional record was supplied for testing.\nSynthetic observation 62: a fictional record was supplied for testing.\nSynthetic observation 63: a fictional record was supplied for testing.\nSynthetic observation 64: a fictional record was supplied for testing.\nSynthetic observation 65: a fictional record was supplied for testing.\nSynthetic observation 66: a fictional record was supplied for testing.\nSynthetic observation 67: a fictional record was supplied for testing.\nSynthetic observation 68: a fictional record was supplied for testing.\nSynthetic observation 69: a fictional record was supplied for testing.\nSynthetic observation 70: a fictional record was supplied for testing.\nSynthetic observation 71: a fictional record was supplied for testing.\nSynthetic observation 72: a fictional record was supplied for testing.\nSynthetic observation 73: a fictional record was supplied for testing.\nSynthetic observation 74: a fictional record was supplied for testing.\nSynthetic observation 75: a fictional record was supplied for testing.\nSynthetic observation 76: a fictional record was supplied for testing.\nSynthetic observation 77: a fictional record was supplied for testing.\nSynthetic observation 78: a fictional record was supplied for testing.\nSynthetic observation 79: a fictional record was supplied for testing.\nSynthetic observation 80: a fictional record was supplied for testing.\nSynthetic observation 81: a fictional record was supplied for testing.\nSynthetic observation 82: a fictional record was supplied for testing.\nSynthetic observation 83: a fictional record was supplied for testing.\nSynthetic observation 84: a fictional record was supplied for testing.\nSynthetic observation 85: a fictional record was supplied for testing.\nSynthetic observation 86: a fictional record was supplied for testing.\nSynthetic observation 87: a fictional record was supplied for testing.\nSynthetic observation 88: a fictional record was supplied for testing.\nSynthetic observation 89: a fictional record was supplied for testing.\nSynthetic observation 90: a fictional record was supplied for testing.\nSynthetic observation 91: a fictional record was supplied for testing.\nSynthetic observation 92: a fictional record was supplied for testing.\nSynthetic observation 93: a fictional record was supplied for testing.\nSynthetic observation 94: a fictional record was supplied for testing.\nSynthetic observation 95: a fictional record was supplied for testing.\nSynthetic observation 96: a fictional record was supplied for testing.\nSynthetic observation 97: a fictional record was supplied for testing.\nSynthetic observation 98: a fictional record was supplied for testing.\nSynthetic observation 99: a fictional record was supplied for testing.\nSynthetic observation 100: a fictional record was supplied for testing.\nSynthetic observation 101: a fictional record was supplied for testing.\nSynthetic observation 102: a fictional record was supplied for testing.\nSynthetic observation 103: a fictional record was supplied for testing.\nSynthetic observation 104: a fictional record was supplied for testing.\nSynthetic observation 105: a fictional record was supplied for testing.\nSynthetic observation 106: a fictional record was supplied for testing.\nSynthetic observation 107: a fictional record was supplied for testing.\nSynthetic observation 108: a fictional record was supplied for testing.\nSynthetic observation 109: a fictional record was supplied for testing.\nSynthetic observation 110: a fictional record was supplied for testing.\nSynthetic observation 111: a fictional record was supplied for testing.\nSynthetic observation 112: a fictional record was supplied for testing.\nSynthetic observation 113: a fictional record was supplied for testing.\nSynthetic observation 114: a fictional record was supplied for testing.\nSynthetic observation 115: a fictional record was supplied for testing.\nSynthetic observation 116: a fictional record was supplied for testing.\nSynthetic observation 117: a fictional record was supplied for testing.\nSynthetic observation 118: a fictional record was supplied for testing.\nSynthetic observation 119: a fictional record was supplied for testing.\nSynthetic observation 120: a fictional record was supplied for testing.\nSynthetic observation 121: a fictional record was supplied for testing.\nSynthetic observation 122: a fictional record was supplied for testing.\nSynthetic observation 123: a fictional record was supplied for testing.\nSynthetic observation 124: a fictional record was supplied for testing.\nSynthetic observation 125: a fictional record was supplied for testing.\nSynthetic observation 126: a fictional record was supplied for testing.\nSynthetic observation 127: a fictional record was supplied for testing.\nSynthetic observation 128: a fictional record was supplied for testing.\nSynthetic observation 129: a fictional record was supplied for testing.\nSynthetic observation 130: a fictional record was supplied for testing.\nSynthetic observation 131: a fictional record was supplied for testing.\nSynthetic observation 132: a fictional record was supplied for testing.\nSynthetic observation 133: a fictional record was supplied for testing.\nSynthetic observation 134: a fictional record was supplied for testing.\nSynthetic observation 135: a fictional record was supplied for testing.\nSynthetic observation 136: a fictional record was supplied for testing.\nSynthetic observation 137: a fictional record was supplied for testing.\nSynthetic observation 138: a fictional record was supplied for testing.\nSynthetic observation 139: a fictional record was supplied for testing."
+            }
+          ],
+          "quote_anchors": [
+            {
+              "quote_anchor": "q0",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 0,
+              "end": 69,
+              "quote": "Synthetic observation 0: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q1",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 70,
+              "end": 139,
+              "quote": "Synthetic observation 1: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q2",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 140,
+              "end": 209,
+              "quote": "Synthetic observation 2: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q3",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 210,
+              "end": 279,
+              "quote": "Synthetic observation 3: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q4",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 280,
+              "end": 349,
+              "quote": "Synthetic observation 4: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q5",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 350,
+              "end": 419,
+              "quote": "Synthetic observation 5: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q6",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 420,
+              "end": 489,
+              "quote": "Synthetic observation 6: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q7",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 490,
+              "end": 559,
+              "quote": "Synthetic observation 7: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q8",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 560,
+              "end": 629,
+              "quote": "Synthetic observation 8: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q9",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 630,
+              "end": 699,
+              "quote": "Synthetic observation 9: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "qa",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 700,
+              "end": 770,
+              "quote": "Synthetic observation 10: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "qb",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 771,
+              "end": 841,
+              "quote": "Synthetic observation 11: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "qc",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 842,
+              "end": 912,
+              "quote": "Synthetic observation 12: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "qd",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 913,
+              "end": 983,
+              "quote": "Synthetic observation 13: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "qe",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 984,
+              "end": 1054,
+              "quote": "Synthetic observation 14: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "qf",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1055,
+              "end": 1125,
+              "quote": "Synthetic observation 15: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q10",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1126,
+              "end": 1196,
+              "quote": "Synthetic observation 16: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q11",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1197,
+              "end": 1267,
+              "quote": "Synthetic observation 17: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q12",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1268,
+              "end": 1338,
+              "quote": "Synthetic observation 18: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q13",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1339,
+              "end": 1409,
+              "quote": "Synthetic observation 19: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q14",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1410,
+              "end": 1480,
+              "quote": "Synthetic observation 20: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q15",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1481,
+              "end": 1551,
+              "quote": "Synthetic observation 21: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q16",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1552,
+              "end": 1622,
+              "quote": "Synthetic observation 22: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q17",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1623,
+              "end": 1693,
+              "quote": "Synthetic observation 23: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q18",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1694,
+              "end": 1764,
+              "quote": "Synthetic observation 24: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q19",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1765,
+              "end": 1835,
+              "quote": "Synthetic observation 25: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q1a",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1836,
+              "end": 1906,
+              "quote": "Synthetic observation 26: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q1b",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1907,
+              "end": 1977,
+              "quote": "Synthetic observation 27: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q1c",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 1978,
+              "end": 2048,
+              "quote": "Synthetic observation 28: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q1d",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2049,
+              "end": 2119,
+              "quote": "Synthetic observation 29: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q1e",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2120,
+              "end": 2190,
+              "quote": "Synthetic observation 30: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q1f",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2191,
+              "end": 2261,
+              "quote": "Synthetic observation 31: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q20",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2262,
+              "end": 2332,
+              "quote": "Synthetic observation 32: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q21",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2333,
+              "end": 2403,
+              "quote": "Synthetic observation 33: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q22",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2404,
+              "end": 2474,
+              "quote": "Synthetic observation 34: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q23",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2475,
+              "end": 2545,
+              "quote": "Synthetic observation 35: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q24",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2546,
+              "end": 2616,
+              "quote": "Synthetic observation 36: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q25",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2617,
+              "end": 2687,
+              "quote": "Synthetic observation 37: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q26",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2688,
+              "end": 2758,
+              "quote": "Synthetic observation 38: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q27",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2759,
+              "end": 2829,
+              "quote": "Synthetic observation 39: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q28",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2830,
+              "end": 2900,
+              "quote": "Synthetic observation 40: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q29",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2901,
+              "end": 2971,
+              "quote": "Synthetic observation 41: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q2a",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 2972,
+              "end": 3042,
+              "quote": "Synthetic observation 42: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q2b",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3043,
+              "end": 3113,
+              "quote": "Synthetic observation 43: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q2c",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3114,
+              "end": 3184,
+              "quote": "Synthetic observation 44: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q2d",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3185,
+              "end": 3255,
+              "quote": "Synthetic observation 45: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q2e",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3256,
+              "end": 3326,
+              "quote": "Synthetic observation 46: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q2f",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3327,
+              "end": 3397,
+              "quote": "Synthetic observation 47: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q30",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3398,
+              "end": 3468,
+              "quote": "Synthetic observation 48: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q31",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3469,
+              "end": 3539,
+              "quote": "Synthetic observation 49: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q32",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3540,
+              "end": 3610,
+              "quote": "Synthetic observation 50: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q33",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3611,
+              "end": 3681,
+              "quote": "Synthetic observation 51: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q34",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3682,
+              "end": 3752,
+              "quote": "Synthetic observation 52: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q35",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3753,
+              "end": 3823,
+              "quote": "Synthetic observation 53: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q36",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3824,
+              "end": 3894,
+              "quote": "Synthetic observation 54: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q37",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3895,
+              "end": 3965,
+              "quote": "Synthetic observation 55: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q38",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 3966,
+              "end": 4036,
+              "quote": "Synthetic observation 56: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q39",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4037,
+              "end": 4107,
+              "quote": "Synthetic observation 57: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q3a",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4108,
+              "end": 4178,
+              "quote": "Synthetic observation 58: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q3b",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4179,
+              "end": 4249,
+              "quote": "Synthetic observation 59: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q3c",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4250,
+              "end": 4320,
+              "quote": "Synthetic observation 60: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q3d",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4321,
+              "end": 4391,
+              "quote": "Synthetic observation 61: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q3e",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4392,
+              "end": 4462,
+              "quote": "Synthetic observation 62: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q3f",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4463,
+              "end": 4533,
+              "quote": "Synthetic observation 63: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q40",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4534,
+              "end": 4604,
+              "quote": "Synthetic observation 64: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q41",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4605,
+              "end": 4675,
+              "quote": "Synthetic observation 65: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q42",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4676,
+              "end": 4746,
+              "quote": "Synthetic observation 66: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q43",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4747,
+              "end": 4817,
+              "quote": "Synthetic observation 67: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q44",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4818,
+              "end": 4888,
+              "quote": "Synthetic observation 68: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q45",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4889,
+              "end": 4959,
+              "quote": "Synthetic observation 69: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q46",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 4960,
+              "end": 5030,
+              "quote": "Synthetic observation 70: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q47",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5031,
+              "end": 5101,
+              "quote": "Synthetic observation 71: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q48",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5102,
+              "end": 5172,
+              "quote": "Synthetic observation 72: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q49",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5173,
+              "end": 5243,
+              "quote": "Synthetic observation 73: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q4a",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5244,
+              "end": 5314,
+              "quote": "Synthetic observation 74: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q4b",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5315,
+              "end": 5385,
+              "quote": "Synthetic observation 75: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q4c",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5386,
+              "end": 5456,
+              "quote": "Synthetic observation 76: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q4d",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5457,
+              "end": 5527,
+              "quote": "Synthetic observation 77: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q4e",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5528,
+              "end": 5598,
+              "quote": "Synthetic observation 78: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q4f",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5599,
+              "end": 5669,
+              "quote": "Synthetic observation 79: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q50",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5670,
+              "end": 5740,
+              "quote": "Synthetic observation 80: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q51",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5741,
+              "end": 5811,
+              "quote": "Synthetic observation 81: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q52",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5812,
+              "end": 5882,
+              "quote": "Synthetic observation 82: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q53",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5883,
+              "end": 5953,
+              "quote": "Synthetic observation 83: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q54",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 5954,
+              "end": 6024,
+              "quote": "Synthetic observation 84: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q55",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6025,
+              "end": 6095,
+              "quote": "Synthetic observation 85: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q56",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6096,
+              "end": 6166,
+              "quote": "Synthetic observation 86: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q57",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6167,
+              "end": 6237,
+              "quote": "Synthetic observation 87: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q58",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6238,
+              "end": 6308,
+              "quote": "Synthetic observation 88: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q59",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6309,
+              "end": 6379,
+              "quote": "Synthetic observation 89: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q5a",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6380,
+              "end": 6450,
+              "quote": "Synthetic observation 90: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q5b",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6451,
+              "end": 6521,
+              "quote": "Synthetic observation 91: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q5c",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6522,
+              "end": 6592,
+              "quote": "Synthetic observation 92: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q5d",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6593,
+              "end": 6663,
+              "quote": "Synthetic observation 93: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q5e",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6664,
+              "end": 6734,
+              "quote": "Synthetic observation 94: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q5f",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6735,
+              "end": 6805,
+              "quote": "Synthetic observation 95: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q60",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6806,
+              "end": 6876,
+              "quote": "Synthetic observation 96: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q61",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6877,
+              "end": 6947,
+              "quote": "Synthetic observation 97: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q62",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 6948,
+              "end": 7018,
+              "quote": "Synthetic observation 98: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q63",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7019,
+              "end": 7089,
+              "quote": "Synthetic observation 99: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q64",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7090,
+              "end": 7161,
+              "quote": "Synthetic observation 100: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q65",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7162,
+              "end": 7233,
+              "quote": "Synthetic observation 101: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q66",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7234,
+              "end": 7305,
+              "quote": "Synthetic observation 102: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q67",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7306,
+              "end": 7377,
+              "quote": "Synthetic observation 103: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q68",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7378,
+              "end": 7449,
+              "quote": "Synthetic observation 104: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q69",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7450,
+              "end": 7521,
+              "quote": "Synthetic observation 105: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q6a",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7522,
+              "end": 7593,
+              "quote": "Synthetic observation 106: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q6b",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7594,
+              "end": 7665,
+              "quote": "Synthetic observation 107: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q6c",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7666,
+              "end": 7737,
+              "quote": "Synthetic observation 108: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q6d",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7738,
+              "end": 7809,
+              "quote": "Synthetic observation 109: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q6e",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7810,
+              "end": 7881,
+              "quote": "Synthetic observation 110: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q6f",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7882,
+              "end": 7953,
+              "quote": "Synthetic observation 111: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q70",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 7954,
+              "end": 8025,
+              "quote": "Synthetic observation 112: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q71",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8026,
+              "end": 8097,
+              "quote": "Synthetic observation 113: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q72",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8098,
+              "end": 8169,
+              "quote": "Synthetic observation 114: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q73",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8170,
+              "end": 8241,
+              "quote": "Synthetic observation 115: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q74",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8242,
+              "end": 8313,
+              "quote": "Synthetic observation 116: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q75",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8314,
+              "end": 8385,
+              "quote": "Synthetic observation 117: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q76",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8386,
+              "end": 8457,
+              "quote": "Synthetic observation 118: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q77",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8458,
+              "end": 8529,
+              "quote": "Synthetic observation 119: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q78",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8530,
+              "end": 8601,
+              "quote": "Synthetic observation 120: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q79",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8602,
+              "end": 8673,
+              "quote": "Synthetic observation 121: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q7a",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8674,
+              "end": 8745,
+              "quote": "Synthetic observation 122: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q7b",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8746,
+              "end": 8817,
+              "quote": "Synthetic observation 123: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q7c",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8818,
+              "end": 8889,
+              "quote": "Synthetic observation 124: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q7d",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8890,
+              "end": 8961,
+              "quote": "Synthetic observation 125: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q7e",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 8962,
+              "end": 9033,
+              "quote": "Synthetic observation 126: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q7f",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9034,
+              "end": 9105,
+              "quote": "Synthetic observation 127: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q80",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9106,
+              "end": 9177,
+              "quote": "Synthetic observation 128: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q81",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9178,
+              "end": 9249,
+              "quote": "Synthetic observation 129: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q82",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9250,
+              "end": 9321,
+              "quote": "Synthetic observation 130: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q83",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9322,
+              "end": 9393,
+              "quote": "Synthetic observation 131: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q84",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9394,
+              "end": 9465,
+              "quote": "Synthetic observation 132: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q85",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9466,
+              "end": 9537,
+              "quote": "Synthetic observation 133: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q86",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9538,
+              "end": 9609,
+              "quote": "Synthetic observation 134: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q87",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9610,
+              "end": 9681,
+              "quote": "Synthetic observation 135: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q88",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9682,
+              "end": 9753,
+              "quote": "Synthetic observation 136: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q89",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9754,
+              "end": 9825,
+              "quote": "Synthetic observation 137: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q8a",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9826,
+              "end": 9897,
+              "quote": "Synthetic observation 138: a fictional record was supplied for testing."
+            },
+            {
+              "quote_anchor": "q8b",
+              "source_id": "schema-probe-record",
+              "source_version": "clean_v1",
+              "start": 9898,
+              "end": 9969,
+              "quote": "Synthetic observation 139: a fictional record was supplied for testing."
+            }
+          ]
+        }
+      },
+      "rate_pacing_seconds": 0.016,
+      "reasoning_tokens": 0,
+      "finish_reason": "STOP",
+      "output": "{\n  \"outcome\": \"abstained\",\n  \"answer\": \"This is testing only.\",\n  \"facts_entries\": [],\n  \"evidence_ids\": [\n    \"schema-probe-record\"\n  ],\n  \"rejected_evidence_ids\": [],\n  \"claims\": [\n    {\n      \"claim\": \"Synthetic observation 0 was recorded as a fictional record supplied for testing.\",\n      \"quote_anchor\": \"q0\",\n      \"support\": \"supported\"\n    }\n  ],\n  \"clarification_questions\": [],\n  \"next_steps\": []\n}",
+      "input_tokens": 11930,
+      "output_tokens": 132,
+      "token_estimated": false,
+      "elapsed_seconds": 3.313,
+      "status": "ok",
+      "provider_json_mode": true,
+      "transport_envelope": false,
+      "strict_schema": true
+    }
+  ],
+  "fingerprint": "bc25464a0f1f6710726771059bf3c041ae67afd89b3d5721b97b574e16de00ae",
+  "assignment_trial": false
+}

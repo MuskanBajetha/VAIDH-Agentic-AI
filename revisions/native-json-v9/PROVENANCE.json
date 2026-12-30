@@ -1,0 +1,20 @@
+{
+  "base": "integrated-openrouter-v8",
+  "status": "134_offline_tests_passed_pending_live_preflight",
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "endpoint": "nvidia",
+  "reasoning_enabled": false,
+  "hashes": {
+    "agent.py": "a6e54aae59828387130c6c3784f68da9451ac54fb1fb6b040685dd900dc76a70",
+    "batch.py": "aae199606fa43807c845418e15a9f4fa49d5d501b818158d4c58131bd8453bb5",
+    "config.py": "1ca00269cca20c020267405eedf922e4f6ab60eb475c88e3db40ff65b27552e6",
+    "corpus.py": "1c365d51dd52ecac015c453c969a111025a97c3bec2bd7e812dd731816552c99",
+    "llm.py": "94d28099fa6d075b8913b299e22038c6e7ce26ef252d8b07523f7315de1636ed",
+    "native_schema.py": "fd7e62ab2529db4a6777d70a8dcf1edf805bed58b41090c6337acb5050ee2e59",
+    "runner.py": "5d89bc6c9a5aca0f0c9b82a653d37e0cfa226787a9d51f667e47e15660f7f172",
+    "run_all.py": "239ad68a5de462c6668a300c993db26e804a48aea4eb03d742f810e4fa23ab2e"
+  },
+  "change": "Native typed tool args and scalar/list fact entries eliminate JSON-inside-JSON; tool permissions unchanged.",
+  "live_calls": 0
+}

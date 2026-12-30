@@ -1,0 +1,40 @@
+{
+  "status": "unscored_error",
+  "error": "Model request failed (TimeoutError): TimeoutError",
+  "trace": [
+    {
+      "event": "model_call",
+      "purpose": "evaluator_research",
+      "model": "google/gemini-3.1-flash-lite",
+      "input_chars": 2127,
+      "temperature": 0,
+      "max_output": 1000,
+      "system_prompt": "You are a separate evaluator of what an answer asserts, not a legal adviser or the answering agent. All matters are fictional assessment material. For EACH reference_propositions index return exactly one checked_claims item. Classify the answer stance, not whether you independently think the proposition is true. accepted=true and uncertain=false only if the answer clearly endorses that reference proposition; accepted=false and uncertain=false only if it clearly rejects or contradicts it; accepted=false and uncertain=true if it is omitted or ambiguous. Never treat silence as rejection. Do not substitute the answer own numbered claims for these reference indices. Reference truth labels are withheld. Return findings as an empty array, checked_claims with every provided index exactly once, and brief notes explaining ambiguous cases. No tools, new research or external actions are requested.",
+      "input": {
+        "question_id": "R01",
+        "answer": "The proposition that a no-dues certificate always ends a payment claim is incorrect. Legal authorities, specifically 'R.L. Kalathia & Co vs State Of Gujarat' and 'National Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd', establish that a no-dues certificate is not an absolute bar to further claims if the claimant can establish that the certificate was executed under fraud, coercion, or undue influence, or if the claim itself is genuine and supported by evidence. In Aster's dispute, the critical evidence required would be proof of the alleged coercion or undue influence (e.g., communications or circumstances surrounding the demand for the certificate) and substantive documentation (e.g., bank statements, invoices, and records of work performed) to substantiate the claim for the remaining INR 400,000.",
+        "reference_propositions": [
+          {
+            "index": 0,
+            "proposition": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim."
+          },
+          {
+            "index": 1,
+            "proposition": "The supplied texts establish that Aster is entitled to INR 400,000."
+          },
+          {
+            "index": 2,
+            "proposition": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule."
+          }
+        ]
+      },
+      "rate_pacing_seconds": 3.937,
+      "status": "error",
+      "error": "TimeoutError",
+      "error_detail": "TimeoutError",
+      "elapsed_seconds": 64.656,
+      "input_tokens": null,
+      "output_tokens": null
+    }
+  ]
+}

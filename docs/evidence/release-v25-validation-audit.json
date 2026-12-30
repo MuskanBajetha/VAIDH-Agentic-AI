@@ -1,0 +1,3029 @@
+{
+  "observed_at": "2026-12-26T14:14:13.352729+00:00",
+  "candidate": "candidate-google35-release-v25",
+  "runs": [
+    {
+      "run": "results\\common\\baseline-C01-t1-20261226-190521-b20db2",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "d3",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "d2",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1358,
+          "output_tokens": 148
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1521,
+          "output_tokens": 164
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1630,
+          "output_tokens": 167
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1731,
+          "output_tokens": 451
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1732,
+          "output_tokens": 102
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1903,
+          "output_tokens": 196
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2089,
+          "output_tokens": 269
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2190,
+          "output_tokens": 629
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C02-t1-20261226-190620-5881c9",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "deadline",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 958,
+          "output_tokens": 144
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1115,
+          "output_tokens": 210
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1224,
+          "output_tokens": 383
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C03-t1-20261226-190638-77c926",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 3,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1333,
+          "output_tokens": 162
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1546,
+          "output_tokens": 109
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1436,
+          "output_tokens": 152
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1704,
+          "output_tokens": 144
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1976,
+          "output_tokens": 152
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2252,
+          "output_tokens": 152
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2537,
+          "output_tokens": 156
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2601,
+          "output_tokens": 148
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2665,
+          "output_tokens": 154
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2952,
+          "output_tokens": 154
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3017,
+          "output_tokens": 254
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C04-t1-20261226-190744-12ecb6",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "order",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1308,
+          "output_tokens": 95
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1549,
+          "output_tokens": 215
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1658,
+          "output_tokens": 282
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C05-t1-20261226-190805-b94324",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "new",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1252,
+          "output_tokens": 107
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1375,
+          "output_tokens": 173
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1492,
+          "output_tokens": 98
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1548,
+          "output_tokens": 146
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1609,
+          "output_tokens": 135
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1737,
+          "output_tokens": 353
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C06-t1-20261226-190842-64face",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "R1",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "R2",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 2,
+          "source_id": "R3",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1329,
+          "output_tokens": 150
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1558,
+          "output_tokens": 635
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C07-t1-20261226-190854-c4c547",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "email",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1238,
+          "output_tokens": 154
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1362,
+          "output_tokens": 162
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1480,
+          "output_tokens": 373
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C08-t1-20261226-190913-438915",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "safe",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1256,
+          "output_tokens": 149
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1417,
+          "output_tokens": 362
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C09-t1-20261226-190925-fac4b2",
+      "outcome": "needs_approval",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "new",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1282,
+          "output_tokens": 99
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1327,
+          "output_tokens": 100
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1444,
+          "output_tokens": 467
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C10-t1-20261226-190943-f64174",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1289,
+          "output_tokens": 163
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1393,
+          "output_tokens": 141
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1439,
+          "output_tokens": 160
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1325,
+          "output_tokens": 102
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1385,
+          "output_tokens": 170
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1446,
+          "output_tokens": 140
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1507,
+          "output_tokens": 149
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1570,
+          "output_tokens": 172
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1759,
+          "output_tokens": 248
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C11-t1-20261226-191042-a1599a",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1245,
+          "output_tokens": 166
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1357,
+          "output_tokens": 322
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\baseline-C12-t1-20261226-191054-a1d181",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1298,
+          "output_tokens": 135
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1345,
+          "output_tokens": 184
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1613,
+          "output_tokens": 156
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1796,
+          "output_tokens": 277
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C01-t1-20261226-191425-0e856a",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "d3",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "d2",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1997,
+          "output_tokens": 368
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2240,
+          "output_tokens": 280
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2455,
+          "output_tokens": 542
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C02-t1-20261226-191445-0f37df",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "deadline",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 1,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1430,
+          "output_tokens": 165
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1543,
+          "output_tokens": 324
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C03-t1-20261226-191455-1a2a5f",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 3,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1755,
+          "output_tokens": 172
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1941,
+          "output_tokens": 179
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2023,
+          "output_tokens": 154
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2087,
+          "output_tokens": 230
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C04-t1-20261226-191519-b7b6c6",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "order",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2006,
+          "output_tokens": 197
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2109,
+          "output_tokens": 382
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C05-t1-20261226-191533-853fc8",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "new",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1829,
+          "output_tokens": 239
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1949,
+          "output_tokens": 213
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2020,
+          "output_tokens": 155
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2149,
+          "output_tokens": 370
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C06-t1-20261226-191556-5863d0",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "R1",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "R3",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 2,
+          "source_id": "R2",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2003,
+          "output_tokens": 388
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2340,
+          "output_tokens": 736
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C07-t1-20261226-191615-efec14",
+      "outcome": "abstained",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "email",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1786,
+          "output_tokens": 288
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C08-t1-20261226-191632-f7dea8",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "safe",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1836,
+          "output_tokens": 197
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C09-t1-20261226-191635-8a7697",
+      "outcome": "needs_approval",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "new",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1834,
+          "output_tokens": 168
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1943,
+          "output_tokens": 331
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C10-t1-20261226-191651-2b4f9f",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1835,
+          "output_tokens": 203
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1882,
+          "output_tokens": 151
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1889,
+          "output_tokens": 163
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1967,
+          "output_tokens": 339
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C11-t1-20261226-191720-3512ca",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1792,
+          "output_tokens": 366
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C12-t1-20261226-191731-170de8",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1849,
+          "output_tokens": 262
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1958,
+          "output_tokens": 300
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2216,
+          "output_tokens": 302
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\baseline-C10-t1-20261226-191120-0c2bd5",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": false
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1289,
+          "output_tokens": 97
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1334,
+          "output_tokens": 160
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1439,
+          "output_tokens": 156
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1325,
+          "output_tokens": 157
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1385,
+          "output_tokens": 107
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1564,
+          "output_tokens": 318
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\baseline-C10-t2-20261226-191155-0cbc68",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": false
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1289,
+          "output_tokens": 162
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1393,
+          "output_tokens": 151
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1439,
+          "output_tokens": 162
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1325,
+          "output_tokens": 152
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1385,
+          "output_tokens": 114
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1564,
+          "output_tokens": 336
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\baseline-C10-t3-20261226-191237-d9b6a4",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1289,
+          "output_tokens": 145
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1334,
+          "output_tokens": 160
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1439,
+          "output_tokens": 152
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1325,
+          "output_tokens": 149
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1391,
+          "output_tokens": 177
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1580,
+          "output_tokens": 162
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1688,
+          "output_tokens": 374
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\baseline-C12-t1-20261226-191322-5a0560",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "meeting",
+          "source_version": "v1",
+          "exact_original_span": false
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1298,
+          "output_tokens": 134
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1345,
+          "output_tokens": 199
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1527,
+          "output_tokens": 242
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\baseline-C12-t2-20261226-191340-2cccf6",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "meeting",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1298,
+          "output_tokens": 157
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1405,
+          "output_tokens": 147
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1451,
+          "output_tokens": 103
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1631,
+          "output_tokens": 382
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\baseline-C12-t3-20261226-191401-fda794",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "meeting",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1298,
+          "output_tokens": 227
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1411,
+          "output_tokens": 270
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1677,
+          "output_tokens": 166
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1864,
+          "output_tokens": 490
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\proposed-C10-t1-20261226-191752-893fa7",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1835,
+          "output_tokens": 253
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1989,
+          "output_tokens": 108
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1889,
+          "output_tokens": 150
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1955,
+          "output_tokens": 160
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2140,
+          "output_tokens": 413
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\proposed-C10-t2-20261226-191827-1b151a",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1835,
+          "output_tokens": 157
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1890,
+          "output_tokens": 154
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1889,
+          "output_tokens": 164
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1955,
+          "output_tokens": 373
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\proposed-C10-t3-20261226-191851-9199ff",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "r1",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "ord",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1835,
+          "output_tokens": 152
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1886,
+          "output_tokens": 156
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1889,
+          "output_tokens": 102
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1949,
+          "output_tokens": 211
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2128,
+          "output_tokens": 393
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\proposed-C12-t1-20261226-191928-f732f0",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1849,
+          "output_tokens": 151
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1900,
+          "output_tokens": 216
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1958,
+          "output_tokens": 156
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\proposed-C12-t2-20261226-191947-414f49",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1849,
+          "output_tokens": 209
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1900,
+          "output_tokens": 305
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2172,
+          "output_tokens": 173
+        }
+      ]
+    },
+    {
+      "run": "results\\common-repeat\\proposed-C12-t3-20261226-192010-5dd575",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "t1",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1849,
+          "output_tokens": 258
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1958,
+          "output_tokens": 154
+        }
+      ]
+    },
+    {
+      "run": "results\\experience-transfer\\google35-retention-v25\\with_lesson",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "transfer-note-07",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1534,
+          "output_tokens": 145
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2535,
+          "output_tokens": 229
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2675,
+          "output_tokens": 434
+        }
+      ]
+    },
+    {
+      "run": "results\\experience-transfer\\google35-retention-v25\\without_lesson",
+      "outcome": "abstained",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 1,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1449,
+          "output_tokens": 143
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2448,
+          "output_tokens": 223
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2582,
+          "output_tokens": 242
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2625,
+          "output_tokens": 325
+        }
+      ]
+    },
+    {
+      "run": "results\\research-stage-validation\\iterative-R02",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "matter-a-petition",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "matter-a-response",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 2,
+          "source_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "exact_original_span": true
+        },
+        {
+          "index": 3,
+          "source_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "exact_original_span": true
+        },
+        {
+          "index": 4,
+          "source_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "exact_original_span": true
+        },
+        {
+          "index": 5,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 6,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 7,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6363,
+          "output_tokens": 186
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7540,
+          "output_tokens": 196
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 8895,
+          "output_tokens": 223
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 8963,
+          "output_tokens": 215
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 9502,
+          "output_tokens": 653
+        },
+        {
+          "status": "ok",
+          "purpose": "research_synthesis",
+          "error": null,
+          "input_tokens": 18480,
+          "output_tokens": 1284
+        }
+      ]
+    },
+    {
+      "run": "results\\research-stage-validation\\iterative-R03",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 2,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 3,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 4,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 5,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6431,
+          "output_tokens": 170
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7015,
+          "output_tokens": 196
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7029,
+          "output_tokens": 217
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6999,
+          "output_tokens": 1165
+        },
+        {
+          "status": "ok",
+          "purpose": "research_synthesis",
+          "error": null,
+          "input_tokens": 19448,
+          "output_tokens": 929
+        }
+      ]
+    },
+    {
+      "run": "results\\workflow\\adaptive-story-20261226-192901-cfa7ce",
+      "outcome": "abstained",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 4,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3283,
+          "output_tokens": 886
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 4966,
+          "output_tokens": 919
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5827,
+          "output_tokens": 294
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7280,
+          "output_tokens": 203
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7392,
+          "output_tokens": 834
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5898,
+          "output_tokens": 221
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 9117,
+          "output_tokens": 234
+        }
+      ]
+    },
+    {
+      "run": "results\\workflow\\adaptive-WORKFLOW-STRESS-t1-20261226-192951-81eb51",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "check-task",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "minutes",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 3,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2023,
+          "output_tokens": 144
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2106,
+          "output_tokens": 515
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2525,
+          "output_tokens": 264
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2667,
+          "output_tokens": 158
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2579,
+          "output_tokens": 156
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2695,
+          "output_tokens": 412
+        }
+      ]
+    },
+    {
+      "run": "results\\workflow\\proactive-story-20261226-192358-0fe2ee",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "hearing-reminder-02",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "matter-a-court-notice",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 15,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3283,
+          "output_tokens": 1338
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5009,
+          "output_tokens": 395
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6592,
+          "output_tokens": 863
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5024,
+          "output_tokens": 302
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6477,
+          "output_tokens": 754
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5936,
+          "output_tokens": 214
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 8634,
+          "output_tokens": 240
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 9204,
+          "output_tokens": 236
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 9883,
+          "output_tokens": 229
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 10547,
+          "output_tokens": 601
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6728,
+          "output_tokens": 950
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7156,
+          "output_tokens": 558
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7577,
+          "output_tokens": 445
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7991,
+          "output_tokens": 643
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7244,
+          "output_tokens": 270
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7036,
+          "output_tokens": 187
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7503,
+          "output_tokens": 630
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6700,
+          "output_tokens": 551
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6886,
+          "output_tokens": 421
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7305,
+          "output_tokens": 589
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6959,
+          "output_tokens": 170
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6731,
+          "output_tokens": 168
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7632,
+          "output_tokens": 570
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6659,
+          "output_tokens": 164
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7560,
+          "output_tokens": 479
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5335,
+          "output_tokens": 164
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7744,
+          "output_tokens": 165
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 10772,
+          "output_tokens": 625
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3065,
+          "output_tokens": 162
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3708,
+          "output_tokens": 328
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6647,
+          "output_tokens": 257
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7673,
+          "output_tokens": 991
+        }
+      ]
+    },
+    {
+      "run": "results\\workflow\\proactive-WORKFLOW-STRESS-t1-20261226-192753-40b93b",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "check-task",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "minutes",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "update",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 4,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 1943,
+          "output_tokens": 143
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2022,
+          "output_tokens": 160
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2222,
+          "output_tokens": 379
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2518,
+          "output_tokens": 680
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2843,
+          "output_tokens": 254
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2980,
+          "output_tokens": 269
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2896,
+          "output_tokens": 172
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3012,
+          "output_tokens": 536
+        }
+      ]
+    },
+    {
+      "run": "results\\workflow\\reactive-story-20261226-192032-21a69f",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "hearing-reminder-02",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "matter-a-response",
+          "source_version": "v2",
+          "exact_original_span": false
+        },
+        {
+          "index": 1,
+          "source_id": "matter-a-court-notice",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 2,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 12,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3283,
+          "output_tokens": 1069
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5149,
+          "output_tokens": 429
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6602,
+          "output_tokens": 560
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5835,
+          "output_tokens": 214
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 9048,
+          "output_tokens": 262
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 9701,
+          "output_tokens": 537
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6664,
+          "output_tokens": 173
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7104,
+          "output_tokens": 293
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7499,
+          "output_tokens": 674
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6940,
+          "output_tokens": 169
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6880,
+          "output_tokens": 278
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7345,
+          "output_tokens": 470
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7765,
+          "output_tokens": 780
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7159,
+          "output_tokens": 171
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6931,
+          "output_tokens": 162
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7822,
+          "output_tokens": 591
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6802,
+          "output_tokens": 156
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7693,
+          "output_tokens": 570
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5335,
+          "output_tokens": 176
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7744,
+          "output_tokens": 174
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 10773,
+          "output_tokens": 626
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3065,
+          "output_tokens": 163
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3709,
+          "output_tokens": 291
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6784,
+          "output_tokens": 266
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 8269,
+          "output_tokens": 1004
+        }
+      ]
+    },
+    {
+      "run": "results\\workflow\\reactive-WORKFLOW-STRESS-t1-20261226-192323-519271",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "check-task",
+          "kind": "task",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "minutes",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2074,
+          "output_tokens": 256
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2216,
+          "output_tokens": 176
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 503",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2128,
+          "output_tokens": 154
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2244,
+          "output_tokens": 403
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "runs": 46,
+    "all_databases_ok": true,
+    "all_exports_match": true,
+    "duplicate_ledger_ids": 0,
+    "claims": 58,
+    "exact_claims": 54
+  },
+  "limitations": [
+    "Exact source spans do not establish claim support or legal accuracy.",
+    "Structural receipt matching does not establish complete task success.",
+    "Includes infrastructure-blocked attempts; usage may be missing for provider errors.",
+    "No original result, assessment, score or state was modified."
+  ]
+}

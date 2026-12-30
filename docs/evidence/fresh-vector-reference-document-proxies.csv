@@ -1,0 +1,5 @@
+question_id,profile,method,top_k,reference_documents_found,reference_documents_total,reference_document_recall,first_reference_document_rank,reciprocal_first_reference_rank,all_returned_spans_exact
+R01,plain,cosine_bge_m3_fresh_query,10,3,4,0.75,1,1.0,True
+R02,plain,cosine_bge_m3_fresh_query,10,2,4,0.5,1,1.0,True
+R01,metadata,cosine_bge_m3_fresh_query,10,1,4,0.25,10,0.1,True
+R02,metadata,cosine_bge_m3_fresh_query,10,0,4,0.0,,0,True

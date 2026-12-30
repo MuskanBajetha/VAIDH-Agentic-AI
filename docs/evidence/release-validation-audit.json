@@ -1,0 +1,295 @@
+{
+  "observed_at": "2026-12-26T14:14:13.612100+00:00",
+  "candidate": "candidate-citation-routing-v26",
+  "runs": [
+    {
+      "run": "results\\action-contract-validation\\story",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [
+        {
+          "action_id": "hearing-reminder-02",
+          "kind": "calendar",
+          "approval_found": true,
+          "payload_hash_matches": true,
+          "saved_effect_matches": true,
+          "source_versions_present": true,
+          "approval_action_matches": true
+        }
+      ],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "matter-a-meeting",
+          "source_version": "v2",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "matter-a-court-notice",
+          "source_version": "v2",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 15,
+      "injected_faults": 1,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3283,
+          "output_tokens": 1145
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 4994,
+          "output_tokens": 915
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5924,
+          "output_tokens": 290
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7377,
+          "output_tokens": 664
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6428,
+          "output_tokens": 246
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7472,
+          "output_tokens": 617
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6607,
+          "output_tokens": 964
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7160,
+          "output_tokens": 149
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7395,
+          "output_tokens": 442
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7800,
+          "output_tokens": 711
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7263,
+          "output_tokens": 171
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7055,
+          "output_tokens": 196
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7522,
+          "output_tokens": 633
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7707,
+          "output_tokens": 469
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 8126,
+          "output_tokens": 830
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6860,
+          "output_tokens": 453
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7272,
+          "output_tokens": 439
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7058,
+          "output_tokens": 166
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6830,
+          "output_tokens": 144
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7968,
+          "output_tokens": 405
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6662,
+          "output_tokens": 153
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7804,
+          "output_tokens": 616
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 5335,
+          "output_tokens": 167
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 7744,
+          "output_tokens": 174
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 10775,
+          "output_tokens": 587
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3065,
+          "output_tokens": 163
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3709,
+          "output_tokens": 305
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6664,
+          "output_tokens": 273
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 8676,
+          "output_tokens": 152
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 8801,
+          "output_tokens": 890
+        }
+      ]
+    },
+    {
+      "run": "results\\citation-routing-validation",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "sc-012e230ed552c956",
+          "source_version": "clean_v1",
+          "exact_original_span": false
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6507,
+          "output_tokens": 560
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "runs": 2,
+    "all_databases_ok": true,
+    "all_exports_match": true,
+    "duplicate_ledger_ids": 0,
+    "claims": 3,
+    "exact_claims": 2
+  },
+  "limitations": [
+    "Exact source spans do not establish claim support or legal accuracy.",
+    "Structural receipt matching does not establish complete task success.",
+    "Includes infrastructure-blocked attempts; usage may be missing for provider errors.",
+    "No original result, assessment, score or state was modified."
+  ]
+}

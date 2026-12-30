@@ -1,0 +1,18 @@
+{
+  "parent": "v22",
+  "release": "v23",
+  "unchanged_modules": {
+    "agent.py": true,
+    "store.py": true,
+    "tools.py": true,
+    "action_contracts.py": true,
+    "research_stages.py": true,
+    "research_synthesis.py": true,
+    "native_schema.py": true,
+    "runner.py": true,
+    "corpus.py": true
+  },
+  "only_core_change": "llm.py transport-error retry classification",
+  "protocol_change": "request timeout60to120seconds",
+  "same_source_not_a_new_workflow_trial": true
+}

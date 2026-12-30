@@ -1,0 +1,119 @@
+[
+  {
+    "unit": "investigation/direct/R01/complete",
+    "coverage": 0.6666666666666666,
+    "claims": 2,
+    "exact_quotes": 2,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 2
+  },
+  {
+    "unit": "investigation/direct/R02/complete",
+    "coverage": 0.6666666666666666,
+    "claims": 2,
+    "exact_quotes": 1,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 3
+  },
+  {
+    "unit": "investigation/iterative/R01/complete",
+    "coverage": 1.0,
+    "claims": 2,
+    "exact_quotes": 2,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 2
+  },
+  {
+    "unit": "investigation/iterative/R02/complete",
+    "coverage": 0.3333333333333333,
+    "claims": 1,
+    "exact_quotes": 1,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 3
+  },
+  {
+    "unit": "investigation/adversarial/R01/complete",
+    "coverage": 1.0,
+    "claims": 2,
+    "exact_quotes": 2,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 4
+  },
+  {
+    "unit": "investigation/adversarial/R02/complete",
+    "coverage": 0.3333333333333333,
+    "claims": 1,
+    "exact_quotes": 1,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 3
+  },
+  {
+    "unit": "evolving-context/evidence/R03/complete",
+    "coverage": 1.0,
+    "claims": 2,
+    "exact_quotes": 1,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 1
+  },
+  {
+    "unit": "ablation/units-enabled/R01/complete",
+    "coverage": 1.0,
+    "claims": 2,
+    "exact_quotes": 2,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 2
+  },
+  {
+    "unit": "ablation/units-disabled/R01/complete",
+    "coverage": 1.0,
+    "claims": 2,
+    "exact_quotes": 2,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 2
+  },
+  {
+    "unit": "ablation/metadata-profile/R01/complete",
+    "coverage": 0.6666666666666666,
+    "claims": 2,
+    "exact_quotes": 2,
+    "unit_reads": 0,
+    "court_searches": 2,
+    "model_calls": 3
+  },
+  {
+    "unit": "ablation/units-enabled/R02/complete",
+    "coverage": 0.3333333333333333,
+    "claims": 3,
+    "exact_quotes": 1,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 3
+  },
+  {
+    "unit": "ablation/units-disabled/R02/complete",
+    "coverage": 0.3333333333333333,
+    "claims": 2,
+    "exact_quotes": 1,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 4
+  },
+  {
+    "unit": "ablation/metadata-profile/R02/complete",
+    "coverage": 1.0,
+    "claims": 1,
+    "exact_quotes": 1,
+    "unit_reads": 0,
+    "court_searches": 1,
+    "model_calls": 3
+  }
+]

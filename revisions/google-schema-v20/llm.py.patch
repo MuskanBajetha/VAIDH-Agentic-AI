@@ -1,0 +1,44 @@
+--- research-stages-v19/llm.py
++++ google-schema-v20/llm.py
+@@ -1,4 +1,4 @@
+-import json, os, re, time, urllib.request, urllib.error
++import copy, json, os, re, time, urllib.request, urllib.error
+ from .config import settings
+ 
+ class ModelError(RuntimeError):
+@@ -23,6 +23,20 @@
+     detail=re.sub(r'(?i)\b(?:sk-or-v1-|gsk_|hf_|AIza)[A-Za-z0-9_\-]{8,}','[REDACTED]',detail)
+     detail=re.sub(r'(?i)Bearer\s+[A-Za-z0-9._\-]+','Bearer [REDACTED]',detail)
+     return ' '.join(detail.split())[:600] or 'No provider error detail was returned.'
++
++def google_serving_schema(schema):
++    """Keep serving grammar compact; the full original schema is validated locally."""
++    result=copy.deepcopy(schema)
++    def clean(node):
++        if not isinstance(node,dict):return
++        for key in ('maxLength','minLength','minItems','maxItems','minimum','maximum'):node.pop(key,None)
++        for value in node.get('properties',{}).values():clean(value)
++        for key in ('items','additionalProperties'):
++            if isinstance(node.get(key),dict):clean(node[key])
++        for key in ('anyOf','oneOf','allOf'):
++            for value in node.get(key,[]):clean(value)
++    clean(result)
++    return result
+ 
+ def parse_json(text):
+     if not isinstance(text,str): raise ModelError('Model returned no usable JSON text',repairable=True)
+@@ -148,7 +162,7 @@
+                 headers={'x-goog-api-key':cfg['key'],'Content-Type':'application/json'}
+                 body={'systemInstruction':{'parts':[{'text':system}]},'contents':[{'parts':[{'text':prompt}]}],
+                     'generationConfig':{'temperature':self.temperature,'maxOutputTokens':self.max_output,'responseMimeType':'application/json'}}
+-                if strict:body['generationConfig']['responseJsonSchema']=schema
++                if strict:body['generationConfig']['responseJsonSchema']=google_serving_schema(schema)
+             else:
+                 endpoints={'groq':'https://api.groq.com/openai/v1/chat/completions','huggingface':'https://router.huggingface.co/v1/chat/completions','openrouter':'https://openrouter.ai/api/v1/chat/completions'}
+                 if cfg['provider'] not in endpoints:raise ModelError('Unsupported chat provider')
+@@ -236,4 +250,5 @@
+                 m=re.search(r'Used\s+([\d,]+)',detail,re.I)
+                 if m:pacer.reconcile(int(m.group(1).replace(',','')))
+             repairable=isinstance(exc,ValueError) or (status==400 and any(x in detail.lower() for x in ('json_validate_failed','failed to validate json','tool_use_failed','tool choice is none','json_schema','schema')))
++            if 'too many states' in detail.lower() or 'schema complexity' in detail.lower():repairable=False
+             raise ModelError(f'Model request failed ({reason}): {detail}',status,retry_after,repairable) from exc

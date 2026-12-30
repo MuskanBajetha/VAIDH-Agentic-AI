@@ -1,0 +1,13 @@
+--- vaidh/corpus.py (frozen v2)
++++ vaidh/corpus.py (post-evaluation validation fix)
+@@ -17,7 +17,9 @@
+     return {r['document_id']:r for r in jsonl(DATA/units()[name]['source_file'])}
+ @functools.lru_cache(maxsize=3)
+ def documents(version='clean_v1'):
+-    path=DATA/'documents/judgments.jsonl' if version=='clean_v1' else DATA/'rag'/('plain' if version=='rag_plain' else 'metadata')/'documents.jsonl'
++    paths={'clean_v1':DATA/'documents/judgments.jsonl','rag_plain':DATA/'rag/plain/documents.jsonl','rag_metadata':DATA/'rag/metadata/documents.jsonl'}
++    if version not in paths: raise ValueError('Unknown court-source version; use clean_v1, rag_plain or rag_metadata.')
++    path=paths[version]
+     return {r['document_id']:r for r in jsonl(path)}
+ @functools.lru_cache(maxsize=2)
+ def chunks(profile):

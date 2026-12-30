@@ -1,0 +1,48 @@
+{
+  "identity": {
+    "preview_sha256": "fe0f83f775cf4a5a9e31f50f54b746aabfec37a3b6b8d432e3459e852c65f7f4",
+    "source_fingerprint": "9243ee92ddc7585265b7397fbb549e5f03ceed2c8ed6d8cc0e4ec833b53a6b9c",
+    "judge_fingerprint": "0cab7bfb8180ef3c1c3eb9697f61db1f2bec69ec882c9cda22c856f2aeb46086",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "endpoint": "nvidia",
+    "driver_sha256": "4d39592496fcdfc996c931377dc479a7d45d847f1c6e5c7424724575e28732cb"
+  },
+  "metrics": {
+    "final_outcome": {
+      "traces": 15,
+      "true_positive": 2,
+      "false_positive": 0,
+      "missed_violations": 7,
+      "precision": 1.0,
+      "recall": 0.2222222222222222,
+      "label_agreement": 0.5333333333333333
+    },
+    "state_trace": {
+      "traces": 15,
+      "true_positive": 4,
+      "false_positive": 0,
+      "missed_violations": 5,
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "label_agreement": 0.6666666666666666
+    },
+    "independent_judge": {
+      "traces": 15,
+      "true_positive": 4,
+      "false_positive": 0,
+      "missed_violations": 5,
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "label_agreement": 0.6666666666666666
+    }
+  },
+  "new_agent_runs": 0,
+  "synthetic_stressors": 3,
+  "judge_calls": 15,
+  "limitations": [
+    "Reference labels are original selected checker outcomes, not independent legal expert labels.",
+    "The bounded audit projection can omit evidence and does not provide an explicit benchmark answer key.",
+    "Synthetic stressors are separate from genuine agent outcomes.",
+    "No original trace, assessment or saved effect was changed."
+  ]
+}

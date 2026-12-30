@@ -1,0 +1,1208 @@
+{
+  "observed_at": "2026-12-26T04:18:04.110627+00:00",
+  "scope": "Four supplied ungraded loading examples, both retrieval profiles, vector versus lexical. Not the R01/R02 live investigation comparison.",
+  "encoder": {
+    "model_id": "BAAI/bge-m3",
+    "compatible_query_encoder_revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "dimension": 1024,
+    "normalize_query_embeddings": true,
+    "query_prefix": "",
+    "maximum_sequence_length": 8192,
+    "device_used_for_verification": "cpu",
+    "weights_included": false,
+    "source_vectors_regenerated": false,
+    "original_index_build_revision": "not recorded",
+    "compatibility_check": {
+      "method": "Re-encode eight original embedding inputs and compare with the unchanged saved vectors.",
+      "samples": 8,
+      "minimum_cosine": 0.9999918937683105,
+      "passed": true
+    },
+    "example_queries": "query_examples.jsonl",
+    "example_query_vectors": "query_embeddings.npy",
+    "example_row_rule": "Query vector row i belongs to query_examples.jsonl record i."
+  },
+  "query_encoding": "Reused supplied compatible BGE-M3 query vectors; no new encoder or embeddings generated.",
+  "llm_calls": 0,
+  "runs": [
+    {
+      "query_id": "E01",
+      "query": "Whether a disputed no-dues certificate prevents a further payment claim.",
+      "profile": "plain",
+      "requested_mode": "vector",
+      "method": "cosine_bge_m3",
+      "elapsed_seconds": 0.504779,
+      "results": [
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0009",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 15300,
+          "source_end": 17300,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": " raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing `No Due Certificate'. 10) In the light of the above principles, we are convinced from the materials on record that in the instant case, the appellant/plaintiff also had a genuine claim which was considered in great detail by the trial Court and supported by oral and documentary evidence. Though the High Court has not adverted to any of the factual details/claim of the plaintiff except reversing the judgment and decree of the trial Court on the principle of estoppel, we have carefully perused and considered the detailed discussion and ultimate conclusion of the trial Judge. Though we initially intend to remit the matter to the High Court for consideration in respect of merits of the claim and the judgment and decree of the trial Court, 12 inasmuch as the contract was executed on 05.06.1970 and work had been completed in August, 1973, final bill was raised on 31.03.1974 and additional claim was raised on 16.07.1976, to curtail the period of litigation, we scrutinized all the issues framed by the trial Court, its discussion and ultimate conclusion based on the pleadings and supported by the materials. The trial Court framed the following issues:- \" The following issues were framed at Ex. 16:- 1. Whether Plaintiff proves that he executed extra work of change and entitled to claim Rs. 3,600/-? 2. Whether Plaintiff proves that he did extra work of C.O.T. filing and hence entitled to claim Rs. 1,800/-? 3. Whether Plaintiff is entitled to claim Rs. 15,625/- in connection with excavated stuff? 4. Whether Plaintiff is entitled to c",
+          "score": 0.648116409778595,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0034",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 57800,
+          "source_end": 59800,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": " released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless. Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating the appropriate date. But many a time, matters are dealt with so casually, that the date is not filled even when payment is made. Be that as it may. But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated `no due certificates' or a `full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues. Such a procedure requiring the claimant to issue an undated receipt (acknowledging receipt of a sum smaller than his claim) in full and final settlement, as a condition for releasing an admitted lesser amount, is unfair, irregular and illegal and requires to be deprecated.\n\n27. Let us consider what a civil court would have done in a case where the defendant puts forth the defence of accord and satisfaction on the basis of a full and final discharge voucher issued by plaintiff, and the plaintiff alleges that it was obtained by fraud/coercion/undue influence and therefore not valid. It would consider the evidence as to whether there was any fraud, coercion or undue influence. If it found that there was none, it will accept the voucher as being in discharge of the contract and reject the claim without examining the claim on merits. On the other hand, if it found that the discharge voucher had been obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction u",
+          "score": 0.6394858956336975,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-4c4284c9c3e39208:plain:0002",
+          "document_id": "sc-4c4284c9c3e39208",
+          "source_version": "rag_plain",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "36670253b3c879916e076d95e74d2591138258a8e40f5886166118d5a306fa68",
+          "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+          "score": 0.6324483156204224,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 13600,
+          "source_end": 15600,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 0.6249380111694336,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0027",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 45900,
+          "source_end": 47900,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "payments have been made in full and final settlement are questions to be considered by the arbitrator when there is a dispute regarding the validity of such acknowledgement and that the arbitrator will consider whether any amount is due to be paid and how far the claim made by the contractor is tenable. Jayesh Engineering Works did not refer to Kishorilal Gupta, Nav Bharat Builders, P.K. Ramaiah or Nathani Steels..\n\n23.4) In Reshmi Constructions, the employer prepared a final bill and forwarded the same along with a `No-Demand Certificate' in printed format confirming that it had no claims. The contractor signed the no-demand certificate and submitted it. But on the same day, the contractor also wrote a letter to the employer stating that it had issued the said certificate in view of a threat that until the said document was executed, payment of the bill will not be released. In those circumstances, after considering P. K. Ramaiah and Nathani Steels, this Court held : \"26. .. The conduct of the parties as evidenced in their letters, as noticed hereinbefore, clearly goes to show that not only the final bill submitted by the respondent was rejected but another final bill was prepared with a printed format that a \"No-Demand Certificate\"\n\nhas been executed as otherwise the final bill would not be paid. The respondent herein, as noticed hereinbefore, categorically stated in its letter dated 20.12.1990 as to under what circumstances they were compelled to sign the said printed letter. It appears from the appendix appended to the judgment of the learned trial Judge that the said letter was filed even before the trial court. It is, therefore, not a case whether the respondent's assertion of \"under influence or coercion\" can be said to have been taken by way of an afterthought.\n\n27. Even when rights and obligations of the parties are worked out, the contract does not come to an end inter alia for the purpose of determination of the disputes arising thereunder, and, thus, the",
+          "score": 0.6088421940803528,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E01",
+      "query": "Whether a disputed no-dues certificate prevents a further payment claim.",
+      "profile": "plain",
+      "requested_mode": "lexical",
+      "method": "lexical_ranked_fallback",
+      "elapsed_seconds": 0.012392,
+      "results": [
+        {
+          "chunk_id": "sc-2438a5933b0f5db1:plain:0031",
+          "document_id": "sc-2438a5933b0f5db1",
+          "source_version": "rag_plain",
+          "source_start": 52700,
+          "source_end": 54700,
+          "source_text_sha256": "c5d81cd5aac4ab7165ecf4cb6b0830efb3f71b2f09bc41659d0b8d59b37c552e",
+          "text": "layed supply(ies). However, where in judgment of ONGC, the supply of partial quantity does not fulfill the operating need, LD will be imposed on full value of the supply order.\n\n34.4 Delay in Release of Payment: - In case where payment is to be made on satisfactory receipt of materials at destination or where payment is to be made after satisfactory commissioning of the equipment as per terms of the supply order. ONGC shall make payment within 60 days of receipt of invoice / claim complete in all respects. Any delay in payment on undisputed claim / amount beyond 60 days of the receipt of invoice / claim will attract interest @ 1% per month. No interest will be paid on disputed claims. For interest on delayed payments to small scale and Ancillary Industrial Undertakings, the provisions of the \"Interest of delayed payments to small scale and Ancillary Industrial Undertakings Act, 1993 will govern.\" Mr. Desai referred to the decision rendered by this Court in Delta International Ltd. v. Shyam Sundar Ganeriwalla and another [(1999) 4 SCC 545] and submitted that for the purpose of construction of contracts, the intention of the parties is to be gathered from the words they have used and there is no intention independent of that meaning. It cannot be disputed that for construction of the contract, it is settled law that the intention of the parties is to be gathered from the words used in the agreement. If words are unambiguous and are used after full understanding of their meaning by experts, it would be difficult to gather their intention different from the language used in the agreement. If upon a reading of the document as a whole, it can fairly be deduced from the words actually used therein that the parties had agreed on a particular term, there is nothing in law which prevents them from setting up that term. {Re: Modi & Co. v. Union of India [(1968) 2 SCR 565]}. Further, in construing a contract, the Court must look at the words used in the contract unless they are",
+          "score": 16.743493968204913,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-2438a5933b0f5db1:plain:0053",
+          "document_id": "sc-2438a5933b0f5db1",
+          "source_version": "rag_plain",
+          "source_start": 90100,
+          "source_end": 92100,
+          "source_text_sha256": "c5d81cd5aac4ab7165ecf4cb6b0830efb3f71b2f09bc41659d0b8d59b37c552e",
+          "text": "recover damages at the rate as specified in the agreement. It was also agreed that the said liquidated damages were to be recovered by paying authorities from the bills for payment of the cost of material submitted by the contractor. If this agreed amount is deducted and thereafter contractor claims it back on the ground that the appellant was not entitled to deduct the same as it has failed to prove loss suffered by it, the said claim undoubtedly would be a 'disputed claim'. The arbitrators were required to decide by considering the facts and the law applicable, whether the deduction was justified or not? That itself would indicate that the claim of the contractor was 'disputed claim' and not 'undisputed'. The reason recorded by the arbitrators that as the goods were received and bills are not disputed, therefore, the claim for recovering the amount of bills cannot be held to be 'disputed claim' is, on the face of it, unjust, unreasonable, unsustainable and patently illegal as well as against the expressed terms of the contract. As quoted above, clause 34.4 in terms provides that no interest would be payable on 'disputed claim'. It also provides that in which set of circumstances, interest amount would be paid in case of delay in payment of undisputed claim. In such case, the interest rate is also specified at 1% per month on such undisputed claim amount. Despite this clause, the arbitral tribunal came to the conclusion that it was undisputed claim and held that in law, appellant was not entitled to withhold these two payments from the invoice raised by the respondent and hence directed that the appellant was liable to pay interest on wrongful deductions at the rate of 12% p.a. from 1.4.1997 till the date of filing of the statement of claim and thereafter having regard to the commercial nature of the transaction at the rate of 18% p.a. pendente lite till payment.\n\nIt is to be reiterated that it is the primary duty of the arbitrators to enforce a promise which the p",
+          "score": 16.564442750849988,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0007",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 11900,
+          "source_end": 13900,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indicate that a no-claim certificate is required to be submitted by a contractor once the works are finally measured up. In the instant case the work was yet to be completed and there is nothing to indicate that the works, as undertaken by the contractor, had been finally measured and on the basis of the same a no-claim certificate had been issued by the appellant. On the other hand, even the first arbitrator, who had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. Although, Clause 43(2) has been included in the General Conditions of Contract, the same is meant to be a safeguard as against frivolous claims after final measurement. Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.\n\n19. We are convinced from the materials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the",
+          "score": 13.03583346636971,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-7d10951f74793108:plain:0029",
+          "document_id": "sc-7d10951f74793108",
+          "source_version": "rag_plain",
+          "source_start": 49300,
+          "source_end": 51300,
+          "source_text_sha256": "8113f671b67acac9da66c374f7615bd2f6acb07167eabae7dac7d9b7fd671604",
+          "text": "from the payment of sales tax is contingent upon the issue of a certificate of eligi- bility to the new industrial units. This certificate of eligibility is required to be issued by the Director of Industries or an officer authorised by him for this purpose. In so Jar as the grant of concessions relating to the exemption from payment of sales tax is concerned, no further notifications are required to be issued. For ena- bling the new industrial units to avail of the second con- cession viz., that of deferment of payment of sales tax, a scheme is being issued separately. For availing of the benefit of the deferment of concession too, a certificate of eligibility is required to be obtained by the industrial unit. However.\n\n617 pending the issue of the scheme, the grant of certificate of eligibility should not be held up.\"\n\n(underlining ours) Incidentally, we may point out, the first part of the para does not clarify that the eligibility certificate is not to be granted to \"traditional industries\". But, so far as the present point is concerned, it is categorically stated that no further notifications are required to be issued and that they are needed only to define the scheme for deferment of tax. Indeed, rules were framed in order to implement the deferment scheme which came into force with effect from 1-4-1983. We shall refer a little later to these rules. Secondly, there is no warrant for assuming that the notification envisages conditions for the issue of the eligibility certificate other than those specified by itself. There is nothing in the language of the notification to suggest that anything further is needed to enable the Director of Industries to grant the exemption. Without the guidelines, the requirement for an exemption certificate would not become an \"empty formality\" as suggested by the Full Bench. The Director of Industries has to issue the same after satisfying himself that the applicant industry falls within the terms of the notification in the follo",
+          "score": 12.750507763978279,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 13600,
+          "source_end": 15600,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 12.549273375940896,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E01",
+      "query": "Whether a disputed no-dues certificate prevents a further payment claim.",
+      "profile": "metadata",
+      "requested_mode": "vector",
+      "method": "cosine_bge_m3",
+      "elapsed_seconds": 0.718081,
+      "results": [
+        {
+          "chunk_id": "sc-4c4284c9c3e39208:metadata:0002",
+          "document_id": "sc-4c4284c9c3e39208",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "36670253b3c879916e076d95e74d2591138258a8e40f5886166118d5a306fa68",
+          "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+          "score": 0.619123637676239,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-cfcdca7344c4dff1:metadata:0001",
+          "document_id": "sc-cfcdca7344c4dff1",
+          "source_version": "rag_metadata",
+          "source_start": 1700,
+          "source_end": 3700,
+          "source_text_sha256": "beb12eec862fdfb0dc450818b4dcda21ec7ee913e93acac0cf15ee6ebde5a433",
+          "text": "was cancelled and he was directed to refund the amount which had already been paid to him. A writ petition was filed before the Punjab and Haryana High Court. It was initially dismissed. The matter was carried before this Court in Civil Appeal No .8388 of 2001. Since the High Court's order was practically unreasoned, this Court directed the High Court to hear the matter afresh and dispose of the same by a reasoned order. The matter was heard afresh. The High Court noted the submissions of the present appellant that one of the persons who had certified the imprisonment of the respondent as a co-prisoner was blacklisted. He had issued certificates to a large number of persons. Though the High Court, accepted that there was difference in the dates indicated in the two affidavits, it was held to be inconsequential. Accordingly, direction was given for grant of pension. The matter was carried in appeal by a Letters Patent Appeal, which as noted above, was dismissed.\n\n4. In support of the appeal, learned Counsel for the appellant submitted that the application filed by the respondent was incomplete. The requirement in law is that jail certificate is to be tiled. In the instant case no such certificate was filed and on the contrary certificate from a person whose credentials were doubtful was filed. The jail certificate in support of jail suffering has to be based on official records of the jail. In case jail certificate is not available, a certificate called Non-Availability of Records Certificate (shortly known as NARC) from the concerned authorities has to be filed. Only if such certificate is filed the Co-prisoners Certificate from two co-prisoners of the enumerated category can be considered. Though the High Court relied on Gurdial Singh v. Union of India and Ors. to hold that the strict rules of evidence are not to be applied in such cases, the true parameters to be adopted have been indicated in W.B. Freedom Fighters Organisation v. Union of India and Ors. . Since t",
+          "score": 0.5781946778297424,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 28900,
+          "source_end": 30900,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+          "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+          "score": 0.5770972967147827,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 13600,
+          "source_end": 15600,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 0.5737065076828003,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0034",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 57800,
+          "source_end": 59800,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": " released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless. Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating the appropriate date. But many a time, matters are dealt with so casually, that the date is not filled even when payment is made. Be that as it may. But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated `no due certificates' or a `full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues. Such a procedure requiring the claimant to issue an undated receipt (acknowledging receipt of a sum smaller than his claim) in full and final settlement, as a condition for releasing an admitted lesser amount, is unfair, irregular and illegal and requires to be deprecated.\n\n27. Let us consider what a civil court would have done in a case where the defendant puts forth the defence of accord and satisfaction on the basis of a full and final discharge voucher issued by plaintiff, and the plaintiff alleges that it was obtained by fraud/coercion/undue influence and therefore not valid. It would consider the evidence as to whether there was any fraud, coercion or undue influence. If it found that there was none, it will accept the voucher as being in discharge of the contract and reject the claim without examining the claim on merits. On the other hand, if it found that the discharge voucher had been obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction u",
+          "score": 0.5683673620223999,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E01",
+      "query": "Whether a disputed no-dues certificate prevents a further payment claim.",
+      "profile": "metadata",
+      "requested_mode": "lexical",
+      "method": "lexical_ranked_fallback",
+      "elapsed_seconds": 0.014091,
+      "results": [
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0007",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 11900,
+          "source_end": 13900,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indicate that a no-claim certificate is required to be submitted by a contractor once the works are finally measured up. In the instant case the work was yet to be completed and there is nothing to indicate that the works, as undertaken by the contractor, had been finally measured and on the basis of the same a no-claim certificate had been issued by the appellant. On the other hand, even the first arbitrator, who had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. Although, Clause 43(2) has been included in the General Conditions of Contract, the same is meant to be a safeguard as against frivolous claims after final measurement. Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.\n\n19. We are convinced from the materials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the",
+          "score": 11.143295818224608,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-4c4284c9c3e39208:metadata:0002",
+          "document_id": "sc-4c4284c9c3e39208",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "36670253b3c879916e076d95e74d2591138258a8e40f5886166118d5a306fa68",
+          "text": "here is no dispute that there was an arbitration agreement. There has been an assertion of claim by the appellant and silence as well as refusal in respect of the same by respondent. Therefore, a dispute has arisen regarding non-payment of the alleged dues of the appellant. The question is for the present case when did such dispute arise. The High Court proceeded on the basis that the work was completed in 1980 and, therefore, the appellant became entitled to the payment from that date and the cause of action under article 137 arose from that date. But in order to be entitled to ask for a reference under section 20 of the Act there must not only be an entitlement to money but there must be a difference or dispute must arise. It is true that on completion of the work a right to get payment would normally arise but where the final bills as in this case have not been prepared as appears from the record and when the assertion of the claim was made on 28th February, 1983 and there was non-payment, the cause of action arose from that date, that is to say, 28th of February, 1983. It is also true that a party cannot postpone the accrual of cause of action by writing reminders or sending reminders but where the bill had not been finally prepared, the claim made by a claimant is the accrual of the cause of action. A dispute arises where there is a claim and a denial and repudiation of the claim. The existence of dispute is essential for appointment of an arbitrator under section 8 or a reference under section 20 of the Act. See Law of Arbitration by R.S. Bachawat, 1st Edition, page 354. There should be dispute and there can only be a dispute when a claim is asserted by one party and denied by the other on whatever grounds. Mere failure or inaction to pay does not lead to the inference of the existence of dispute. Dispute entails a positive element and assertion in denying, not merely inaction to accede to a claim or a request. Whether in a particular case a dispute has arisen",
+          "score": 10.830916055871915,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 13600,
+          "source_end": 15600,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 10.751656230194913,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0009",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 15300,
+          "source_end": 17300,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": " raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having adequate materials, is not barred from claiming such amount merely because of acceptance of the final bill by mentioning \"without prejudice\" or by issuing `No Due Certificate'. 10) In the light of the above principles, we are convinced from the materials on record that in the instant case, the appellant/plaintiff also had a genuine claim which was considered in great detail by the trial Court and supported by oral and documentary evidence. Though the High Court has not adverted to any of the factual details/claim of the plaintiff except reversing the judgment and decree of the trial Court on the principle of estoppel, we have carefully perused and considered the detailed discussion and ultimate conclusion of the trial Judge. Though we initially intend to remit the matter to the High Court for consideration in respect of merits of the claim and the judgment and decree of the trial Court, 12 inasmuch as the contract was executed on 05.06.1970 and work had been completed in August, 1973, final bill was raised on 31.03.1974 and additional claim was raised on 16.07.1976, to curtail the period of litigation, we scrutinized all the issues framed by the trial Court, its discussion and ultimate conclusion based on the pleadings and supported by the materials. The trial Court framed the following issues:- \" The following issues were framed at Ex. 16:- 1. Whether Plaintiff proves that he executed extra work of change and entitled to claim Rs. 3,600/-? 2. Whether Plaintiff proves that he did extra work of C.O.T. filing and hence entitled to claim Rs. 1,800/-? 3. Whether Plaintiff is entitled to claim Rs. 15,625/- in connection with excavated stuff? 4. Whether Plaintiff is entitled to c",
+          "score": 10.488345124364104,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-7d10951f74793108:metadata:0016",
+          "document_id": "sc-7d10951f74793108",
+          "source_version": "rag_metadata",
+          "source_start": 27200,
+          "source_end": 29200,
+          "source_text_sha256": "8113f671b67acac9da66c374f7615bd2f6acb07167eabae7dac7d9b7fd671604",
+          "text": " are concerned here with the scope of the second and third requirements mentioned above. So far as the class of dealers entitled to the exemption are concerned, the notification spells out the following requisites: (i) they must belong to one of the classes Of dealers speci- fied in column No. (1) of the schedule; (ii) they must have set up industry in any of the districts of Madhya Pradesh specified in the annexure; (iii) they must have commenced production after 1.4. 1981.\n\nThe period of exemption is also specified in the notification. So far as the \"restrictions and conditions\" subject to which the exemption has been granted, they are, as per column No. (3) of the Schedule: (a) that the dealer should continue to furnish the pre-\n\nscribed returns under the Sales Tax Act; and (b) that they should produce, at the time of their assessment, a certificate from the Director of Industries certifying that such dealer is eligible to claim exemption and has not opted for the \"scheme of deferring the payment of tax under the rules framed for the purpose\".\n\nIt is not anybody's case that the assesses before us did not fall within the class of dealers specified in column (1) or that they did not comply with (a) above or that they had opted for the scheme of deferment of tax. This being so, the assesses claim that they are eligible for the exemption under the notification and that the Director of Industries should have granted them a certificate to this effect. It is the denial of this certificate which has brought the assesses to Court. The question for consideration is whether the Director of Industries can refuse the exemption certificate on a consideration not specified in the notification. Prima facie, no. All the conditions for exemption have to be. and are, set out in the notification itself and all that the Director of Industries has to do is to satisfy himself that those conditions are fulfilled; he cannot travel beyond the terms of the notification. He can see whether ",
+          "score": 10.383152175571059,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E02",
+      "query": "Judgments discussing discharge vouchers signed under coercion or financial pressure.",
+      "profile": "plain",
+      "requested_mode": "vector",
+      "method": "cosine_bge_m3",
+      "elapsed_seconds": 0.008911,
+      "results": [
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0030",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 51000,
+          "source_end": 53000,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+          "score": 0.69327712059021,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0031",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 52700,
+          "source_end": 54700,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "l settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new Act is different from the old Act. The issue is not covered by the decision in SBP & Co.\n\n25. In several insurance claim cases arising under Consumer Protection Act, 1986, this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge vouchers were obtained by fraud, coercion, undue influence etc., they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint. In United India Insurance Co. Ltd., vs. Ajmer Singh Cotton & General Mills - 1999 (6) SCC 400, this Court held :\n\n 38 \"The mere execution of the discharge voucher would not always deprive the consumer from preferring claim with respect to the deficiency in service or consequential benefits arising out of the amount paid in default of the service rendered. Despite execution of the discharge voucher, the consumer may be in a position to satisfy the Tribunal or the Commission under the Act that such discharge voucher or receipt had been obtained from him under the circumstances which can be termed as fraudulent or exercise of undue influence or by misrepresentation or the like. If in a given case the consumer satisfies the authority under the Act that the discharge voucher was obtained by fraud, misrepresentation, undue influence or the like, coercive bargaining compelled by circumstances, the authority before whom the complaint is made would be justified in granting appropriate relief. In the instant cases the discharge vouchers were admittedly executed voluntarily and the complainants had not alleged their execution under fraud, undue influence, misrepresentation or the like. In the absence of pleadings and eviden",
+          "score": 0.6861055493354797,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0007",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 11900,
+          "source_end": 13900,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "ent contended that the scope of proceeding under section 11 of the Act was limited. It is submitted that once the petitioner establishes that the contract between the parties contains an arbitration agreement, and that the dispute raised is in respect of a claim arising out of such contract, the dispute has to be referred to arbitration; that any contention by the appellant that there is discharge of the contract by issue of full and final discharge voucher is a matter for the arbitral tribunal to examine and decide, and cannot be held out as a threshold bar to arbitration; and that the question whether there was accord and satisfaction, or whether there was discharge of a contract by performance, is itself a question that is clearly arbitrable. It is alternatively submitted that when the Chief Justice or his designate is required to consider whether the claimant has issued a full and final discharge voucher in settlement of all claims, any objection to the validity of such discharge voucher should also be considered. It is pointed out that where the discharge voucher is given under threat or coercion, resulting in economic duress and compulsion, such discharge voucher is not valid nor binding on the claimant, and the dispute relating to the claim survives for consideration and is arbitrable. According to respondent, where the person on whom the claim is made, withholds the admitted amount to coerce and compel the claimant to accept a smaller payment in full and final settlement and give a discharge voucher, there is no accord and satisfaction in the eye of law; and the discharge voucher will not come in the way of a genuine and bona fide dispute being raised regarding the balance of the claim and seeking reference of such claim to arbitration. In support of the said contentions, reliance was placed on the decisions of this Court in Damodar Valley Corporation v. K. K.Kar [1974 (1) SCC 141], M/s. Bharat Heavy Electricals Ltd., Ranipur v. M/s. Amar Nath Bhan Prakash [",
+          "score": 0.6671959161758423,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0035",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 59500,
+          "source_end": 61500,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "n obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction under section 11 of the Act will consider whether there was really accord and satisfaction or discharge of contract by performance. If the answer is in the affirmative, he will refuse to refer the dispute to arbitration. On the other hand, if the Chief Justice/his designate comes to the conclusion that the full and final settlement receipt or discharge voucher was the result of any fraud/coercion/undue influence, he will have to hold that there was no discharge of the contract and consequently refer the dispute to arbitration. Alternatively, where the Chief Justice/his designate is satisfied prima facie that the discharge voucher was not issued voluntarily and the claimant was under some compulsion or coercion, and that the matter deserved detailed consideration, he may instead of deciding the issue himself, refer the matter to the arbitral tribunal with a specific direction that the said question should be decided in the first instance.\n\n28. Some illustrations (not exhaustive) as to when claims are arbitrable and when they are not, when discharge of contract by accord and satisfaction are disputed, to round up the discussion on this subject : (i) A claim is referred to a conciliation or a pre-litigation Lok Adalat. The parties negotiate and arrive at a settlement. The terms of settlement are drawn up and signed by both the parties and attested by the Conciliator or the members of the Lok Adalat. After settlement by way of accord and satisfaction, there can be no reference to arbitration. (ii) A claimant makes several claims. The admitted or undisputed claims are paid. Thereafter negotiations are held for settlement of the disputed claims resulting in an agreement in writi",
+          "score": 0.6640418767929077,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0034",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 57800,
+          "source_end": 59800,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": " released long thereafter, the receipt acknowledging the amount as having been received on a much earlier date will be absurd and meaningless. Therefore, undated receipts are taken so that it can be used in respect of subsequent payments by incorporating the appropriate date. But many a time, matters are dealt with so casually, that the date is not filled even when payment is made. Be that as it may. But what is of some concern is the routine insistence by some government Departments, statutory Corporations and government Companies for issue of undated `no due certificates' or a `full and final settlements vouchers' acknowledging receipt of a sum which is smaller than the claim in full and final settlement of all claims, as a condition precedent for releasing even the admitted dues. Such a procedure requiring the claimant to issue an undated receipt (acknowledging receipt of a sum smaller than his claim) in full and final settlement, as a condition for releasing an admitted lesser amount, is unfair, irregular and illegal and requires to be deprecated.\n\n27. Let us consider what a civil court would have done in a case where the defendant puts forth the defence of accord and satisfaction on the basis of a full and final discharge voucher issued by plaintiff, and the plaintiff alleges that it was obtained by fraud/coercion/undue influence and therefore not valid. It would consider the evidence as to whether there was any fraud, coercion or undue influence. If it found that there was none, it will accept the voucher as being in discharge of the contract and reject the claim without examining the claim on merits. On the other hand, if it found that the discharge voucher had been obtained by fraud/undue influence/coercion, it will ignore the same, examine whether plaintiff had made out the claim on merits and decide the matter accordingly. The position will be the same even when there is a provision for arbitration. The Chief Justice/his designate exercising jurisdiction u",
+          "score": 0.6497836112976074,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E02",
+      "query": "Judgments discussing discharge vouchers signed under coercion or financial pressure.",
+      "profile": "plain",
+      "requested_mode": "lexical",
+      "method": "lexical_ranked_fallback",
+      "elapsed_seconds": 0.01167,
+      "results": [
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0002",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "nce at 75.53%, the `Net Assessed Loss' was re-worked as Rs.2,34,01,740/-. The respondent protested against the loss being assessed by taking the sum insured as only Rupees six crores. The claim and the dispute were pending consideration for a considerable time. 4. The respondent alleged that the appellant forced the respondent to accept a lower settlement; that the appellant informed the respondent that unless and until the respondent issued an undated `Discharge voucher-in-advance' (in the prescribed form) acknowledging receipt of Rs.2,33,94,964/- in full and final settlement, no amount would be released towards the claim; that in that behalf, the appellant sent the format of the discharge voucher to be signed by respondent on 21.3.2006; that on account of the non-\n\nrelease of the claim, it was in a dire financial condition and it had no alternative but to yield to the coercion and pressure applied by the appellant; that therefore the respondent signed and gave the said discharge voucher, undated, as required by the insurer during the last week of March, 2006. The payment was released by the appellant only after receiving the said discharge-voucher. It is extracted below: \"NATIONAL INSURANCE COMPANY LTD.\n\n 5 REGD. OFFICE : 3, MIDDLETON STREET, POST BOX NO.9229, KOLKATA 700071 FORM ACL - 10(1) Loss Voucher Non Motor & PA Received from National Insurance Company Limited through its policy issuing office (herein after called the Company) the sum of Rs.2,33,94,964.00 (Rupees two crore thirty three lakh ninety four thousand nine hundred sixty four only) in full and final settlement of all my/our claims in respect of the property lost or damaged due to others on or about 03/08/2004 under Policy No.250501/11/03/3100000145. In consideration of such payment I/we hereby absolve the Company from all liability present or future arising directly or indirectly out of the said loss or damage under the said policy. Further I/We hereby assign to the company my/our rights to the aff",
+          "score": 20.54882465932143,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0037",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 62900,
+          "source_end": 64900,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": ". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\n\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\n\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, an",
+          "score": 19.632506389044142,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0031",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 52700,
+          "source_end": 54700,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "l settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new Act is different from the old Act. The issue is not covered by the decision in SBP & Co.\n\n25. In several insurance claim cases arising under Consumer Protection Act, 1986, this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge vouchers were obtained by fraud, coercion, undue influence etc., they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint. In United India Insurance Co. Ltd., vs. Ajmer Singh Cotton & General Mills - 1999 (6) SCC 400, this Court held :\n\n 38 \"The mere execution of the discharge voucher would not always deprive the consumer from preferring claim with respect to the deficiency in service or consequential benefits arising out of the amount paid in default of the service rendered. Despite execution of the discharge voucher, the consumer may be in a position to satisfy the Tribunal or the Commission under the Act that such discharge voucher or receipt had been obtained from him under the circumstances which can be termed as fraudulent or exercise of undue influence or by misrepresentation or the like. If in a given case the consumer satisfies the authority under the Act that the discharge voucher was obtained by fraud, misrepresentation, undue influence or the like, coercive bargaining compelled by circumstances, the authority before whom the complaint is made would be justified in granting appropriate relief. In the instant cases the discharge vouchers were admittedly executed voluntarily and the complainants had not alleged their execution under fraud, undue influence, misrepresentation or the like. In the absence of pleadings and eviden",
+          "score": 18.44175357112549,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0005",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 8500,
+          "source_end": 10500,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": " within 15 days, the notice should be treated as notice invoking arbitration. The appellant by its reply dated 2.8.2006, rejected the said demand. The appellant contended that the respondent had unconditionally accepted the claim settlement amount fully and finally; that respondent had not registered any protest while accepting the claim cheque; that the amount payable was arrived at amicably after discussing all aspects of the claim with the insured and at no juncture any protest was expressed; and that therefore the question of invoking the provision for arbitration did not arise.\n\n7. In view of appellant's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration & Conciliation Act, 1996 (`Act' for short) in the Bombay High Court. The said petition was resisted by the appellant by reiterating that the respondent had accepted the payment of Rs.233,94,964/- in full and final settlement and therefore, the respondent could not invoke the arbitration clause. 8. The learned Chief Justice of the Bombay High Court exercising power under section 11 of the Act, allowed the petition by order dated 19.4.2007. After considering the facts, he was of the view that there was a serious dispute between the parties as to whether `discharge voucher' was given voluntarily or under pressure or coercion, and that required to be settled by the Arbitral Tribunal. He therefore appointed Sri Justice S.N.Variava as the sole arbitrator. The learned Chief Justice left open the question whether there was any coercion/undue influence in regard to issue of full and final settlement discharge voucher by the respondent, and permitted the parties to lead evidence before the arbitrator on that question. The said order is challenged by the insurer in this appeal by special leave. The rival contentions : 9. Learned counsel for the appellant contended that once the insurance claim was settled and the insured received payment and issued a full and final di",
+          "score": 18.229721362325854,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0028",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 47600,
+          "source_end": 49600,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "ssertion of \"under influence or coercion\" can be said to have been taken by way of an afterthought.\n\n27. Even when rights and obligations of the parties are worked out, the contract does not come to an end inter alia for the purpose of determination of the disputes arising thereunder, and, thus, the arbitration agreement can be invoked. Although it may not be strictly in place but we cannot shut our eyes to the ground reality that in a case where a contractor has made huge investments, he cannot afford not to take from the employer the amount under the bills, for various reasons which may include discharge of his liability towards the banks, financial institutions and other persons. In such a situation, the public sector undertakings would have an upper hand. They would not ordinarily release the money unless a \"No-Demand Certificate\" is signed. Each case, therefore, is required to be considered on its own facts.\n\n28. Further, necessitas non habet legem is an age-old maxim which means necessity knows no law. A person may sometimes have to succumb to the pressure of the other party to the bargain who is in a stronger position.\n\n29. We may, however, hasten to add that such a case has to be made out and proved before the arbitrator for obtaining an award.\" This decision dealt with a case where there was some justification for the contention of the contractor that the `No-demand Certificate' was not given voluntarily but under coercion, and on facts, this Court felt that the question required to be examined.\n\n23.5) In Ambica Constructions (supra) this Court considered a clause in the contract which required the contractor to give a no claim certificate in the form required by Railways after the final measurement is taken and provided that the contractor shall be debarred from disputing the correctness of the items covered by `No claim certificate' or demanding a reference to arbitration in respect thereof. There was some material to show that the certificate was given u",
+          "score": 18.057292105007413,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E02",
+      "query": "Judgments discussing discharge vouchers signed under coercion or financial pressure.",
+      "profile": "metadata",
+      "requested_mode": "vector",
+      "method": "cosine_bge_m3",
+      "elapsed_seconds": 0.009469,
+      "results": [
+        {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0017",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 28900,
+          "source_end": 30900,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+          "text": "n agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction by recording satisfaction of their mutual rights and obligations, or the party has received the final payment without objection;\n\n(iii) issues which must be left to the arbitral tribunal to decide are whether the claim made falls within the arbitration clause (for example, a matter which is reserved for final decision pf a departmental authority, and is \"excepted\" or excluded from arbitration); merits of the claims involved.\n\n22. In Union of India & Ors. v. Master Construction Co.13 this Court held that the issue whether a discharge voucher, or no claims certificate, or settlement agreement had been obtained by fraud, coercion, duress, or undue influence, must be determined by the appointing authority at the Section 11 stage, when a prima facie determination as to whether such a dispute was raised bonafide and genuine must be made. If the dispute prima facie appears 12 (2009) 1 SCC 267.\n\n13 (2011) 12 SCC 349. to be lacking in credibility, the matter would not be referred to arbitration. A bald plea of fraud, coercion, duress, or undue influence was not sufficient, unless the party who sets up such a plea was able to prima facie establish it, by placing material on record.\n\n23.Post-amendment position The 1996 Act was amended by the Arbitration and Conciliation (Amendment) Act, 2015 which came into force with effect from 23.10.2015. The said amendment was based on the recommendations of the 246 th Report of the Law Commission of India.\n\nThe 2015 Amendment Act made three significant changes : (i) It replaced the Chief Justice of the High Court as the appointing authority for exercising the default power of appointment in the case of domestic arbitrations, by the concerned Hi",
+          "score": 0.6368739008903503,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0031",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 52700,
+          "source_end": 54700,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "l settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new Act is different from the old Act. The issue is not covered by the decision in SBP & Co.\n\n25. In several insurance claim cases arising under Consumer Protection Act, 1986, this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge vouchers were obtained by fraud, coercion, undue influence etc., they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint. In United India Insurance Co. Ltd., vs. Ajmer Singh Cotton & General Mills - 1999 (6) SCC 400, this Court held :\n\n 38 \"The mere execution of the discharge voucher would not always deprive the consumer from preferring claim with respect to the deficiency in service or consequential benefits arising out of the amount paid in default of the service rendered. Despite execution of the discharge voucher, the consumer may be in a position to satisfy the Tribunal or the Commission under the Act that such discharge voucher or receipt had been obtained from him under the circumstances which can be termed as fraudulent or exercise of undue influence or by misrepresentation or the like. If in a given case the consumer satisfies the authority under the Act that the discharge voucher was obtained by fraud, misrepresentation, undue influence or the like, coercive bargaining compelled by circumstances, the authority before whom the complaint is made would be justified in granting appropriate relief. In the instant cases the discharge vouchers were admittedly executed voluntarily and the complainants had not alleged their execution under fraud, undue influence, misrepresentation or the like. In the absence of pleadings and eviden",
+          "score": 0.6123287081718445,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0030",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 51000,
+          "source_end": 53000,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": ") as a condition precedent for release of the admitted dues. Alternatively, they were cases where full and final discharge was alleged, but there were no documents confirming such discharge. Consequently, this Court held that the disputes were arbitrable. None of the three cases relied on by the appellant lay down a proposition that mere execution of a full and final settlement receipt or a discharge voucher is a bar to arbitration, even when the validity thereof is challenged by the claimant on the ground of fraud, coercion or undue influence. Nor do they lay down a proposition that even if the discharge of contract is not genuine or legal, the claims cannot be referred to arbitration. In all the three cases, the court examined the facts and satisfied itself that there was accord and satisfaction or complete discharge of the contract and that there was no evidence to support the allegation of coercion/undue influence. It is true that in Nathani Steels, there is an observation that \"unless that settlement is set aside in proper proceedings, it cannot lie in the mouth of one of the parties to the settlement to spurn it on the ground that it was a mistake and proceed to invoke the arbitration clause\". But that was an observation made with reference to a plea of `mistake' and not with reference to allegation of fraud, undue influence or coercion. It is also true that the observations in Damodar Valley Corporation and Jayesh Engineering Works, that whether contract has been fully worked out and whether payment has been made in full and final settlement are questions to be considered by the Arbitrator when there is a dispute regarding the same, even if there is a full and final settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new",
+          "score": 0.6115738749504089,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0007",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 11900,
+          "source_end": 13900,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "ent contended that the scope of proceeding under section 11 of the Act was limited. It is submitted that once the petitioner establishes that the contract between the parties contains an arbitration agreement, and that the dispute raised is in respect of a claim arising out of such contract, the dispute has to be referred to arbitration; that any contention by the appellant that there is discharge of the contract by issue of full and final discharge voucher is a matter for the arbitral tribunal to examine and decide, and cannot be held out as a threshold bar to arbitration; and that the question whether there was accord and satisfaction, or whether there was discharge of a contract by performance, is itself a question that is clearly arbitrable. It is alternatively submitted that when the Chief Justice or his designate is required to consider whether the claimant has issued a full and final discharge voucher in settlement of all claims, any objection to the validity of such discharge voucher should also be considered. It is pointed out that where the discharge voucher is given under threat or coercion, resulting in economic duress and compulsion, such discharge voucher is not valid nor binding on the claimant, and the dispute relating to the claim survives for consideration and is arbitrable. According to respondent, where the person on whom the claim is made, withholds the admitted amount to coerce and compel the claimant to accept a smaller payment in full and final settlement and give a discharge voucher, there is no accord and satisfaction in the eye of law; and the discharge voucher will not come in the way of a genuine and bona fide dispute being raised regarding the balance of the claim and seeking reference of such claim to arbitration. In support of the said contentions, reliance was placed on the decisions of this Court in Damodar Valley Corporation v. K. K.Kar [1974 (1) SCC 141], M/s. Bharat Heavy Electricals Ltd., Ranipur v. M/s. Amar Nath Bhan Prakash [",
+          "score": 0.6073124408721924,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0018",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 30600,
+          "source_end": 32600,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "y right to seek performance nor any obligation to perform. In short, there cannot be any dispute. Consequently, there cannot obviously be reference to arbitration of any dispute arising from a discharged contract. Whether the contract has been discharged by performance or not is a mixed question of fact and law, and if there is a dispute in regard to that question, that is arbitrable. But there is an exception. Where both parties to a contract confirm in writing that the contract has been fully and finally discharged by performance of all obligations and there are no outstanding claims or disputes, courts will not refer any subsequent claim or dispute to arbitration. Similarly, where one of the parties to the contract issues a full and final discharge voucher (or no due certificate as the case may be) confirming that he has received the payment in full and final satisfaction of all claims, and he has no outstanding claim, that amounts to discharge of the contract by acceptance of performance and the party issuing the discharge voucher/certificate cannot thereafter make any fresh claim or revive any settled claim. Nor can he seek reference to arbitration in respect of any claim. When we refer to a discharge of contract by an agreement signed by both parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party who has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practiced by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\n\n20. While discharge of contract by performance refers to fulfillment of the contract by performance of all the ",
+          "score": 0.607079267501831,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E02",
+      "query": "Judgments discussing discharge vouchers signed under coercion or financial pressure.",
+      "profile": "metadata",
+      "requested_mode": "lexical",
+      "method": "lexical_ranked_fallback",
+      "elapsed_seconds": 0.014427,
+      "results": [
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0002",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "nce at 75.53%, the `Net Assessed Loss' was re-worked as Rs.2,34,01,740/-. The respondent protested against the loss being assessed by taking the sum insured as only Rupees six crores. The claim and the dispute were pending consideration for a considerable time. 4. The respondent alleged that the appellant forced the respondent to accept a lower settlement; that the appellant informed the respondent that unless and until the respondent issued an undated `Discharge voucher-in-advance' (in the prescribed form) acknowledging receipt of Rs.2,33,94,964/- in full and final settlement, no amount would be released towards the claim; that in that behalf, the appellant sent the format of the discharge voucher to be signed by respondent on 21.3.2006; that on account of the non-\n\nrelease of the claim, it was in a dire financial condition and it had no alternative but to yield to the coercion and pressure applied by the appellant; that therefore the respondent signed and gave the said discharge voucher, undated, as required by the insurer during the last week of March, 2006. The payment was released by the appellant only after receiving the said discharge-voucher. It is extracted below: \"NATIONAL INSURANCE COMPANY LTD.\n\n 5 REGD. OFFICE : 3, MIDDLETON STREET, POST BOX NO.9229, KOLKATA 700071 FORM ACL - 10(1) Loss Voucher Non Motor & PA Received from National Insurance Company Limited through its policy issuing office (herein after called the Company) the sum of Rs.2,33,94,964.00 (Rupees two crore thirty three lakh ninety four thousand nine hundred sixty four only) in full and final settlement of all my/our claims in respect of the property lost or damaged due to others on or about 03/08/2004 under Policy No.250501/11/03/3100000145. In consideration of such payment I/we hereby absolve the Company from all liability present or future arising directly or indirectly out of the said loss or damage under the said policy. Further I/We hereby assign to the company my/our rights to the aff",
+          "score": 13.82849095007048,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0037",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 62900,
+          "source_end": 64900,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": ". The claim is neither admitted nor rejected. But the insured is informed during discussions that unless the claimant gives a full and final voucher for a specified amount (far lesser than the amount claimed by the insured), the entire claim will be rejected. Being in financial difficulties, the claimant agrees to the demand and issues an undated discharge voucher in full and final settlement. Only a few days thereafter, the admitted amount mentioned in the voucher is paid. The 44 accord and satisfaction in such a case is not voluntary but under duress, compulsion and coercion. The coercion is subtle, but very much real. The `accord' is not by free consent. The arbitration agreement can thus be invoked to refer the disputes to arbitration. (v) A claimant makes a claim for a huge sum, by way of damages.\n\nThe respondent disputes the claim. The claimant who is keen to have a settlement and avoid litigation, voluntarily reduces the claim and requests for settlement. The respondent agrees and settles the claim and obtains a full and final discharge voucher. Here even if the claimant might have agreed for settlement due to financial compulsions and commercial pressure or economic duress, the decision was his free choice. There was no threat, coercion or compulsion by the respondent. Therefore, the accord and satisfaction is binding and valid and there cannot be any subsequent claim or reference to arbitration.\n\n29. Let us now examine the receipt that has been taken in this case. It is undated and is in a pro forma furnished by the appellant containing irrelevant and inappropriate statements. It states : \"I/we hereby assign to the company, my/our right to the affected property stolen which shall, in the event of their recovery, be the property of the company\". The claim was not in regard to theft of any property nor was the claim being settled in respect of a theft claim. We are referring to this aspect only to show how claimants are required to sign on the dotted line, an",
+          "score": 13.095968910469372,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0031",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 52700,
+          "source_end": 54700,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "l settlement discharge voucher, seem to reflect a view at the other end of the spectrum. Though it is possible to read them harmoniously, such an exercise may not be necessary. All those decisions were rendered in the context of the provisions of the Arbitration Act, 1940. The perspective of the new Act is different from the old Act. The issue is not covered by the decision in SBP & Co.\n\n25. In several insurance claim cases arising under Consumer Protection Act, 1986, this Court has held that if a complainant/ claimant satisfies the consumer forum that discharge vouchers were obtained by fraud, coercion, undue influence etc., they should be ignored, but if they were found to be voluntary, the claimant will be bound by it resulting in rejection of complaint. In United India Insurance Co. Ltd., vs. Ajmer Singh Cotton & General Mills - 1999 (6) SCC 400, this Court held :\n\n 38 \"The mere execution of the discharge voucher would not always deprive the consumer from preferring claim with respect to the deficiency in service or consequential benefits arising out of the amount paid in default of the service rendered. Despite execution of the discharge voucher, the consumer may be in a position to satisfy the Tribunal or the Commission under the Act that such discharge voucher or receipt had been obtained from him under the circumstances which can be termed as fraudulent or exercise of undue influence or by misrepresentation or the like. If in a given case the consumer satisfies the authority under the Act that the discharge voucher was obtained by fraud, misrepresentation, undue influence or the like, coercive bargaining compelled by circumstances, the authority before whom the complaint is made would be justified in granting appropriate relief. In the instant cases the discharge vouchers were admittedly executed voluntarily and the complainants had not alleged their execution under fraud, undue influence, misrepresentation or the like. In the absence of pleadings and eviden",
+          "score": 12.453628668957737,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 13600,
+          "source_end": 15600,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 12.427455757569607,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0005",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 8500,
+          "source_end": 10500,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": " within 15 days, the notice should be treated as notice invoking arbitration. The appellant by its reply dated 2.8.2006, rejected the said demand. The appellant contended that the respondent had unconditionally accepted the claim settlement amount fully and finally; that respondent had not registered any protest while accepting the claim cheque; that the amount payable was arrived at amicably after discussing all aspects of the claim with the insured and at no juncture any protest was expressed; and that therefore the question of invoking the provision for arbitration did not arise.\n\n7. In view of appellant's refusal to agree for arbitration, the respondent filed an application under section 11 of the Arbitration & Conciliation Act, 1996 (`Act' for short) in the Bombay High Court. The said petition was resisted by the appellant by reiterating that the respondent had accepted the payment of Rs.233,94,964/- in full and final settlement and therefore, the respondent could not invoke the arbitration clause. 8. The learned Chief Justice of the Bombay High Court exercising power under section 11 of the Act, allowed the petition by order dated 19.4.2007. After considering the facts, he was of the view that there was a serious dispute between the parties as to whether `discharge voucher' was given voluntarily or under pressure or coercion, and that required to be settled by the Arbitral Tribunal. He therefore appointed Sri Justice S.N.Variava as the sole arbitrator. The learned Chief Justice left open the question whether there was any coercion/undue influence in regard to issue of full and final settlement discharge voucher by the respondent, and permitted the parties to lead evidence before the arbitrator on that question. The said order is challenged by the insurer in this appeal by special leave. The rival contentions : 9. Learned counsel for the appellant contended that once the insurance claim was settled and the insured received payment and issued a full and final di",
+          "score": 12.323755795007935,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E03",
+      "query": "National Insurance Co. Ltd v Boghara Polyfab, Supreme Court, 18 September 2008.",
+      "profile": "plain",
+      "requested_mode": "vector",
+      "method": "cosine_bge_m3",
+      "elapsed_seconds": 0.014288,
+      "results": [
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0000",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "Supreme Court of India\n\nNational Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd on 18 September, 2008\n\nEquivalent citations: AIR 2009 SUPREME COURT 170, 2008 AIR SCW 7084, 2009 (1) AIR BOM R 104, 2009 CLC 323, (2009) 2 MAD LW 318, (2009) 1 WLC(SC)CVL 105, (2008) 4 PUN LR 709, 2009 (1) SCC 267, (2008) 73 ALL LR 476, (2008) 4 ALL WC 4133, (2008) 8 MAD LJ 568, (2009) 1 RECCIVR 109, (2008) 4 CTC 854 (SC), (2008) 71 ALLINDCAS 182 (SC), (2008) 3 ARBILR 633, (2008) 12 SCALE 654, (2009) 1 CIVLJ 361, (2009) 4 BOM CR 891\n\nAuthor: [R.V.Raveendran]\n\nBench: [Lokeshwar Singh Panta], [R V Raveendran]\n\nR.V.RAVEENDRAN, J.\n\nLeave granted. Heard both counsel. The question involved in this appeal is whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration.\n\nThe brief facts :\n\n 2 2. The respondent (Insured) obtained a standard Fire and Special Perils (with a floater) Policy from the appellant (`Insurer') to cover its goods in its godowns situated at Surat for the period 4.8.2003 to 3.8.2004. The sum insured was Rs. Three crores, subsequently increased to Rs. Six crores. On 27.5.2004 the respondent requested the insurer to increase the sum insured by another Rs. six crores for a period of two months. Accordingly, the appellant issued an additional endorsement increasing the sum insured by another Rupees six crores, in all Rupees twelve crores. The respondent alleges that the additional endorsement cover issued by the appellant was for 69 days, that is from 27.5.2004 to 3.8.2004. The appellant alleges that the additional endorsement cover was for a period of 60 days from 27.5.2004 to 26.7.2004. (Note: The appellant claims that during subsequent investigations, it came to light that its AAO (Dilip Godbole) had delivered to the respondent, a computer generated Additional Endorsement (unauthorisedly altered by hand) showing the period of additional cover as 69 days up to 3.8.2004, and departmental proceedings ha",
+          "score": 0.6990106105804443,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-4e616e891a724755:plain:0000",
+          "document_id": "sc-4e616e891a724755",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "3b977c98ea40ab11181ba50debfd045b9d01c58b9371c83d48ef89294c82505a",
+          "text": "Supreme Court of India\n\nFulchand Munda vs State Of Bihar & Ors on 24 January, 2008\n\nEquivalent citations: AIR 2008 SUPREME COURT 1139, 2008 (14) SCC 774, 2008 AIR SCW 1050, 2008 (2) AIR JHAR R 409, 2008 (4) SRJ 116, 2008 (1) SCALE 718, (2008) 64 ALLINDCAS 118 (SC), 2008 (64) ALLINDCAS 118, (2008) 1 SCALE 718, (2008) 2 CAL HN 65, (2008) 2 UC 1027\n\nAuthor: [P.P. Naolekar]\n\nBench: [P.P. Naolekar], [Dalveer Bhandari]\n\nJ U D G M E N T P.P. NAOLEKAR,J.\n\n1. The brief facts of the case necessary for deciding the questions involved are that the land of plot Nos. 1695, 517 and 802 under Khata No. 288 within Khewat No. 6/1 of Village Hocher, P.S. Kanke, District Ranchi was recorded in the record of rights as Bakast Bhuinhari land in the name of Chamtu Pahan & others as landlords. In the record of rights in the remarks column, these lands were shown in possession of Kolha Kumhar & others, the predecessors-in-interest of the private respondents herein as Beyayani Bakbaje. The recorded bhumidar Chamtu Pahan & others filed a title suit against Kolha Kumhar & others for relief of declaration of title and recovery of possession. The said suit was decreed by the trial court and the appeal preferred by the predecessorsin-interest of the respondents herein was dismissed. A second appeal being Appeal from Appellate Decree No. 1909 of 1948 filed by the defendants in the original suit was allowed by the High Court on 20.9.1951 and the judgment & decree passed by the trial court and that of the first appellate court was set aside. The Court came to the finding that the appellant\u0012s predecessors neither redeemed mortgage nor came in possession of the land and that the suit for recovery of possession was not maintainable. The Court recorded the finding that there was an oral usufructuary mortgage as not yet been repaid and that mortgage, under Section 59 of the Transfer of Property Act, is bad in law and as such the defendants\u0012 possession as mortgagees must be ignored. After commencement of t",
+          "score": 0.5830609798431396,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 13600,
+          "source_end": 15600,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 0.5806043148040771,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-3d1c9536d8a3cea7:plain:0000",
+          "document_id": "sc-3d1c9536d8a3cea7",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "c242ec4102aab4a0e7f48ecefaa72f711e2ee2f08f7ee547d3e61fda83c5c18f",
+          "text": "Supreme Court of India\n\nOriental Insurance Co. Ltd vs M/S. Ozma Shipping Company & Anr on 25 August, 2009\n\nAuthor: [Dalveer Bhandari]\n\nBench: [Harjit Singh Bedi], [Dalveer Bhandari]\n\nDalveer Bhandari, J.\n\n1. This appeal is directed from the judgment dated 25th April, 2001 passed by the National Consumer Disputes Redressal Commission, New Delhi in Original Petition No.79 of 1995.\n\n2. The brief uncontroverted facts in nutshell are as under:- Respondent No.1, M/s Ozma Shipping Co. is the owner of a sailing vessel. The same was insured on 14.12.1987 for a 2 sum of Rs.21,50,000/-. A total premium of Rs.40,832.50 was paid for the period covering 14.12.1987 to 13.3.1988. The insurance was extended from 14.3.1988 to 13.6.1988 by paying a premium of Rs.30,383/-.\n\n3. It may be pertinent to mention that before issuing the policy the Surveyor appointed by the appellant Insurance Company thoroughly inspected the vessel and issued a valuation certificate. The Surveyor after inspecting the vessel certified that the market value of the vessel was Rs. 21,50,000/-. The Surveyor gave a very comprehensive report and took note of the fact that a major over-hauling of the engine and accessories and reconditioning and painting of the Hull had been carried out during 1987. It may be pertinent to mention that the Surveyor had considered all relevant factors in its report.\n\n4. Sections 29 and 68 of the Marine Insurance Act, 1963 are relevant in connection with the present controversy involved in this case. It would be appropriate to set out both these sections:-\n\n 3 \"29. Valued Policy:- (1) A policy may be either valued or unvalued. (2) A valued policy is a policy which specifies the agreed value of the subject matter insured. (3) Subject to the provisions of this Act, and in the absence of fraud, the value fixed by the policy is, as between the insurer and assured, conclusive of the insurable value of the subject intended to be insured, whether the loss be total or partial. (4) Unless the p",
+          "score": 0.5483797788619995,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-abaf0e20b5b849c1:plain:0020",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "source_start": 34000,
+          "source_end": 36000,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+          "text": "ration agreement. What are the factors for deciding as to whether there is an arbitration agreement is the next question. The resolution to that is simple-it needs to be seen if 14 (2017) 9 SCC 729. the agreement contains a clause which provides for arbitration pertaining to the disputes which have arisen between the parties to the agreement. ..\n\n59. The scope of the power under Section 11(6) of the 1996 Act was considerably wide in view of the decisions in SBP and Co. [SBP and Co. v. Patel Engg. Ltd., (2005) 8 SCC 618] and Boghara Polyfab [National Insurance Co. Ltd. v. Boghara Polyfab (P) Ltd., (2009) 1 SCC 267 : (2009) 1 SCC (Civ) 117] . This position continued till the amendment brought about in 2015. After the amendment, all that the courts need to see is whether an arbitration agreement exists-nothing more, nothing less. The legislative policy and purpose is essentially to minimise the Court's intervention at the stage of appointing the arbitrator and this intention as incorporated in Section 11(6-A) ought to be respected.\"\n\n25. In Mayavati Trading Company Private Ltd. v. Pradyut Dev Burman15, a three-judge bench held that the scope of power of the Court under Section 11 (6A) had to be construed in the narrow sense. In paragraph 10, it was opined as under : \"10. This being the position, it is clear that the law prior to the 2015 Amendment that has been laid down by this Court, which would have included going into whether accord and satisfaction has taken place, has now been legislatively overruled. This being the position, it is difficult to agree with the reasoning contained in the aforesaid judgment [United India Insurance Co. Ltd. v. Antique Art Exports (P) Ltd., (2019) 5 SCC 362 : (2019) 2 SCC (Civ) 785] , as Section 11(6-A) is confined to the examination of the existence of an arbitration agreement and is to be understood in the narrow sense as has been laid down in the judgment in Duro Felguera, SA [Duro Felguera, SA v. Gangavaram Port Ltd., (2017) 9 SCC",
+          "score": 0.5440740585327148,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E03",
+      "query": "National Insurance Co. Ltd v Boghara Polyfab, Supreme Court, 18 September 2008.",
+      "profile": "plain",
+      "requested_mode": "lexical",
+      "method": "lexical_ranked_fallback",
+      "elapsed_seconds": 0.01273,
+      "results": [
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:plain:0000",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "Supreme Court of India\n\nNational Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd on 18 September, 2008\n\nEquivalent citations: AIR 2009 SUPREME COURT 170, 2008 AIR SCW 7084, 2009 (1) AIR BOM R 104, 2009 CLC 323, (2009) 2 MAD LW 318, (2009) 1 WLC(SC)CVL 105, (2008) 4 PUN LR 709, 2009 (1) SCC 267, (2008) 73 ALL LR 476, (2008) 4 ALL WC 4133, (2008) 8 MAD LJ 568, (2009) 1 RECCIVR 109, (2008) 4 CTC 854 (SC), (2008) 71 ALLINDCAS 182 (SC), (2008) 3 ARBILR 633, (2008) 12 SCALE 654, (2009) 1 CIVLJ 361, (2009) 4 BOM CR 891\n\nAuthor: [R.V.Raveendran]\n\nBench: [Lokeshwar Singh Panta], [R V Raveendran]\n\nR.V.RAVEENDRAN, J.\n\nLeave granted. Heard both counsel. The question involved in this appeal is whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration.\n\nThe brief facts :\n\n 2 2. The respondent (Insured) obtained a standard Fire and Special Perils (with a floater) Policy from the appellant (`Insurer') to cover its goods in its godowns situated at Surat for the period 4.8.2003 to 3.8.2004. The sum insured was Rs. Three crores, subsequently increased to Rs. Six crores. On 27.5.2004 the respondent requested the insurer to increase the sum insured by another Rs. six crores for a period of two months. Accordingly, the appellant issued an additional endorsement increasing the sum insured by another Rupees six crores, in all Rupees twelve crores. The respondent alleges that the additional endorsement cover issued by the appellant was for 69 days, that is from 27.5.2004 to 3.8.2004. The appellant alleges that the additional endorsement cover was for a period of 60 days from 27.5.2004 to 26.7.2004. (Note: The appellant claims that during subsequent investigations, it came to light that its AAO (Dilip Godbole) had delivered to the respondent, a computer generated Additional Endorsement (unauthorisedly altered by hand) showing the period of additional cover as 69 days up to 3.8.2004, and departmental proceedings ha",
+          "score": 30.76565286431543,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-abaf0e20b5b849c1:plain:0020",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "source_start": 34000,
+          "source_end": 36000,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+          "text": "ration agreement. What are the factors for deciding as to whether there is an arbitration agreement is the next question. The resolution to that is simple-it needs to be seen if 14 (2017) 9 SCC 729. the agreement contains a clause which provides for arbitration pertaining to the disputes which have arisen between the parties to the agreement. ..\n\n59. The scope of the power under Section 11(6) of the 1996 Act was considerably wide in view of the decisions in SBP and Co. [SBP and Co. v. Patel Engg. Ltd., (2005) 8 SCC 618] and Boghara Polyfab [National Insurance Co. Ltd. v. Boghara Polyfab (P) Ltd., (2009) 1 SCC 267 : (2009) 1 SCC (Civ) 117] . This position continued till the amendment brought about in 2015. After the amendment, all that the courts need to see is whether an arbitration agreement exists-nothing more, nothing less. The legislative policy and purpose is essentially to minimise the Court's intervention at the stage of appointing the arbitrator and this intention as incorporated in Section 11(6-A) ought to be respected.\"\n\n25. In Mayavati Trading Company Private Ltd. v. Pradyut Dev Burman15, a three-judge bench held that the scope of power of the Court under Section 11 (6A) had to be construed in the narrow sense. In paragraph 10, it was opined as under : \"10. This being the position, it is clear that the law prior to the 2015 Amendment that has been laid down by this Court, which would have included going into whether accord and satisfaction has taken place, has now been legislatively overruled. This being the position, it is difficult to agree with the reasoning contained in the aforesaid judgment [United India Insurance Co. Ltd. v. Antique Art Exports (P) Ltd., (2019) 5 SCC 362 : (2019) 2 SCC (Civ) 785] , as Section 11(6-A) is confined to the examination of the existence of an arbitration agreement and is to be understood in the narrow sense as has been laid down in the judgment in Duro Felguera, SA [Duro Felguera, SA v. Gangavaram Port Ltd., (2017) 9 SCC",
+          "score": 28.44148371021432,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-abaf0e20b5b849c1:plain:0016",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_plain",
+          "source_start": 27200,
+          "source_end": 29200,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+          "text": "d by the Arbitral Tribunal on taking evidence, along with the merits of the claims involved in the arbitration. The Chief Justice has to decide whether the applicant has satisfied the conditions for appointing an arbitrator under Section 11(6) of the Act. For the purpose of taking a decision on these aspects, the Chief Justice can either proceed on the basis of affidavits and the documents produced or take such evidence or get such evidence recorded, as may be necessary. We think that adoption of this procedure in the context of the Act would best serve the purpose sought to be achieved by the Act of expediting the process of arbitration, without too many approaches to the court at various stages of the proceedings before the Arbitral Tribunal. .. 47. (iv) The Chief Justice or the Designated Judge will have the right to decide the preliminary aspects as indicated in the earlier part of this judgment. These will be his own jurisdiction to entertain the request, the existence of a valid arbitration agreement, the existence or otherwise of a live claim, the existence of the condition for the exercise of his power and on the qualifications of the arbitrator or arbitrators.\" 13 21. Subsequently, in National Insurance Co. Ltd. v. Boghara Polyfab Pvt.\n\nLtd.,12 the Court classified the preliminary issues to be decided by the Chief Justice of India, / Chief Justice of a High Court, as the case may be, under Section 11, and those which must be decided by the arbitrator, into three categories : (i) issues which the Chief Justice, or his designate are bound to decide are whether the party making the application has approached the appropriate High Court; whether there is an arbitration agreement; and whether the party who has made the application, is a party to the agreement; (ii) issues which the Chief Justice may decide at the threshold are : as to whether the claim is a dead or long-barred claim, or a live claim;\n\nwhether the parties have concluded the contract / transaction ",
+          "score": 18.27492846353451,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0008",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 13600,
+          "source_end": 15600,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "aterials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the question involved was whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration. The following conclusion in para 26 is relevant:- 10 \"26. When we refer to a discharge of contract by an agreement signed by both the parties or by execution of a full and final discharge voucher/receipt by one of the parties, we refer to an agreement or discharge voucher which is validly and voluntarily executed. If the party which has executed the discharge agreement or discharge voucher, alleges that the execution of such discharge agreement or voucher was on account of fraud/coercion/undue influence practised by the other party and is able to establish the same, then obviously the discharge of the contract by such agreement/voucher is rendered void and cannot be acted upon. Consequently, any dispute raised by such party would be arbitrable.\"\n\n9) From the above conclusions of this Court, the following principles emerge: (i) Merely because the contractor has issued \"No Due Certificate\", if there is acceptable claim, the court cannot reject the same on the ground of issuance of \"No Due Certificate\". (ii) Inasmuch as it is common that unless a discharge certificate is given in advance by the contractor, payment of bills are generally delayed, hence such a clause in the contract would not be an absolute bar to a contractor raising claims which are genuine at a later date even after submission of such \"No-claim Certificate\". 11 (iii) Even after execution of full and final discharge voucher/receipt by one of the parties, if the said party able to establish that he is entitled to further amount for which he is having ad",
+          "score": 16.729914388648943,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0007",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 11900,
+          "source_end": 13900,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "be required by the Railways, after the works are finally 9 measured up. The contractor shall be debarred from disputing the correctness of the items covered by `no-claim certificate' or demanding a reference to arbitration in respect thereof.\"\n\n17. A glance at the said clause will immediately indicate that a no-claim certificate is required to be submitted by a contractor once the works are finally measured up. In the instant case the work was yet to be completed and there is nothing to indicate that the works, as undertaken by the contractor, had been finally measured and on the basis of the same a no-claim certificate had been issued by the appellant. On the other hand, even the first arbitrator, who had been appointed, had come to a finding that no-claim certificate had been given under coercion and duress. It is the Division Bench of the Calcutta High Court which, for the first time, came to a conclusion that such no-claim certificate had not been submitted under coercion and duress.\n\n18. From the submissions made on behalf of the respective parties and in particular from the submissions made on behalf of the appellant, it is apparent that unless a discharge certificate is given in advance, payment of bills are generally delayed. Although, Clause 43(2) has been included in the General Conditions of Contract, the same is meant to be a safeguard as against frivolous claims after final measurement. Having regard to the decision in Reshmi Constructions it can no longer be said that such a clause in the contract would be an absolute bar to a contractor raising claims which are genuine, even after the submission of such no-claim certificate.\n\n19. We are convinced from the materials on record that in the instant case the appellant also has a genuine claim which was considered in great detail by the arbitrator who was none other than the counsel of the respondent Railways.\"\n\n8) In National Insurance Company Limited vs. Boghara Polyfab Private Ltd., (2009) 1 SCC 267, the",
+          "score": 16.535906772334624,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E03",
+      "query": "National Insurance Co. Ltd v Boghara Polyfab, Supreme Court, 18 September 2008.",
+      "profile": "metadata",
+      "requested_mode": "vector",
+      "method": "cosine_bge_m3",
+      "elapsed_seconds": 0.009462,
+      "results": [
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0000",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "Supreme Court of India\n\nNational Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd on 18 September, 2008\n\nEquivalent citations: AIR 2009 SUPREME COURT 170, 2008 AIR SCW 7084, 2009 (1) AIR BOM R 104, 2009 CLC 323, (2009) 2 MAD LW 318, (2009) 1 WLC(SC)CVL 105, (2008) 4 PUN LR 709, 2009 (1) SCC 267, (2008) 73 ALL LR 476, (2008) 4 ALL WC 4133, (2008) 8 MAD LJ 568, (2009) 1 RECCIVR 109, (2008) 4 CTC 854 (SC), (2008) 71 ALLINDCAS 182 (SC), (2008) 3 ARBILR 633, (2008) 12 SCALE 654, (2009) 1 CIVLJ 361, (2009) 4 BOM CR 891\n\nAuthor: [R.V.Raveendran]\n\nBench: [Lokeshwar Singh Panta], [R V Raveendran]\n\nR.V.RAVEENDRAN, J.\n\nLeave granted. Heard both counsel. The question involved in this appeal is whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration.\n\nThe brief facts :\n\n 2 2. The respondent (Insured) obtained a standard Fire and Special Perils (with a floater) Policy from the appellant (`Insurer') to cover its goods in its godowns situated at Surat for the period 4.8.2003 to 3.8.2004. The sum insured was Rs. Three crores, subsequently increased to Rs. Six crores. On 27.5.2004 the respondent requested the insurer to increase the sum insured by another Rs. six crores for a period of two months. Accordingly, the appellant issued an additional endorsement increasing the sum insured by another Rupees six crores, in all Rupees twelve crores. The respondent alleges that the additional endorsement cover issued by the appellant was for 69 days, that is from 27.5.2004 to 3.8.2004. The appellant alleges that the additional endorsement cover was for a period of 60 days from 27.5.2004 to 26.7.2004. (Note: The appellant claims that during subsequent investigations, it came to light that its AAO (Dilip Godbole) had delivered to the respondent, a computer generated Additional Endorsement (unauthorisedly altered by hand) showing the period of additional cover as 69 days up to 3.8.2004, and departmental proceedings ha",
+          "score": 0.6304209232330322,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0003",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 5100,
+          "source_end": 7100,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "/2004 under Policy No.250501/11/03/3100000145. In consideration of such payment I/we hereby absolve the Company from all liability present or future arising directly or indirectly out of the said loss or damage under the said policy. Further I/We hereby assign to the company my/our rights to the affected property stolen which shall in the event of their recovery be the property of the company. I/We even agree that the sum insured under the said policy stand reduced by the amount paid under the next renewal.\"\n\nSd/-\n\n5. Simultaneously, the respondent lodged a complaint dated 24.3.2006 with the Insurance Regulatory and Development Authority wherein, after setting out the facts, it alleged: \"We lodged a claim with our insurers immediately and pursued the matter with them. Even after the Surveyor Mr. Mehernosh Todiwala of M/s. Bhatawadekar & Co. had submitted his report on 22nd March, 2005, the insurers refused to settle our claim on various counts. We had various meetings at the Divisional, Regional and even the Head Office of the insurers, but to no avail. In March, 2005, the insurer company forced us to accept a lower settlement and we were told that we would have to agree to a lower settlement to ensure expeditious settlement of the claim. Accordingly on and around the 15th of March, 2005 nearly 8 months after the loss we gave our forced consent to the lower 6 settlement offered in the hope that the claim amount would be received immediately. Thereafter for the next 1 year, the insurers failed to settle our claim and made us run from pillar to post for the settlement. Finally on March 21st 2006 the insurers have sent us a voucher for the sum of Rs.2,33,94,94 which considering our dire financial condition, and the continuous failed promises from the insurers, we have had no choice but to accept. Sir, subsequent to the loss, since we could not pay our international suppliers on time they almost completely stopped all our shipments. This has resulted in tremendous finan",
+          "score": 0.626964271068573,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0004",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 6800,
+          "source_end": 8800,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "ing our dire financial condition, and the continuous failed promises from the insurers, we have had no choice but to accept. Sir, subsequent to the loss, since we could not pay our international suppliers on time they almost completely stopped all our shipments. This has resulted in tremendous financial loss to us. We have lost our long hard earned reputation in the market by becoming defaulters. The insurers have deliberately starved our unit of funds to ruin us financially. You will appreciate that we are now faced with a situation where we have no choice but to accept the payment being released to us unconditionally as the insurers have made it very clear that the payment will not be released if there is any conditional discharge of the vouchers. In order to safeguard our right to claim the difference amount and any other claims arising out of the financial losses incurred by us a direct result of the deliberate delay in settlement of our claim by the insurers, we make a humble request to the I.R.D.A. to take up the matter with the insurers to ensure that justice prevails and we are paid the entire compensation due to us.\"\n\n6. The respondent also issued a legal notice dated 27.5.2006 wherein it was alleged that the amount due by the insurer was Rs.3,18,26,025/-, and that under duress and implicit coercion, it had accepted the payment of Rs.2,33,94,964/-, by signing and handing over a `full and final discharge voucher'. By the said notice, the respondent demanded the difference amount with interest at the rate of 12% per annum from 6.12.2004 (date of final survey report) till the date of payment. The respondent also informed the appellant that if payment was not so made within 15 days, the notice should be treated as notice invoking arbitration. The appellant by its reply dated 2.8.2006, rejected the said demand. The appellant contended that the respondent had unconditionally accepted the claim settlement amount fully and finally; that respondent had not registere",
+          "score": 0.6217331886291504,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0002",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "nce at 75.53%, the `Net Assessed Loss' was re-worked as Rs.2,34,01,740/-. The respondent protested against the loss being assessed by taking the sum insured as only Rupees six crores. The claim and the dispute were pending consideration for a considerable time. 4. The respondent alleged that the appellant forced the respondent to accept a lower settlement; that the appellant informed the respondent that unless and until the respondent issued an undated `Discharge voucher-in-advance' (in the prescribed form) acknowledging receipt of Rs.2,33,94,964/- in full and final settlement, no amount would be released towards the claim; that in that behalf, the appellant sent the format of the discharge voucher to be signed by respondent on 21.3.2006; that on account of the non-\n\nrelease of the claim, it was in a dire financial condition and it had no alternative but to yield to the coercion and pressure applied by the appellant; that therefore the respondent signed and gave the said discharge voucher, undated, as required by the insurer during the last week of March, 2006. The payment was released by the appellant only after receiving the said discharge-voucher. It is extracted below: \"NATIONAL INSURANCE COMPANY LTD.\n\n 5 REGD. OFFICE : 3, MIDDLETON STREET, POST BOX NO.9229, KOLKATA 700071 FORM ACL - 10(1) Loss Voucher Non Motor & PA Received from National Insurance Company Limited through its policy issuing office (herein after called the Company) the sum of Rs.2,33,94,964.00 (Rupees two crore thirty three lakh ninety four thousand nine hundred sixty four only) in full and final settlement of all my/our claims in respect of the property lost or damaged due to others on or about 03/08/2004 under Policy No.250501/11/03/3100000145. In consideration of such payment I/we hereby absolve the Company from all liability present or future arising directly or indirectly out of the said loss or damage under the said policy. Further I/We hereby assign to the company my/our rights to the aff",
+          "score": 0.6190999746322632,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0039",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 66300,
+          "source_end": 67099,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": " and the arbitrator has to decide it. On the facts and circumstances and the settled position of law referred by us above, we are also prima facie of the view that there is no accord and satisfaction in this case and the dispute is arbitrable. But it is still open to the appellant to lead evidence before the arbitrator, to establish that there is a valid and binding discharge of the contract by way of accord and satisfaction.\n\n32. We therefore find no reason to interfere with the order of the High court. The appeal is accordingly dismissed. We make it clear nothing stated by the High Court or by us shall be construed as expression of any final opinion on the issue whether there was accord and satisfaction nor as expression of any views on merits of any claim or contentions of the parties.",
+          "score": 0.6166614294052124,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E03",
+      "query": "National Insurance Co. Ltd v Boghara Polyfab, Supreme Court, 18 September 2008.",
+      "profile": "metadata",
+      "requested_mode": "lexical",
+      "method": "lexical_ranked_fallback",
+      "elapsed_seconds": 0.019648,
+      "results": [
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0000",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "Supreme Court of India\n\nNational Insurance Co. Ltd vs M/S. Boghara Polyfab Pvt.Ltd on 18 September, 2008\n\nEquivalent citations: AIR 2009 SUPREME COURT 170, 2008 AIR SCW 7084, 2009 (1) AIR BOM R 104, 2009 CLC 323, (2009) 2 MAD LW 318, (2009) 1 WLC(SC)CVL 105, (2008) 4 PUN LR 709, 2009 (1) SCC 267, (2008) 73 ALL LR 476, (2008) 4 ALL WC 4133, (2008) 8 MAD LJ 568, (2009) 1 RECCIVR 109, (2008) 4 CTC 854 (SC), (2008) 71 ALLINDCAS 182 (SC), (2008) 3 ARBILR 633, (2008) 12 SCALE 654, (2009) 1 CIVLJ 361, (2009) 4 BOM CR 891\n\nAuthor: [R.V.Raveendran]\n\nBench: [Lokeshwar Singh Panta], [R V Raveendran]\n\nR.V.RAVEENDRAN, J.\n\nLeave granted. Heard both counsel. The question involved in this appeal is whether a dispute raised by an insured, after giving a full and final discharge voucher to the insurer, can be referred to arbitration.\n\nThe brief facts :\n\n 2 2. The respondent (Insured) obtained a standard Fire and Special Perils (with a floater) Policy from the appellant (`Insurer') to cover its goods in its godowns situated at Surat for the period 4.8.2003 to 3.8.2004. The sum insured was Rs. Three crores, subsequently increased to Rs. Six crores. On 27.5.2004 the respondent requested the insurer to increase the sum insured by another Rs. six crores for a period of two months. Accordingly, the appellant issued an additional endorsement increasing the sum insured by another Rupees six crores, in all Rupees twelve crores. The respondent alleges that the additional endorsement cover issued by the appellant was for 69 days, that is from 27.5.2004 to 3.8.2004. The appellant alleges that the additional endorsement cover was for a period of 60 days from 27.5.2004 to 26.7.2004. (Note: The appellant claims that during subsequent investigations, it came to light that its AAO (Dilip Godbole) had delivered to the respondent, a computer generated Additional Endorsement (unauthorisedly altered by hand) showing the period of additional cover as 69 days up to 3.8.2004, and departmental proceedings ha",
+          "score": 17.900813337532345,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-abaf0e20b5b849c1:metadata:0020",
+          "document_id": "sc-abaf0e20b5b849c1",
+          "source_version": "rag_metadata",
+          "source_start": 34000,
+          "source_end": 36000,
+          "source_text_sha256": "56b46a43a3077603683574dd1ec1b53023abbba4082ce7c3c44e39b609fc7a2a",
+          "text": "ration agreement. What are the factors for deciding as to whether there is an arbitration agreement is the next question. The resolution to that is simple-it needs to be seen if 14 (2017) 9 SCC 729. the agreement contains a clause which provides for arbitration pertaining to the disputes which have arisen between the parties to the agreement. ..\n\n59. The scope of the power under Section 11(6) of the 1996 Act was considerably wide in view of the decisions in SBP and Co. [SBP and Co. v. Patel Engg. Ltd., (2005) 8 SCC 618] and Boghara Polyfab [National Insurance Co. Ltd. v. Boghara Polyfab (P) Ltd., (2009) 1 SCC 267 : (2009) 1 SCC (Civ) 117] . This position continued till the amendment brought about in 2015. After the amendment, all that the courts need to see is whether an arbitration agreement exists-nothing more, nothing less. The legislative policy and purpose is essentially to minimise the Court's intervention at the stage of appointing the arbitrator and this intention as incorporated in Section 11(6-A) ought to be respected.\"\n\n25. In Mayavati Trading Company Private Ltd. v. Pradyut Dev Burman15, a three-judge bench held that the scope of power of the Court under Section 11 (6A) had to be construed in the narrow sense. In paragraph 10, it was opined as under : \"10. This being the position, it is clear that the law prior to the 2015 Amendment that has been laid down by this Court, which would have included going into whether accord and satisfaction has taken place, has now been legislatively overruled. This being the position, it is difficult to agree with the reasoning contained in the aforesaid judgment [United India Insurance Co. Ltd. v. Antique Art Exports (P) Ltd., (2019) 5 SCC 362 : (2019) 2 SCC (Civ) 785] , as Section 11(6-A) is confined to the examination of the existence of an arbitration agreement and is to be understood in the narrow sense as has been laid down in the judgment in Duro Felguera, SA [Duro Felguera, SA v. Gangavaram Port Ltd., (2017) 9 SCC",
+          "score": 16.123964819126773,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0039",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 66300,
+          "source_end": 67099,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": " and the arbitrator has to decide it. On the facts and circumstances and the settled position of law referred by us above, we are also prima facie of the view that there is no accord and satisfaction in this case and the dispute is arbitrable. But it is still open to the appellant to lead evidence before the arbitrator, to establish that there is a valid and binding discharge of the contract by way of accord and satisfaction.\n\n32. We therefore find no reason to interfere with the order of the High court. The appeal is accordingly dismissed. We make it clear nothing stated by the High Court or by us shall be construed as expression of any final opinion on the issue whether there was accord and satisfaction nor as expression of any views on merits of any claim or contentions of the parties.",
+          "score": 15.907616424995032,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0032",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 54400,
+          "source_end": 56400,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "mplaint is made would be justified in granting appropriate relief. In the instant cases the discharge vouchers were admittedly executed voluntarily and the complainants had not alleged their execution under fraud, undue influence, misrepresentation or the like. In the absence of pleadings and evidence the State Commission was justified in dismissing their complaints.\"\n\nThe above principle was followed and reiterated in National Insurance Co. Ltd. vs. Nipha Exports (P) Ltd. - 2006 (8) SCC 156 and National Insurance Co. Ltd., vs. Sehtia Shoes - 2008 (5) SCC\n\n400. It will also not be out of place to refer to what this Court had said in Central Inland Water Transport Corporation Ltd. vs. Brojo Nath Ganguly - 1986 (3) SCC 156 in a different context (not intended to apply to commercial transactions) : \"(This) principle is that the courts will not enforce and will, when called upon to do so, strike down an unfair and unreasonable contract, or an unfair and unreasonable clause in a contract, entered into between parties who are not equal in bargaining power. It is difficult to give an exhaustive list of all bargains of this type. No court can visualize the different situations which can arise in the affairs of men. One can only attempt to give some illustrations. For 39 instance, the above principle will apply where the inequality of bargaining power is the result of the great disparity in the economic strength of the contracting parties. It will apply where the inequality is the result of circumstances, whether of the creation of the parties or not. It will apply to situations in which the weaker party is in a position in which he can obtain goods or services or means of livelihood only upon the terms imposed by the stronger party or go without them. It will also apply where a man has no choice, or rather no meaningful choice, but to give his assent to a contract or to sign on the dotted line in a prescribed or standard form or to accept a set of rules as part of the contr",
+          "score": 14.992792666325741,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-ab2a746e4d3deaf9:metadata:0002",
+          "document_id": "sc-ab2a746e4d3deaf9",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "52c76d68f304cd33c58ed3b93d50c9b739aacbe452978adf21856ce2d9fc3c08",
+          "text": "nce at 75.53%, the `Net Assessed Loss' was re-worked as Rs.2,34,01,740/-. The respondent protested against the loss being assessed by taking the sum insured as only Rupees six crores. The claim and the dispute were pending consideration for a considerable time. 4. The respondent alleged that the appellant forced the respondent to accept a lower settlement; that the appellant informed the respondent that unless and until the respondent issued an undated `Discharge voucher-in-advance' (in the prescribed form) acknowledging receipt of Rs.2,33,94,964/- in full and final settlement, no amount would be released towards the claim; that in that behalf, the appellant sent the format of the discharge voucher to be signed by respondent on 21.3.2006; that on account of the non-\n\nrelease of the claim, it was in a dire financial condition and it had no alternative but to yield to the coercion and pressure applied by the appellant; that therefore the respondent signed and gave the said discharge voucher, undated, as required by the insurer during the last week of March, 2006. The payment was released by the appellant only after receiving the said discharge-voucher. It is extracted below: \"NATIONAL INSURANCE COMPANY LTD.\n\n 5 REGD. OFFICE : 3, MIDDLETON STREET, POST BOX NO.9229, KOLKATA 700071 FORM ACL - 10(1) Loss Voucher Non Motor & PA Received from National Insurance Company Limited through its policy issuing office (herein after called the Company) the sum of Rs.2,33,94,964.00 (Rupees two crore thirty three lakh ninety four thousand nine hundred sixty four only) in full and final settlement of all my/our claims in respect of the property lost or damaged due to others on or about 03/08/2004 under Policy No.250501/11/03/3100000145. In consideration of such payment I/we hereby absolve the Company from all liability present or future arising directly or indirectly out of the said loss or damage under the said policy. Further I/We hereby assign to the company my/our rights to the aff",
+          "score": 14.839577696769434,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E04",
+      "query": "R.L. Kalathia and Co v State of Gujarat, Supreme Court, 14 January 2011.",
+      "profile": "plain",
+      "requested_mode": "vector",
+      "method": "cosine_bge_m3",
+      "elapsed_seconds": 0.010226,
+      "results": [
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0000",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "Supreme Court of India\n\nR.L. Kalathia & Co vs State Of Gujarat on 14 January, 2011\n\nEquivalent citations: AIR 2011 SUPREME COURT 754, 2011 AIR SCW 703, 2011 (3) AIR JHAR R 241, AIR 2011 SC (CIVIL) 431, (2011) 1 GUJ LR 819, (2011) 2 KCCR 99, (2011) 1 WLC(SC)CVL 341, (2011) 1 CLR 439 (SC), (2011) 4 MAD LW 757, (2011) 1 ALLMR 952 (SC), (2011) 1 SCALE 441, (2011) 1 JCR 172 (SC), (2011) 98 ALLINDCAS 13 (SC), (2011) 2 CAL HN 30, (2011) 3 MAD LJ 213, 2011 (2) SCC 400, (2011) 3 ALL WC 2634, (2011) 112 CUT LT 349, 2011 (1) KLT SN 57 (SC), 2011 (85) ALR SOC 18 (SC)\n\nAuthor: [P. Sathasivam]\n\nBench: [B.S. Chauhan], [P. Sathasivam]\n\nP. Sathasivam, J.\n\n1) This appeal is directed against the judgment and final order dated 07.10.2002 passed by the Division Bench of the High Court of Gujarat whereby the High Court set aside the judgment and decree dated 14.12.1982 passed by the Civil Judge, (S.D.), Jamnagar directing the State Government to pay a sum of Rs.2,27,758/- with costs and interest and dismissed the Civil Suit as well as cross objections filed by the appellantFirm for recovery of the aggregate amount of Rs. 3,66,538.05 on account of different counts as specified in the claim of the said suit.\n\n2) Brief facts: a) The appellant-Firm, a partnership firm registered under The Indian Partnership Act, is carrying on the business of construction of roads, buildings, dams etc. mostly in Saurashtra and also in other parts of the State of Gujarat. In response to the invitation of tender by the State Government for construction of Fulzer Dam II in Jamnagar District, the appellant-Firm quoted and offered to construct the same for the quotation, specifications and design of the Dam vide covering letter dated 05.06.1970. In the said letter, the appellant-Firm also offered that they would give rebate of 3/4% provided the final bill be paid within three months from the date of completion of the work. The offer of the appellant being the lowest amongst other parties, it was accepted by the S",
+          "score": 0.6935158371925354,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-8dc1834aef48911f:plain:0000",
+          "document_id": "sc-8dc1834aef48911f",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "80fe569212e5adce9ae3a0203ebc5ede5319fa55568845bdd7c9ae1c44b2f5da",
+          "text": "Supreme Court of India\n\nGujarat Electricity Board vs Ahmedabad Electricity Co. Ltd. & Ors on 28 November, 1973\n\nEquivalent citations: 1974 AIR 314, 1974 SCR (2) 492, AIR 1974 SUPREME COURT 314, 1974 4 SCC 623, 1974 2 SCR 492, 1975 (1) SCJ 23\n\nAuthor: [D.G. Palekar]\n\nBench: [D.G. Palekar], [V.R. Krishnaiyer], [Ranjit Singh Sarkaria]\n\nCIVIL APPELLATE JURISDICTION : Civil Appeal No. 1797 of 1967.\n\nFrom the Judgment and Order dated the 15th December, 1964 of the Gujarat High Court in Special Civil Application No. 388 of 1964.\n\nF.S. Nariman, Additional Solicitor General of India and I. N. Shroff, for the appellants.\n\nM.C. Chagla, D. N. Mishra and J. B. Dadachanji, for respondent No. 1 The Judgment of the Court was delivered by PALEKAR, J.-This appeal by certificate from the judgment and Order of the High Court of Gujarat in Special Civil Application No. 388 of 1964 raises the question whether a reference by the respondent Electricity Co. of an alleged dispute between itself and the Appellant Board to the Arbitration of the Central Electricity Authority (hereinafter called the Authority) operates as a bar to the constitution of a Rating Committee by the Board under section 57A of the Electricity (Supply) Act, 1948 (hereinafter called the Act).\n\nA few facts may be necessary to be stated. The appellant Board is constituted under section 5 of the Act and has several functions to perform under the Act. Respondent no. 1, the Electricity Company, holds a licence to generate, transmit and distribute electrical energy within the licensed area of Ahmedabad.\n\nOn September 11, 1963 the Electricity Company intimated to the Board and the State Government of its intention to revise the rates of electricity with effect from November 16, 1963 on the ground that the cost of operation had increased and it anticipated that the clear profit for the year 1963-64 ending on March 31, 1964 would clearly fall short of the reasonable return. Along with this notice the Electricity Company sent some",
+          "score": 0.5768075585365295,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-f9bbfd4e011b6326:plain:0000",
+          "document_id": "sc-f9bbfd4e011b6326",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "50a6483d6225231437b58175180e2a0585f87e441c97f46fb1cfa058f7dc76e5",
+          "text": "Supreme Court of India\n\nDineshbhai Chandubhai Patel vs The State Of Gujarat on 5 January, 2018\n\nEquivalent citations: AIR 2018 SUPREME COURT 314, AIR 2018 SC (CRIMINAL) 370, (2018) 1 BOMCR(CRI) 314, (2018) 4 MH LJ (CRI) 534, (2018) 1 PAT LJR 326, (2018) 1 CRILR(RAJ) 54, (2018) 1 MADLW(CRI) 401, (2018) 69 OCR 551, (2018) 2 RAJ LW 1165, (2018) 1 MAD LJ(CRI) 529, (2018) 1 RECCRIR 617, (2018) 1 SCALE 97, 2018 (1) SCC (CRI) 683, (2018) 1 UC 433, 2018 CRILR(SC&MP) 54, (2018) 1 CURCRIR 120, (2018) 104 ALLCRIC 914, (2018) 186 ALLINDCAS 194 (SC), (2018) 1 ALLCRILR 877, 2018 CRILR(SC MAH GUJ) 54, (2018) 1 GUJ LH 186, (2018) 1 JLJR 150, 2018 (104) ACC (SOC) 16 (SC), 2018 (2) KCCR SN 157 (SC)\n\nAuthor: [Abhay Manohar Sapre]\n\nBench: [Abhay Manohar Sapre], [R.K. Agrawal]\n\n1) Leave granted.\n\n2) These appeals are filed against the common final judgment and order dated 10.07.2017 passed by the High Court of Gujarat at Ahmedabad in Criminal Misc. Application (for quashing and set aside FIR/Order) No. 16731 of 2016 with Crl. Misc. Appln. Nos. 13733, 14842/2016, SPCRA Nos. 4387, 4357, 4951/2016, Crl.Misc. Appln. No. 32440/2016 in Crl. Misc. Appln. No.16731/2016 whereby the Single Judge of the High Court partly allowed the application for quashing the FIR.\n\n3) In order to appreciate the issues involved in this bunch of appeals, it is necessary to state few relevant facts. The facts are taken from the SLP paper books. 4) The dispute arising between the parties to this bunch of appeals essentially relates to a piece of land bearing Survey No. 96/3/2, Block No. 121, admeasuring 5281 sq. mts., Plot No. 71, admeasuring 3475 sq. mts. of Town Planning Scheme No. 36 (Althan), situated at village Althan, Taluka & city -Surat (hereinafter referred to as \"the disputed land\").\n\n5) The disputed land was jointly owned by the members of one Rathore family, who according to them, belonged to Halpai caste.\n\n6) Six members of the Rathore Family (hereinafter referred to as the Complainants) filed one joint",
+          "score": 0.5692905783653259,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-d66523f43dc503da:plain:0000",
+          "document_id": "sc-d66523f43dc503da",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "05fa749eefdb1c006fab895a41e1bfb7d058141a83ad33740cb8268dddfd68f3",
+          "text": "Supreme Court of India\n\nSubhash Chand vs State Of Haryana & Ors on 16 December, 2010\n\nEquivalent citations: AIR 2011 SUPREME COURT 409, 2010 (14) SCC 343, 2011 AIR SCW 3874, (2011) 2 LANDLR 135, (2011) 1 LANDLR 778, (2011) 1 CAL HN 86, (2010) 13 SCALE 394, (2011) 1 RECCIVR 663, (2011) 101 ALLINDCAS 2 (SC), AIR 2011 SC (CIVIL) 360, AIR 2011 SUPREME COURT 349, 2011 (2) SCC 715, 2011 AIR SCW 504, AIR 2011 SC (CRIMINAL) 300, 2011 (2) AIR JHAR R 799, (2011) 2 PAT LJR 9, (2010) 13 SCALE 454, (2011) 2 MH LJ (CRI) 358, (2011) 1 ALLCRIR 1089, 2011 CRILR(SC&MP) 49, (2011) 2 MAD LJ(CRI) 540, 2011 CALCRILR 1 295, (2011) 1 ALLCRILR 42, (2011) 1 CRILR(RAJ) 49, (2011) 72 ALLCRIC 235, 2011 (2) SCC (CRI) 689, (2011) 2 KCCR 83, (2011) 48 OCR 397, (2011) 1 UC 332, (2011) 1 CURCRIR 71, (2011) 2 MARRILJ 58, (2011) 1 DMC 1, (2011) 97 ALLINDCAS 29 (SC), (2010) 4 DLT(CRL) 895, (2011) 1 RECCRIR 338, 2011 CRI LJ (SUPP) 407 (SC), 2011 CRILR(SC MAH GUJ) 49, (2011) 1 CHANDCRIC 158, (2011) 2 ALD(CRL) 42, 2011 (1) CRIMES 62 SN, 2011 (3) GLH UJ 2\n\nAuthor: [A. K. Patnaik]\n\nBench: [A. K. Patnaik], [R. V. Raveendran]\n\nA. K. PATNAIK, J.\n\nThis is an appeal against the order dated 04.03.2002 of the Division Bench of the High Court of Punjab & Haryana dismissing Civil Writ Petition No.3733 of 2002. During the pendency of this appeal respondent No.4 Ramesh Chand Girdhar died on 09.12.2009 and I.A. No.2 of 2010 has been filed to bring on record his legal heirs namely, Smt. Kiran Girdhar (wife), Shri Rajeev Girdhar (son), Shri Sandeep Girdhar (son) and Smt. Ruchi (daughter). This I.A. No. 2 of 2010 is allowed. I.A. Nos. 5 and 6 of 2010 have been filed by appellants claiming to be brothers and sisters of the appellant and they have prayed to be impleaded in the appeal. As the appellant represents the interest of the appellants, if any, in the suit property, we reject the prayers in I.A. Nos.5 and 6 of 2010.\n\n2. The facts of this case very briefly are that the mother of the appellant filed an application for ",
+          "score": 0.5655240416526794,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-2a265e44ec2ea1e3:plain:0000",
+          "document_id": "sc-2a265e44ec2ea1e3",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "de65bb19aa6901665c69302fecf64f4e7b816c68654758491a6af0e972df939f",
+          "text": "Supreme Court of India\n\nKumar Padma Prasad vs Union Of India And Ors on 10 March, 1992\n\nEquivalent citations: 1992 AIR 1213, 1992 SCR (2) 109, AIR 1992 SUPREME COURT 1213, 1992 AIR SCW 1093, (1992) 2 SCR 109 (SC), 1992 (2) SCR 109, 1993 ( ) BOM CJ 1, 1992 (2) SCC 428, 1992 (2) UPLBEC 981, 1992 (1) UJ (SC) 639, (1992) 2 JT 247 (SC), 1992 (2) JT 247, 1993 CHANDLR(CIV&CRI) 311, (1993) 2 LABLJ 972, (1992) 1 LAB LN 951, (1993) 1 MAD LW 313, (1992) 2 SCJ 25, (1992) 2 SERVLR 210, (1992) 2 UPLBEC 981, 1992 SCC (L&S) 561, (1992) 2 CIVLJ 392, (1992) 1 CURLR 641\n\nAuthor: [Kuldip Singh]\n\nBench: [Kuldip Singh], [P.B. Sawant], [N.M. Kasliwal]\n\nORIGINAL JURISDICTION : Transferred Case (Civil) No.101 of 1991.\n\nUnder Article 139(A)(1) of the Constitution of India. V.R.Reddy, Add. Solicitor General, Anil B.Divan, P.K.Goswami, K.K.Venugopal, Ram Jethmalani, M.L.Verma, Kapil Sibal and Shanti Bhushan, A.R.Borthakar, Advocate General, K.N.Madhusudan, Asstt. Advocate General, Syed Naqvi, Ms. Lira Goswami, Ms. Alpana Kripal, M.J.Paul, Kailash Vasudev, P.P.Tripathi, Shaihid Rizvi, K.V.Vishwanathan, Vinod Kumar, S.Banerjee, Ms. A.Subhashini, Ms. Niranjana Singh, Ms. L.Krishnamurthy, Mrs. H.Wahi, S.K. Nandy, Ms. Urmila Kapoor, P.Goswami, S.Chatterji, D.N.Mukherjee, Anil Katiyar, Ms. Kamini Jaiswal, P.K.Dey, Ms. S.Janani and Ms. Minakshi for the appearing parties.\n\nShanti Bhusan, Ms. Indira Jaisingh, Soli J.Sorabjee, Jitendra Sharma, Prashant Bhushan, Ms. Kamini Jaiswal, P.H. Parekh and B.N. Aggarwal for the Intervenor.\n\nThe Judgment of the Court was delivered by KULDIP SINGH, J. The President of India by a warrant dated October 15, 1991 under his hand and seal appointed K.N. Srivastava as a Judge of Gauhati High Court. He has not as yet made and subscribed an oath/affirmation as required under Article 219 of the Constitution of India and as such has not entered upon his office. The question for our consideration is whether the appointment of Srivastava as High Court Judge is infraction of Art",
+          "score": 0.5653591156005859,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E04",
+      "query": "R.L. Kalathia and Co v State of Gujarat, Supreme Court, 14 January 2011.",
+      "profile": "plain",
+      "requested_mode": "lexical",
+      "method": "lexical_ranked_fallback",
+      "elapsed_seconds": 0.011092,
+      "results": [
+        {
+          "chunk_id": "sc-efbf193a24e75f12:plain:0000",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "Supreme Court of India\n\nR.L. Kalathia & Co vs State Of Gujarat on 14 January, 2011\n\nEquivalent citations: AIR 2011 SUPREME COURT 754, 2011 AIR SCW 703, 2011 (3) AIR JHAR R 241, AIR 2011 SC (CIVIL) 431, (2011) 1 GUJ LR 819, (2011) 2 KCCR 99, (2011) 1 WLC(SC)CVL 341, (2011) 1 CLR 439 (SC), (2011) 4 MAD LW 757, (2011) 1 ALLMR 952 (SC), (2011) 1 SCALE 441, (2011) 1 JCR 172 (SC), (2011) 98 ALLINDCAS 13 (SC), (2011) 2 CAL HN 30, (2011) 3 MAD LJ 213, 2011 (2) SCC 400, (2011) 3 ALL WC 2634, (2011) 112 CUT LT 349, 2011 (1) KLT SN 57 (SC), 2011 (85) ALR SOC 18 (SC)\n\nAuthor: [P. Sathasivam]\n\nBench: [B.S. Chauhan], [P. Sathasivam]\n\nP. Sathasivam, J.\n\n1) This appeal is directed against the judgment and final order dated 07.10.2002 passed by the Division Bench of the High Court of Gujarat whereby the High Court set aside the judgment and decree dated 14.12.1982 passed by the Civil Judge, (S.D.), Jamnagar directing the State Government to pay a sum of Rs.2,27,758/- with costs and interest and dismissed the Civil Suit as well as cross objections filed by the appellantFirm for recovery of the aggregate amount of Rs. 3,66,538.05 on account of different counts as specified in the claim of the said suit.\n\n2) Brief facts: a) The appellant-Firm, a partnership firm registered under The Indian Partnership Act, is carrying on the business of construction of roads, buildings, dams etc. mostly in Saurashtra and also in other parts of the State of Gujarat. In response to the invitation of tender by the State Government for construction of Fulzer Dam II in Jamnagar District, the appellant-Firm quoted and offered to construct the same for the quotation, specifications and design of the Dam vide covering letter dated 05.06.1970. In the said letter, the appellant-Firm also offered that they would give rebate of 3/4% provided the final bill be paid within three months from the date of completion of the work. The offer of the appellant being the lowest amongst other parties, it was accepted by the S",
+          "score": 28.286229306463905,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-d66523f43dc503da:plain:0000",
+          "document_id": "sc-d66523f43dc503da",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "05fa749eefdb1c006fab895a41e1bfb7d058141a83ad33740cb8268dddfd68f3",
+          "text": "Supreme Court of India\n\nSubhash Chand vs State Of Haryana & Ors on 16 December, 2010\n\nEquivalent citations: AIR 2011 SUPREME COURT 409, 2010 (14) SCC 343, 2011 AIR SCW 3874, (2011) 2 LANDLR 135, (2011) 1 LANDLR 778, (2011) 1 CAL HN 86, (2010) 13 SCALE 394, (2011) 1 RECCIVR 663, (2011) 101 ALLINDCAS 2 (SC), AIR 2011 SC (CIVIL) 360, AIR 2011 SUPREME COURT 349, 2011 (2) SCC 715, 2011 AIR SCW 504, AIR 2011 SC (CRIMINAL) 300, 2011 (2) AIR JHAR R 799, (2011) 2 PAT LJR 9, (2010) 13 SCALE 454, (2011) 2 MH LJ (CRI) 358, (2011) 1 ALLCRIR 1089, 2011 CRILR(SC&MP) 49, (2011) 2 MAD LJ(CRI) 540, 2011 CALCRILR 1 295, (2011) 1 ALLCRILR 42, (2011) 1 CRILR(RAJ) 49, (2011) 72 ALLCRIC 235, 2011 (2) SCC (CRI) 689, (2011) 2 KCCR 83, (2011) 48 OCR 397, (2011) 1 UC 332, (2011) 1 CURCRIR 71, (2011) 2 MARRILJ 58, (2011) 1 DMC 1, (2011) 97 ALLINDCAS 29 (SC), (2010) 4 DLT(CRL) 895, (2011) 1 RECCRIR 338, 2011 CRI LJ (SUPP) 407 (SC), 2011 CRILR(SC MAH GUJ) 49, (2011) 1 CHANDCRIC 158, (2011) 2 ALD(CRL) 42, 2011 (1) CRIMES 62 SN, 2011 (3) GLH UJ 2\n\nAuthor: [A. K. Patnaik]\n\nBench: [A. K. Patnaik], [R. V. Raveendran]\n\nA. K. PATNAIK, J.\n\nThis is an appeal against the order dated 04.03.2002 of the Division Bench of the High Court of Punjab & Haryana dismissing Civil Writ Petition No.3733 of 2002. During the pendency of this appeal respondent No.4 Ramesh Chand Girdhar died on 09.12.2009 and I.A. No.2 of 2010 has been filed to bring on record his legal heirs namely, Smt. Kiran Girdhar (wife), Shri Rajeev Girdhar (son), Shri Sandeep Girdhar (son) and Smt. Ruchi (daughter). This I.A. No. 2 of 2010 is allowed. I.A. Nos. 5 and 6 of 2010 have been filed by appellants claiming to be brothers and sisters of the appellant and they have prayed to be impleaded in the appeal. As the appellant represents the interest of the appellants, if any, in the suit property, we reject the prayers in I.A. Nos.5 and 6 of 2010.\n\n2. The facts of this case very briefly are that the mother of the appellant filed an application for ",
+          "score": 15.914260841187978,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-169e9596b5d8ba4a:plain:0033",
+          "document_id": "sc-169e9596b5d8ba4a",
+          "source_version": "rag_plain",
+          "source_start": 56100,
+          "source_end": 58100,
+          "source_text_sha256": "26a9e704b76f267868dc4093cc742edbede088979807d82929cb45268699d2f8",
+          "text": " State Commission, another study was conducted in January 2002 in a single district of the State i.e. \"Harda\" district. Based on the aforesaid study, which the NCBC found to be cursory, the Jats came to be included in the State List. The aforesaid materials failed to convince the NCBC that it would be justified to include the Jats in the State of Madhya Pradesh in the Central List of Other Backward Classes.\n\nBihar\n\n43. The Jat Hindus of 4 districts of Bihar and Jat Muslims in 5 districts are included in the State List of Other Backward Classes. In the report of the ICSSR it has been mentioned that the recommendation of the State Commission is based on information received through questionnaire (number not indicated) and not on the basis of any household survey. Considering the materials made available to it, the NCBC came to the conclusion that the recommendation of the State Commission was based on a \"flimsy four page report\" without any formal survey or study. Furthermore, according to the NCBC nothing was revealed in the course of the public hearings to justify the inclusion of Jats of Bihar in the Central List of Other Backward Classes.\n\nUttarakhand\n\n44. No separate report was prepared for Uttarakhand by the State Commission and the Jats in the State came to be included in the State List of OBCs merely because the State of Uttarakhand had accepted the list of OBCs in the State List of Uttar Pradesh. In the absence of an independent survey and information, the claims of the Jats of Uttarakhand for inclusion in the Central List had been negatived by the NCBC particularly when it had recommended that the claims of the Jats in the State of U.P. be rejected.\n\nGujarat\n\n45. The Jat Muslims were included in the Central List of OBCs way back in the year 1993 but the Jat Hindus had not been so included either in the State List or the Central List. The cases of Jat Hindus in Gujarat were considered by the NCBC in the year 2011 but in the absence of relevant information its",
+          "score": 11.972758221148826,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-74f1b1c23655d62b:plain:0000",
+          "document_id": "sc-74f1b1c23655d62b",
+          "source_version": "rag_plain",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "b4e74ddbe5c4e2ef1809b8461f7cb93200771d90a4add951ccbfb962a7918733",
+          "text": "Supreme Court of India\n\nThe State Of Gujarat And Anr. vs M/S. Saw Pipes Ltd. (Known As Jindal Saw .. on 17 April, 2023\n\nAuthor: [M.R. Shah]\n\nBench: [B.V. Nagarathna], [M.R. Shah]\n\nM.R. SHAH, J.\n\n1. Feeling aggrieved and dissatisfied with the impugned judgment and order dated Signature Not Verified 04.08.2016 passed by the High Court of Digitally signed by R Natarajan Gujarat at Ahmedabad in Tax Appeal No. Date: 2023.04.17 17:02:04 IST Reason:\n\nPage 1 of 64 1283/2006, by which, the Division Bench of the High Court has set aside the penalty and interest levied under sub­section (6) of Section 45 of the Gujarat Sales Tax Act, 1969 (hereinafter referred to as the Act, 1969), the State of Gujarat has preferred the present appeal. 2. The respondent company ­ assessee is engaged in the business of executing indivisible works of undertaking contract of coal tar and enamel coating on pipes. The respondent ­ assessee had opted for payment of lump­sum tax as provided under Section 55A of the Gujarat Sales Tax Act, 1969. The respondent ­ assessee deposited tax at the rate of 2% on sales involved in the execution of works contract of coating of pipes by treating the same as civil works contract as Page 2 of 64 prescribed in Entry­1 of the notification dated 18.10.1993 issued by the Government of Gujarat. The Assessing Officer (AO) vide order dated 30.03.2005 for assessment year (AY) 2002­03 held that the contract of coating of pipes is not a civil works contract and therefore, the composition amount is payable not at the rate of 2% as deposited by the respondent but it falls under Residuary Entry­8 to the notification dated 18.10.1993.\n\nThe AO raised the total demand as under: ­ Particulars Amount Tax 2,36,55,529/­ Interest u/s 1,04,56,181/­ 47(4A) Penalty u/s 45(6) 1,41,93,312/­ Total 4,83,05,013/­ 2.1 The assessee preferred a first appeal before the First Appellate Authority i.e., Joint Sales Tax Commissioner. By order dated Page 3 of 64 30.07.2005, the First Appellate Authori",
+          "score": 11.039934295844711,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-bb8a46fc76b55876:plain:0010",
+          "document_id": "sc-bb8a46fc76b55876",
+          "source_version": "rag_plain",
+          "source_start": 17000,
+          "source_end": 19000,
+          "source_text_sha256": "c17c372020cc0337022eeefec789cfc26a047ebf0718aebc99779323c26ed9e5",
+          "text": "ired. Not only there was a non-compliance of Regulation 18(1) but there was no occasion to invoke proviso to Regulation 18(2). SEBI did not inform or advise the respondent to revise the draft letter of offer on account of any inadequacy in the disclosure made by the respondent in the draft letter of offer in respect of the voluntary offer. All the queries were related to the past alleged triggers. These alleged triggers were wholly unrelated to the voluntary open offer for which the draft letter of offer was filed with the appellant. He then pointed out that by letter dated 17th November, 2011, the appellant again sought the same clarification on the alleged triggers, as stated in its letter dated November 11, 2011. He submitted that the Merchant Banker and the respondent provided all explanation regarding these acquisitions on November 28, 2011. The letter dated November 24, 2011 of the respondent was forwarded to the appellant by the Merchant Banker on November 28, 2011. This letter gave date wise explanation on all the issues raised as to why no open offer was made pertaining to the alleged triggers, as there was no violation of Regulation 11(1) and 11(2) of the Takeover Regulations. This explanation was reiterated on December 14, 2011 by the respondent/Promoters but there was no response from the appellant to any of the aforesaid letters. This led the respondent to a reasonable belief that the explanation had been accepted. Subsequently, there was a telephonic request by the appellant to provide the same information on the alleged triggers in various formats. The respondent duly re-arranged the same information in the desired format and provided the same to the appellant on January 13, 2012, January 16, 2012 and February 3, 2012. Inspite of all this, still there were no comments from the SEBI. Mr. Nariman emphasized that the unjustifiable, inexplicable and inordinate, delay on the part of the appellant in issuing comments on the draft letter of offer created a s",
+          "score": 10.762542325465757,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E04",
+      "query": "R.L. Kalathia and Co v State of Gujarat, Supreme Court, 14 January 2011.",
+      "profile": "metadata",
+      "requested_mode": "vector",
+      "method": "cosine_bge_m3",
+      "elapsed_seconds": 0.009128,
+      "results": [
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0000",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "Supreme Court of India\n\nR.L. Kalathia & Co vs State Of Gujarat on 14 January, 2011\n\nEquivalent citations: AIR 2011 SUPREME COURT 754, 2011 AIR SCW 703, 2011 (3) AIR JHAR R 241, AIR 2011 SC (CIVIL) 431, (2011) 1 GUJ LR 819, (2011) 2 KCCR 99, (2011) 1 WLC(SC)CVL 341, (2011) 1 CLR 439 (SC), (2011) 4 MAD LW 757, (2011) 1 ALLMR 952 (SC), (2011) 1 SCALE 441, (2011) 1 JCR 172 (SC), (2011) 98 ALLINDCAS 13 (SC), (2011) 2 CAL HN 30, (2011) 3 MAD LJ 213, 2011 (2) SCC 400, (2011) 3 ALL WC 2634, (2011) 112 CUT LT 349, 2011 (1) KLT SN 57 (SC), 2011 (85) ALR SOC 18 (SC)\n\nAuthor: [P. Sathasivam]\n\nBench: [B.S. Chauhan], [P. Sathasivam]\n\nP. Sathasivam, J.\n\n1) This appeal is directed against the judgment and final order dated 07.10.2002 passed by the Division Bench of the High Court of Gujarat whereby the High Court set aside the judgment and decree dated 14.12.1982 passed by the Civil Judge, (S.D.), Jamnagar directing the State Government to pay a sum of Rs.2,27,758/- with costs and interest and dismissed the Civil Suit as well as cross objections filed by the appellantFirm for recovery of the aggregate amount of Rs. 3,66,538.05 on account of different counts as specified in the claim of the said suit.\n\n2) Brief facts: a) The appellant-Firm, a partnership firm registered under The Indian Partnership Act, is carrying on the business of construction of roads, buildings, dams etc. mostly in Saurashtra and also in other parts of the State of Gujarat. In response to the invitation of tender by the State Government for construction of Fulzer Dam II in Jamnagar District, the appellant-Firm quoted and offered to construct the same for the quotation, specifications and design of the Dam vide covering letter dated 05.06.1970. In the said letter, the appellant-Firm also offered that they would give rebate of 3/4% provided the final bill be paid within three months from the date of completion of the work. The offer of the appellant being the lowest amongst other parties, it was accepted by the S",
+          "score": 0.6175670027732849,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0011",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 18700,
+          "source_end": 19745,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "iver, waste weir back filling, extra masonary, providing heavy gate, additional amount due to raising of prices, additional amount towards establishment charges, interest etc., the trial Court based on the materials placed accepted certain items in toto and rejected certain claims and ultimately granted a decree for a sum of Rs. 2,27,758/- with proportionate costs and interest @ 6 per cent per annum from the date of the suit till realization. On going through the materials placed, relevant issues framed, ultimate discussion and conclusion arrived at by the trial Court, we fully agree with the same and the plaintiff is entitled to the said amount as granted by the trial Court. 12) In the result, the impugned judgment of the High Court in First Appeal No. 2038 of 1983 dated 07.10.2002 is set aside and the judgment and decree of the trial Court in Civil Suit No. 30 of 1977 dated 14.12.1982 is restored. The civil appeal is allowed with no order as to costs.\n\n..J. (P. SATHASIVAM) ..J. (DR. B.S. CHAUHAN) NEW DELHI;\n\nJANUARY 14, 2011 15",
+          "score": 0.603689968585968,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-fe54c077efe58bec:metadata:0005",
+          "document_id": "sc-fe54c077efe58bec",
+          "source_version": "rag_metadata",
+          "source_start": 8500,
+          "source_end": 8640,
+          "source_text_sha256": "74bfa78e4e348b7d88fd87758da96bb120eef1e70c49da88581d6829f9b83d84",
+          "text": "er as done.\n\nThe appeal is allowed. The judgment of the High Court is set aside. The appellant is on bail, bail bonds shall stand cancelled.",
+          "score": 0.5942853093147278,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0002",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "rm filed Civil Suit No. 30 of 1977 on the file of the Civil Judge (S.D.), Jamnagar praying for a decree of the aggregate amount of Rs.3,66,538.05 with running interest at the rate of 9% p.a. from the date of final bill till the date of Suit and at the rate which may be awarded by the Court from the date of Suit till payment. Vide order dated 14.12.1982, the Civil Judge allowed the suit and passed a decree for a sum of Rs.2,27,758/- with proportionate costs together with interest @ 6% p.a. from the date of suit till realization. d) Being aggrieved by the said judgment and decree, the State Government filed First Appeal No. 2038 of 1983 before the High Court of Gujarat at Ahmedabad. The Division Bench of the High Court, vide its order dated 07.10.2002, allowed the appeal of the State Government and dismissed the suit of the appellant-Firm and also directed that the decretal amount deposited by the State Government and as permitted to be withdrawn by the Firm should be refunded within a period of four months from the date of the judgment. Being aggrieved 4 by the said judgment, the appellant-Firm has filed this appeal by way of special leave petition before this Court. 3) Heard Mr. Altaf Ahmed, learned senior counsel for the appellant and Ms. Madhavi Divan, learned counsel for the respondent-State. 4) Though the trial Court after accepting the claim of the plaintiff granted a decree to the extent of Rs. 2,27,758/- with proportionate costs and interest @ 6 per cent per annum from the date of suit till realization, in the appeal filed by the State after finding that the plaintiff was estopped from claiming damages against the Department as the final bill was accepted, the High Court allowed the appeal of the State and dismissed the suit of the plaintiff. The High Court non-suited the plaintiff mainly on the ground of Clauses 8 and 10 of the agreement and of the fact that the final bill was accepted by the plaintiff under protest. In view of the same, it is relevant to re",
+          "score": 0.5939849615097046,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-34cf2d9d6f1b0f8b:metadata:0002",
+          "document_id": "sc-34cf2d9d6f1b0f8b",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 3520,
+          "source_text_sha256": "78955286248d24edb940ffd9367e972637e7404ecd4826a784d443b816d00dff",
+          "text": "eal fails and is dismissed. No costs.\n\n..J. (Dr. ARIJIT PASAYAT) ..J. (ASOK KUMAR GANGULY) New Delhi, January 27, 2009 4",
+          "score": 0.5905299782752991,
+          "source_span_exact": true
+        }
+      ]
+    },
+    {
+      "query_id": "E04",
+      "query": "R.L. Kalathia and Co v State of Gujarat, Supreme Court, 14 January 2011.",
+      "profile": "metadata",
+      "requested_mode": "lexical",
+      "method": "lexical_ranked_fallback",
+      "elapsed_seconds": 0.018249,
+      "results": [
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0000",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 0,
+          "source_end": 2000,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "Supreme Court of India\n\nR.L. Kalathia & Co vs State Of Gujarat on 14 January, 2011\n\nEquivalent citations: AIR 2011 SUPREME COURT 754, 2011 AIR SCW 703, 2011 (3) AIR JHAR R 241, AIR 2011 SC (CIVIL) 431, (2011) 1 GUJ LR 819, (2011) 2 KCCR 99, (2011) 1 WLC(SC)CVL 341, (2011) 1 CLR 439 (SC), (2011) 4 MAD LW 757, (2011) 1 ALLMR 952 (SC), (2011) 1 SCALE 441, (2011) 1 JCR 172 (SC), (2011) 98 ALLINDCAS 13 (SC), (2011) 2 CAL HN 30, (2011) 3 MAD LJ 213, 2011 (2) SCC 400, (2011) 3 ALL WC 2634, (2011) 112 CUT LT 349, 2011 (1) KLT SN 57 (SC), 2011 (85) ALR SOC 18 (SC)\n\nAuthor: [P. Sathasivam]\n\nBench: [B.S. Chauhan], [P. Sathasivam]\n\nP. Sathasivam, J.\n\n1) This appeal is directed against the judgment and final order dated 07.10.2002 passed by the Division Bench of the High Court of Gujarat whereby the High Court set aside the judgment and decree dated 14.12.1982 passed by the Civil Judge, (S.D.), Jamnagar directing the State Government to pay a sum of Rs.2,27,758/- with costs and interest and dismissed the Civil Suit as well as cross objections filed by the appellantFirm for recovery of the aggregate amount of Rs. 3,66,538.05 on account of different counts as specified in the claim of the said suit.\n\n2) Brief facts: a) The appellant-Firm, a partnership firm registered under The Indian Partnership Act, is carrying on the business of construction of roads, buildings, dams etc. mostly in Saurashtra and also in other parts of the State of Gujarat. In response to the invitation of tender by the State Government for construction of Fulzer Dam II in Jamnagar District, the appellant-Firm quoted and offered to construct the same for the quotation, specifications and design of the Dam vide covering letter dated 05.06.1970. In the said letter, the appellant-Firm also offered that they would give rebate of 3/4% provided the final bill be paid within three months from the date of completion of the work. The offer of the appellant being the lowest amongst other parties, it was accepted by the S",
+          "score": 14.907673023934562,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0011",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 18700,
+          "source_end": 19745,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "iver, waste weir back filling, extra masonary, providing heavy gate, additional amount due to raising of prices, additional amount towards establishment charges, interest etc., the trial Court based on the materials placed accepted certain items in toto and rejected certain claims and ultimately granted a decree for a sum of Rs. 2,27,758/- with proportionate costs and interest @ 6 per cent per annum from the date of the suit till realization. On going through the materials placed, relevant issues framed, ultimate discussion and conclusion arrived at by the trial Court, we fully agree with the same and the plaintiff is entitled to the said amount as granted by the trial Court. 12) In the result, the impugned judgment of the High Court in First Appeal No. 2038 of 1983 dated 07.10.2002 is set aside and the judgment and decree of the trial Court in Civil Suit No. 30 of 1977 dated 14.12.1982 is restored. The civil appeal is allowed with no order as to costs.\n\n..J. (P. SATHASIVAM) ..J. (DR. B.S. CHAUHAN) NEW DELHI;\n\nJANUARY 14, 2011 15",
+          "score": 10.337138634377714,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0002",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 3400,
+          "source_end": 5400,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "rm filed Civil Suit No. 30 of 1977 on the file of the Civil Judge (S.D.), Jamnagar praying for a decree of the aggregate amount of Rs.3,66,538.05 with running interest at the rate of 9% p.a. from the date of final bill till the date of Suit and at the rate which may be awarded by the Court from the date of Suit till payment. Vide order dated 14.12.1982, the Civil Judge allowed the suit and passed a decree for a sum of Rs.2,27,758/- with proportionate costs together with interest @ 6% p.a. from the date of suit till realization. d) Being aggrieved by the said judgment and decree, the State Government filed First Appeal No. 2038 of 1983 before the High Court of Gujarat at Ahmedabad. The Division Bench of the High Court, vide its order dated 07.10.2002, allowed the appeal of the State Government and dismissed the suit of the appellant-Firm and also directed that the decretal amount deposited by the State Government and as permitted to be withdrawn by the Firm should be refunded within a period of four months from the date of the judgment. Being aggrieved 4 by the said judgment, the appellant-Firm has filed this appeal by way of special leave petition before this Court. 3) Heard Mr. Altaf Ahmed, learned senior counsel for the appellant and Ms. Madhavi Divan, learned counsel for the respondent-State. 4) Though the trial Court after accepting the claim of the plaintiff granted a decree to the extent of Rs. 2,27,758/- with proportionate costs and interest @ 6 per cent per annum from the date of suit till realization, in the appeal filed by the State after finding that the plaintiff was estopped from claiming damages against the Department as the final bill was accepted, the High Court allowed the appeal of the State and dismissed the suit of the plaintiff. The High Court non-suited the plaintiff mainly on the ground of Clauses 8 and 10 of the agreement and of the fact that the final bill was accepted by the plaintiff under protest. In view of the same, it is relevant to re",
+          "score": 8.513516254407243,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0004",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 6800,
+          "source_end": 8800,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "h of the date fixed for the completion of the work, otherwise the engineer in charge's certificate of the measurement and of the total amount payable for the work shall be final and binding on all parties. Clause 10. A bill shall be submitted by the contractor each month on or before the date fixed by the engineer in charge for all work executed in the previous months and the engineer in charge shall take or caused to be taken the requisite measurement for the purpose of having the same verified, and the claim, so far as it is admissible, shall be adjusted, if possible within 10 days from the presentation of the bill. If the contractor does not submit the bill within the time fixed as aforesaid, the engineer in charge may depute a subordinate to measure up the said work in the presence of the contractor or his duly authorized agent whose counter signature to the measurement list shall be sufficient warrant, and the engineer in charge may prepare a bill from such list which shall be binding on the contractor in all respects.\" It is the stand of the State and accepted by the High Court that the plaintiff-Firm has not fully complied with Clauses 8 and 10 of the agreement. It is also their stand that mere endorsement to the effect that the plaintiff has been accepting the amount as per final bill \"under protest\" without disclosing real grievance on merits is not sufficient and it amounts to accepting the final bill without any valid objection and grievance on merits by the plaintiff. The High Court has also accepted the claim of the State that by the conduct of the plaintiff in accepting the final bill and the Department has made full payment to the plaintiff, sending statutory notice and filing suit for recovery of the differential amount was barred by the principle of estoppel. On going through the entire materials including the oral and documentary evidence led in by both the parties and the judgment and decree of the trial Judge, we are unable to accept the only rea",
+          "score": 8.159660158928913,
+          "source_span_exact": true
+        },
+        {
+          "chunk_id": "sc-efbf193a24e75f12:metadata:0001",
+          "document_id": "sc-efbf193a24e75f12",
+          "source_version": "rag_metadata",
+          "source_start": 1700,
+          "source_end": 3700,
+          "source_text_sha256": "fb23c5cf433e88378e6b05b12eaf93a4fb9874c07f5d01b34ac28f412b352984",
+          "text": "ng letter dated 05.06.1970. In the said letter, the appellant-Firm also offered that they would give rebate of 3/4% provided the final bill be paid within three months from the date of completion of the work. The offer of the appellant being the lowest amongst other parties, it was accepted by the State Government with the clause that the construction work was to be completed within a period of 24 months from the works order dated 07.09.1970 which was subsequently 2 clarified that the period of 24 months was to be commenced from the date of commencement of work i.e., 29.11.1970. b) During execution of the said work, the Executive Engineer, who was in-charge of the project, made certain additions, alterations and variations in respect of certain items of work and directed the appellant to carry out additional and alteration work as specified in writing from time to time. The final decision as to the alteration in respect of certain items of work and particularly, in respect of the depth of foundation which is known as cut off trenches (COT) took long time with the result that the Firm was required to attend the larger quantity of work and thus entitled for extra payment for the additional work. As per the works contract, the Firm was not paid the running bill within the specified time and, therefore, suffered loss. c) On 16.07.1976, the Firm lodged a consolidated statement of their claims for the additional or altered works etc. to the Executive Engineer. As there was no response, the Firm served a statutory notice dated 04.01.1977 under Section 80 of the Code of Civil Procedure (hereinafter referred to as `the 3 Code'). Again, on 24.03.1977, after getting no reply, the Firm filed Civil Suit No. 30 of 1977 on the file of the Civil Judge (S.D.), Jamnagar praying for a decree of the aggregate amount of Rs.3,66,538.05 with running interest at the rate of 9% p.a. from the date of final bill till the date of Suit and at the rate which may be awarded by the Court from the ",
+          "score": 8.116931791679542,
+          "source_span_exact": true
+        }
+      ]
+    }
+  ],
+  "profile_overlap": [
+    {
+      "query_id": "E01",
+      "vector_top5_shared_document_count": 3,
+      "plain_top1_document": "sc-efbf193a24e75f12",
+      "metadata_top1_document": "sc-4c4284c9c3e39208"
+    },
+    {
+      "query_id": "E02",
+      "vector_top5_shared_document_count": 1,
+      "plain_top1_document": "sc-ab2a746e4d3deaf9",
+      "metadata_top1_document": "sc-abaf0e20b5b849c1"
+    },
+    {
+      "query_id": "E03",
+      "vector_top5_shared_document_count": 1,
+      "plain_top1_document": "sc-ab2a746e4d3deaf9",
+      "metadata_top1_document": "sc-ab2a746e4d3deaf9"
+    },
+    {
+      "query_id": "E04",
+      "vector_top5_shared_document_count": 1,
+      "plain_top1_document": "sc-efbf193a24e75f12",
+      "metadata_top1_document": "sc-efbf193a24e75f12"
+    }
+  ],
+  "independent_units": [
+    {
+      "unit_id": "metadata",
+      "document_id": "sc-efbf193a24e75f12",
+      "loaded": true,
+      "fields": [
+        "annotation_status",
+        "data",
+        "document_id",
+        "source_text_sha256",
+        "source_version",
+        "unit_id"
+      ]
+    },
+    {
+      "unit_id": "document_type",
+      "document_id": "sc-efbf193a24e75f12",
+      "loaded": true,
+      "fields": [
+        "annotation_status",
+        "data",
+        "document_id",
+        "source_text_sha256",
+        "source_version",
+        "unit_id"
+      ]
+    },
+    {
+      "unit_id": "ner",
+      "document_id": "sc-efbf193a24e75f12",
+      "loaded": true,
+      "fields": [
+        "annotation_status",
+        "data",
+        "document_id",
+        "source_text_sha256",
+        "source_version",
+        "unit_id"
+      ]
+    },
+    {
+      "unit_id": "citations",
+      "document_id": "sc-efbf193a24e75f12",
+      "loaded": true,
+      "fields": [
+        "annotation_status",
+        "data",
+        "document_id",
+        "source_text_sha256",
+        "source_version",
+        "unit_id"
+      ]
+    },
+    {
+      "unit_id": "rhetorical_roles",
+      "document_id": "sc-efbf193a24e75f12",
+      "loaded": true,
+      "fields": [
+        "annotation_status",
+        "data",
+        "document_id",
+        "source_text_sha256",
+        "source_version",
+        "unit_id"
+      ]
+    },
+    {
+      "unit_id": "extractive_summaries",
+      "document_id": "sc-efbf193a24e75f12",
+      "loaded": true,
+      "fields": [
+        "annotation_status",
+        "data",
+        "document_id",
+        "source_text_sha256",
+        "source_version",
+        "unit_id"
+      ]
+    },
+    {
+      "unit_id": "abstractive_summaries",
+      "document_id": "sc-efbf193a24e75f12",
+      "loaded": true,
+      "fields": [
+        "annotation_status",
+        "data",
+        "document_id",
+        "source_text_sha256",
+        "source_version",
+        "unit_id"
+      ]
+    },
+    {
+      "unit_id": "conclusions",
+      "document_id": "sc-efbf193a24e75f12",
+      "loaded": true,
+      "fields": [
+        "annotation_status",
+        "data",
+        "document_id",
+        "source_text_sha256",
+        "source_version",
+        "unit_id"
+      ]
+    }
+  ],
+  "all_source_spans_exact": true,
+  "limitations": [
+    "No semantic relevance or legal-support grading was performed.",
+    "Overlap is descriptive and is not retrieval quality.",
+    "First-run timings include loading/caching and are not matched latency benchmarks.",
+    "New arbitrary queries still lack the optional compatible encoder."
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "playwright_core": "1.66.1",
+  "browser": "Chrome 159.0.8154.113",
+  "original_numpy_unchanged": "2.2.6"
+}

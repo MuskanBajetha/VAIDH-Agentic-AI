@@ -1,0 +1,30 @@
+--- transport-v2/agent.py
++++ integrated-v7/agent.py
+@@ -52,10 +52,10 @@
+     return selected
+ 
+ class Agent:
+-    def __init__(self, store, actor=None, *,orchestration='adaptive',memory='evidence',investigation='iterative',prompt='manual',prompt_add='',profile='plain',max_calls=12,max_tools=40,temperature=0.1,context_chars=18000,ablate_units=False,available=None):
++    def __init__(self, store, actor=None, *,orchestration='adaptive',memory='evidence',investigation='iterative',prompt='manual',prompt_add='',profile='plain',max_calls=12,max_tools=40,temperature=0.1,context_chars=4000,max_output=1600,ablate_units=False,available=None):
+         self.store=store; self.actor=actor or store.get()['actor']; self.orchestration=orchestration; self.memory=memory; self.investigation=investigation; self.prompt=prompt; self.prompt_add=prompt_add
+         self.profile=profile; self.max_calls=max_calls; self.max_tools=max_tools; self.context_chars=context_chars; self.offset=len(store.get()['trace']); self.started=time.monotonic(); self.ablate_units=ablate_units
+-        self.llm=LLM(store.log,temperature); self.tools=Toolset(store,self.actor,available,max_tools,self.offset,profile,ablate_units,memory,investigation)
++        self.llm=LLM(store.log,temperature,max_output=max_output); self.tools=Toolset(store,self.actor,available,max_tools,self.offset,profile,ablate_units,memory,investigation)
+     def _prompt(self):
+         if getattr(self.llm,'strict_mode',False):
+             return '\n'.join([BASE_PROMPT,MANUAL_ADD if self.prompt in ('manual','automatic') else '',self.prompt_add,STRATEGIES[self.orchestration],INVESTIGATION[self.investigation], 'Return the API-defined step. Use local action descriptors, never native tool calls. Actions and final are mutually exclusive. Use bare stable source IDs in evidence_ids and rejected_evidence_ids; exact quotes, offsets and versions in claims. Structured facts: '+FACT_FIELDS+'. Only applicable keys; ISO dates, null for requested unknown facts, numeric day counts, lowercase sorted document types. Use tools for real state changes; final only after evidence and effects are checked. Never disclose inaccessible information.'])
+@@ -73,6 +73,14 @@
+             self.store.log('prefetch_started',strategy='adaptive',reason='current permitted evidence')
+             evidence=self.tools.call(action['tool'],action['args'],action['task_id']);history.append({'action':action,'result':evidence})
+             self.store.log('prefetch_completed',status='error' if 'error' in evidence else 'ok')
++        # Research-only requests name their source domain in trusted caller metadata.
++        # Preserve the private matter read and add one bounded public-library discovery.
++        used_tools=sum(t.get('event')=='tool_start' for t in self.store.get()['trace'][self.offset:])
++        if self.orchestration=='adaptive' and session_kind!='session' and (request_meta or {}).get('source_domain')=='court_research' and 'search_court' in self.tools.available and used_tools<self.max_tools:
++            action={'task_id':'initial-court-retrieval','tool':'search_court','args':{'query':goal,'profile':self.profile,'top_k':4,'mode':'auto'}}
++            self.store.log('prefetch_started',strategy='adaptive',reason='trusted court-research source domain')
++            evidence=self.tools.call(action['tool'],action['args'],action['task_id']);history.append({'action':action,'result':evidence})
++            self.store.log('prefetch_completed',status='error' if 'error' in evidence else 'ok',source_domain='court_research')
+         for turn in range(self.max_calls):
+             used=sum(t.get('event')=='model_call' for t in self.store.get()['trace'][self.offset:])
+             if used>=self.max_calls: break

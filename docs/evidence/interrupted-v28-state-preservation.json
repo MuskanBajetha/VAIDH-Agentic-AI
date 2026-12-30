@@ -1,0 +1,13 @@
+{
+  "database": ".runtime\\candidate-groq-literal-v28\\results\\resume-validation\\C06\\state.sqlite3",
+  "logical_state_sha256": "b127c5c37f58cd9141b7b4ef4abb73cda42a36a1710660a93350af85b33a1efc",
+  "checkpoint": [
+    0,
+    37,
+    37
+  ],
+  "logical_state_unchanged": true,
+  "database_integrity": "ok",
+  "label": "partial interrupted trial, not a pass",
+  "model_calls": 0
+}

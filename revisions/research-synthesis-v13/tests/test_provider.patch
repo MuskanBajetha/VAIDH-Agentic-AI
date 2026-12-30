@@ -1,0 +1,10 @@
+--- transport-v2/tests/test_provider.py
++++ integrated-v7/tests/test_provider.py
+@@ -20,6 +20,7 @@
+     def test_strict_schema_transport(self):
+         # Mock provider response to check request contract and local decoding, not live availability.
+         step={'plan':[],'decision':'done','actions':[],'final':{'outcome':'abstained','answer':'test','facts_json':'{"ok":true}', 'evidence_ids':[], 'rejected_evidence_ids':[], 'claims':[], 'clarification_questions':[], 'next_steps':[]}}
++        step={'plan':step['plan'],'decision':step['decision'],'step':{'final':step['final']}}
+         reply={'choices':[{'message':{'content':json.dumps(step)}}],'usage':{'prompt_tokens':100,'completion_tokens':25}}
+         class Response(io.BytesIO):
+             def __enter__(self):return self

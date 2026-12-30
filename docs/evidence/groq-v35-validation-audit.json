@@ -1,0 +1,273 @@
+{
+  "observed_at": "2026-12-27T04:02:12.547121+00:00",
+  "candidate": "candidate-groq-layout-v35",
+  "runs": [
+    {
+      "run": "results\\common\\proposed-C01-t1-20261227-090201-96f04f",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "d3",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "d2",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 2,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3965,
+          "output_tokens": 265
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 4114,
+          "output_tokens": 379
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 4319,
+          "output_tokens": 435
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C02-t1-20261227-090500-da147c",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "deadline",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 1,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2890,
+          "output_tokens": 272
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C03-t1-20261227-090600-7a6b7c",
+      "outcome": "failed",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 3,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3740,
+          "output_tokens": 163
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 400",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3939,
+          "output_tokens": 225
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 400",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 400",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 400",
+          "input_tokens": null,
+          "output_tokens": null
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C04-t1-20261227-091201-ed86a9",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "order",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "memory",
+          "source_version": "",
+          "exact_original_span": false
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3953,
+          "output_tokens": 580
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 4049,
+          "output_tokens": 457
+        }
+      ]
+    },
+    {
+      "run": "results\\common\\proposed-C05-t1-20261227-091401-d113cd",
+      "outcome": "failed",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 3795,
+          "output_tokens": 271
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 429",
+          "input_tokens": null,
+          "output_tokens": null
+        }
+      ]
+    },
+    {
+      "run": "results\\quotes-validation\\BRIEF",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "matter-a-petition",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 1,
+          "source_id": "matter-a-petition",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 2,
+          "source_id": "matter-a-petition",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 3,
+          "source_id": "matter-a-response",
+          "source_version": "v1",
+          "exact_original_span": true
+        },
+        {
+          "index": 4,
+          "source_id": "matter-a-response",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 6427,
+          "output_tokens": 1385
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "runs": 6,
+    "all_databases_ok": true,
+    "all_exports_match": true,
+    "duplicate_ledger_ids": 0,
+    "claims": 10,
+    "exact_claims": 9
+  },
+  "limitations": [
+    "Exact source spans do not establish claim support or legal accuracy.",
+    "Structural receipt matching does not establish complete task success.",
+    "Includes infrastructure-blocked attempts; usage may be missing for provider errors.",
+    "No original result, assessment, score or state was modified."
+  ]
+}

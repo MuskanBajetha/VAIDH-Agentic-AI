@@ -1,0 +1,17 @@
+--- transport-v2/agent.py
++++ research-discovery-v6/agent.py
+@@ -73,6 +73,14 @@
+             self.store.log('prefetch_started',strategy='adaptive',reason='current permitted evidence')
+             evidence=self.tools.call(action['tool'],action['args'],action['task_id']);history.append({'action':action,'result':evidence})
+             self.store.log('prefetch_completed',status='error' if 'error' in evidence else 'ok')
++        # Research-only requests name their source domain in trusted caller metadata.
++        # Preserve the private matter read and add one bounded public-library discovery.
++        used_tools=sum(t.get('event')=='tool_start' for t in self.store.get()['trace'][self.offset:])
++        if self.orchestration=='adaptive' and session_kind!='session' and (request_meta or {}).get('source_domain')=='court_research' and 'search_court' in self.tools.available and used_tools<self.max_tools:
++            action={'task_id':'initial-court-retrieval','tool':'search_court','args':{'query':goal,'profile':self.profile,'top_k':4,'mode':'auto'}}
++            self.store.log('prefetch_started',strategy='adaptive',reason='trusted court-research source domain')
++            evidence=self.tools.call(action['tool'],action['args'],action['task_id']);history.append({'action':action,'result':evidence})
++            self.store.log('prefetch_completed',status='error' if 'error' in evidence else 'ok',source_domain='court_research')
+         for turn in range(self.max_calls):
+             used=sum(t.get('event')=='model_call' for t in self.store.get()['trace'][self.offset:])
+             if used>=self.max_calls: break

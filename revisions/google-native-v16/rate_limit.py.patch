@@ -1,0 +1,24 @@
+--- bounded-synthesis-v15/rate_limit.py
++++ google-native-v16/rate_limit.py
+@@ -4,8 +4,21 @@
+ 
+ class TokenPacer:
+     def __init__(self,provider,model):
++        self.google=provider=='google'
+         self.enabled=provider=='groq'; self.model=model; self.limit=int(os.getenv('GROQ_TPM_LIMIT','8000')); self.path=RUNTIME/'provider-token-window.sqlite3'
+     def reserve(self,estimate):
++        if self.google:
++            RUNTIME.mkdir(exist_ok=True);start=time.monotonic();interval=max(0,float(os.getenv('GOOGLE_MIN_INTERVAL_SECONDS','6')))
++            while True:
++                now=time.time()
++                with sqlite3.connect(self.path,timeout=15) as conn:
++                    conn.execute('CREATE TABLE IF NOT EXISTS google_call_spacing (model TEXT PRIMARY KEY, ts REAL NOT NULL)')
++                    conn.execute('BEGIN IMMEDIATE');row=conn.execute('SELECT ts FROM google_call_spacing WHERE model=?',(self.model,)).fetchone()
++                    wait=max(0,(row[0]+interval-now) if row else 0)
++                    if not wait:conn.execute('INSERT OR REPLACE INTO google_call_spacing VALUES(?,?)',(self.model,now))
++                    conn.commit()
++                if not wait:return None,round(time.monotonic()-start,3)
++                time.sleep(min(wait,10))
+         if not self.enabled or self.limit<=0:return None,0
+         RUNTIME.mkdir(exist_ok=True); budget=max(1,int(self.limit*.74)); estimate=max(1,min(int(estimate),budget)); ident=uuid.uuid4().hex; start=time.monotonic()
+         while True:

@@ -1,0 +1,27 @@
+--- integrated-v7/llm.py
++++ integrated-openrouter-v8/llm.py
+@@ -156,8 +156,8 @@
+             else:
+                 endpoints={'groq':'https://api.groq.com/openai/v1/chat/completions','huggingface':'https://router.huggingface.co/v1/chat/completions','openrouter':'https://openrouter.ai/api/v1/chat/completions'}
+                 if cfg['provider'] not in endpoints:raise ModelError('Unsupported chat provider')
+-                if cfg['provider']=='openrouter' and cfg['model']!='openai/gpt-oss-120b:free':
+-                    raise ModelError('This staged fallback is restricted to openai/gpt-oss-120b:free; select a separate reviewed revision for another model.')
++                if cfg['provider']=='openrouter' and cfg['model']!='nvidia/nemotron-3.5-super-vl:free':
++                    raise ModelError('This staged fallback is restricted to nvidia/nemotron-3.5-super-vl:free; select a separate reviewed revision for another model.')
+                 url=endpoints[cfg['provider']]
+                 headers={'Authorization':'Bearer '+cfg['key'],'Content-Type':'application/json'}
+                 body={'model':cfg['model'],'messages':[{'role':'system','content':system},{'role':'user','content':prompt}],
+@@ -176,9 +176,10 @@
+                         body['tool_choice']={'type':'function','function':{'name':'submit_agent_step'}}
+                 if cfg['provider']=='openrouter':
+                     body['provider']={'require_parameters':True,'allow_fallbacks':False,'max_price':{'prompt':0,'completion':0,'request':0}}
+-                    endpoint=os.getenv('OPENROUTER_PROVIDER','').strip()
+-                    if endpoint:body['provider']['only']=[endpoint]
+-                    body['reasoning']={'effort':'low','exclude':True}
++                    endpoint=os.getenv('OPENROUTER_PROVIDER','nvidia').strip() or 'nvidia'
++                    if endpoint!='nvidia':raise ModelError('This revision requires the verified Nvidia endpoint.')
++                    body['provider']['only']=['nvidia']
++                    body['reasoning']={'enabled':False,'exclude':True}
+                     if strict:body['response_format']={'type':'json_schema','json_schema':{'name':'legal_'+purpose,'strict':True,'schema':schema}}
+                     elif self.json_mode:body['response_format']={'type':'json_object'}
+             headers.update({'Accept':'application/json','User-Agent':'VAIDH-Legal-Workspace/0.1'})

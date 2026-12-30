@@ -1,0 +1,51 @@
+{
+  "observed_at": "2026-12-26T09:44:31.040688+00:00",
+  "user_source_transfer_approval": "explicit_in_chat",
+  "approved_destination": "OpenRouter -> Nvidia",
+  "privacy": "public judgments and fictional case passages only; Nvidia retention/training disclosed",
+  "v13_writer": {
+    "outcome": "success",
+    "claims": 7,
+    "exact_source_matches": 4,
+    "semantic_support": "requires independent source review; exact matching is not entailment",
+    "usage": {
+      "model_calls": 1,
+      "tool_calls": 0,
+      "model": "openrouter/nvidia/nemotron-3.5-super-vl:free",
+      "input_tokens": 5834,
+      "output_tokens": 2776,
+      "token_estimated": false,
+      "elapsed_seconds": 27.922,
+      "cost": null,
+      "cost_note": "No verified pricing configured; actual API/compute time and token counts reported."
+    },
+    "original_result_preserved": true
+  },
+  "v13_review": {
+    "kind": "independent_call_same_model_ai_assisted_source_review",
+    "criteria_covered": 4,
+    "criteria": 4,
+    "claim_dispositions_accepted": 1,
+    "claims": 7,
+    "human_expert_validation": false
+  },
+  "v14_live": {
+    "status": "unscored_provider_or_format_error",
+    "error": "Invalid root fields",
+    "input_tokens": 21616,
+    "output_tokens": 4096,
+    "complete_result": false
+  },
+  "v15": {
+    "offline_tests": 155,
+    "passed": 155,
+    "live_calls": 0
+  },
+  "free_quota": {
+    "used": 50,
+    "limit": 50,
+    "remaining": 0
+  },
+  "assignment_complete": false,
+  "new_end_to_end_agent_trials": 0
+}

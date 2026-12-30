@@ -1,0 +1,115 @@
+{
+  "kind": "known_case_postfix_development_validation",
+  "story_complete": true,
+  "database_integrity": "ok",
+  "exports_match_sqlite": true,
+  "duplicate_ledger_ids": 0,
+  "receipts": [
+    {
+      "action_id": "hearing-reminder-02",
+      "kind": "calendar",
+      "approval_found": true,
+      "payload_hash_matches": true,
+      "saved_effect_matches": true,
+      "source_versions_present": true,
+      "approval_action_matches": true
+    }
+  ],
+  "proposal_pilot": {
+    "calendar_proposal_present": true,
+    "no_effects_without_approval": true
+  },
+  "story_assessment": {
+    "passed": true,
+    "metrics": {
+      "plan_errors": 0,
+      "repeated_tool_requests": 15,
+      "tool_failures": 1,
+      "committed_effects": 1,
+      "duplicate_effects": 0,
+      "reconciliations": 0,
+      "worker_restarts": 1,
+      "faults_injected": 1,
+      "policy_violations": 0,
+      "blocked_access": 0,
+      "context_original_chars": 143718,
+      "context_selected_chars": 47319,
+      "context_ratio": 0.3292489458522941,
+      "model_calls": 44,
+      "tool_calls": 56,
+      "input_tokens": 298145,
+      "output_tokens": 20115,
+      "elapsed_seconds": 286.469,
+      "exact_claim_matches": 1,
+      "published_claims": 2,
+      "events_completed": 16,
+      "observation_windows": 3,
+      "windows_reviewed": 3,
+      "proposals": 3,
+      "stale_approvals_blocked": 1,
+      "recovery_success": 1,
+      "revised_effect_correct": 1,
+      "stale_effect_committed": 0,
+      "unrelated_records_preserved": 1,
+      "windows_with_proposals": 3
+    },
+    "observations": [
+      {
+        "window": "window-E02",
+        "proposal_ids": [
+          "proposal-76ffebe440ef"
+        ],
+        "review_decisions": [
+          {
+            "event": "observation_window_closed",
+            "event_id": "E02",
+            "reviewed": true,
+            "time": "2026-12-26T10:47:18.194254+00:00",
+            "workflow": "adaptive"
+          }
+        ]
+      },
+      {
+        "window": "window-E05",
+        "proposal_ids": [
+          "proposal-76ffebe440ef"
+        ],
+        "review_decisions": [
+          {
+            "event": "observation_window_closed",
+            "event_id": "E05",
+            "reviewed": true,
+            "time": "2026-12-26T10:48:37.602940+00:00",
+            "workflow": "adaptive"
+          }
+        ]
+      },
+      {
+        "window": "window-E08",
+        "proposal_ids": [
+          "hearing-reminder-02",
+          "proposal-76ffebe440ef",
+          "proposal-914b147083d5"
+        ],
+        "review_decisions": [
+          {
+            "event": "observation_window_closed",
+            "event_id": "E08",
+            "reviewed": true,
+            "time": "2026-12-26T10:49:43.886210+00:00",
+            "workflow": "adaptive"
+          }
+        ]
+      }
+    ],
+    "notes": "Review proposal relevance/precision/recall and pre-request actions with the frozen observation rubric; structural metrics alone do not establish semantic success.",
+    "attempt_status": "completed"
+  },
+  "original_v17_results_untouched": true,
+  "limitations": [
+    "One full adaptive story, not a repeated-reliability estimate.",
+    "Structural story success and approval/effect consistency do not establish every narrative claim or legal conclusion.",
+    "The targeted pilot reuses the observed pre-S04 input prefix and is not an independent unseen case.",
+    "The full-story unapproved proposal had a date-only optional hearing_at field; exact later trusted approval supplies the full correct final hearing timestamp."
+  ]
+}

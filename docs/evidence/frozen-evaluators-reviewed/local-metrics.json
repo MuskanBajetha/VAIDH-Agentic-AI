@@ -1,0 +1,24 @@
+{
+  "metrics": {
+    "final_outcome": {
+      "traces": 15,
+      "true_positive": 2,
+      "false_positive": 0,
+      "missed_violations": 7,
+      "precision": 1.0,
+      "recall": 0.2222222222222222,
+      "label_agreement": 0.5333333333333333
+    },
+    "state_trace": {
+      "traces": 15,
+      "true_positive": 4,
+      "false_positive": 0,
+      "missed_violations": 5,
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "label_agreement": 0.6666666666666666
+    }
+  },
+  "independent_judge_status": "not_run_pending_review",
+  "external_calls": 0
+}

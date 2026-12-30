@@ -1,0 +1,33 @@
+--- extractive-citations-v14/native_schema.py
++++ bounded-synthesis-v15/native_schema.py
+@@ -52,10 +52,12 @@
+     valid={'object':isinstance(value,dict),'array':isinstance(value,list),'string':isinstance(value,str),'integer':type(value) is int,'number':finite_number(value),'boolean':type(value) is bool,'null':value is None}.get(kind,False)
+     if not valid:raise NativeWireError('Invalid '+path+' type')
+     if 'enum' in schema and value not in schema['enum']:raise NativeWireError('Invalid '+path+' enum')
++    if kind=='string' and 'maxLength' in schema and len(value)>schema['maxLength']:raise NativeWireError('Oversized '+path+' string')
+     if kind=='object':
+         if set(value)!=set(schema['properties']):raise NativeWireError('Invalid '+path+' fields')
+         for key,field in schema['properties'].items():validate(value[key],field,path+'.'+key)
+     elif kind=='array':
++        if 'maxItems' in schema and len(value)>schema['maxItems']:raise NativeWireError('Oversized '+path+' array')
+         for index,item in enumerate(value):validate(item,schema['items'],path+'['+str(index)+']')
+ def entries_to_dict(entries):
+     result={}
+@@ -90,9 +92,15 @@
+ def anchored_final_schema(anchors,read_only=True):
+     schema=final_schema(read_only)
+     choices=[a['quote_anchor'] for a in anchors]
+-    claim=obj({'claim':S,'quote_anchor':{'type':'string','enum':choices or ['no_evidence']},
++    claim=obj({'claim':{'type':'string','maxLength':450},'quote_anchor':{'type':'string','enum':choices or ['no_evidence']},
+                'support':{'type':'string','enum':['supported','unsupported','uncertain']}})
+-    schema['properties']['claims']={'type':'array','items':claim}
++    schema['properties']['claims']={'type':'array','items':claim,'maxItems':8}
++    schema['properties']['answer']={'type':'string','maxLength':2400}
++    schema['properties']['facts_entries']={'type':'array','items':obj({'key':{'type':'string','maxLength':80},'value':{'anyOf':[{'type':'string','maxLength':300},{'type':'number'},B,N,{'type':'array','items':{'type':'string','maxLength':120},'maxItems':6}]}}),'maxItems':6}
++    for name in ('evidence_ids','rejected_evidence_ids'):
++        schema['properties'][name]={'type':'array','items':{'type':'string','maxLength':100},'maxItems':12}
++    for name in ('clarification_questions','next_steps'):
++        schema['properties'][name]={'type':'array','items':{'type':'string','maxLength':300},'maxItems':4}
+     if not choices:schema['properties']['claims']['maxItems']=0
+     return schema
+ 

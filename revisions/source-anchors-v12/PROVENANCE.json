@@ -1,0 +1,15 @@
+{
+  "base": "read-only-research-v11",
+  "change": "Observed chunk aliases and unique exact public quote anchors only",
+  "hashes": {
+    "agent.py": "f96313e9853ea86a37e6ba78e264ed4b4ba36d37c4fb3fb40b223e8bdd7e54e5",
+    "batch.py": "aae199606fa43807c845418e15a9f4fa49d5d501b818158d4c58131bd8453bb5",
+    "config.py": "1ca00269cca20c020267405eedf922e4f6ab60eb475c88e3db40ff65b27552e6",
+    "corpus.py": "1c365d51dd52ecac015c453c969a111025a97c3bec2bd7e812dd731816552c99",
+    "llm.py": "afbc879aac07fb2d67d29c234fae4f317290eb2d5d6dd3342aa9b392c5af039a",
+    "native_schema.py": "a994bbb7aa2634907eb8ff6bcf8eda838f96c6b533febc33ac2920bc87262057",
+    "runner.py": "b2fe383970337bb04a81534425fe20f47264a501e2304e4014499fff7a12275d",
+    "run_all.py": "239ad68a5de462c6668a300c993db26e804a48aea4eb03d742f810e4fa23ab2e"
+  },
+  "live_calls": 0
+}

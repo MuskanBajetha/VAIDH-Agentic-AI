@@ -1,0 +1,12 @@
+{
+  "observed_at": "2026-12-27T03:38:05.495263+00:00",
+  "kind": "actual_saved_validation_replay_for_interactive_demo",
+  "source_result_sha256": "559ed6411589524afd2a15fa20581d02fd13563e210c47e873dc93183e47c38d",
+  "source_result_unchanged": true,
+  "source_case": "candidate-groq-layout-v35 quotation pilot",
+  "active_actor": "nisha",
+  "existing_workspace_backed_up": false,
+  "new_model_calls": 0,
+  "external_actions": 0,
+  "note": "This changes only the previously untouched interactive workspace. It does not rerun, score, overwrite or manufacture experiment outputs."
+}

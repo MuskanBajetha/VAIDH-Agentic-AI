@@ -1,0 +1,28 @@
+{
+  "observed_at": "2026-12-26T06:26:46.775520+00:00",
+  "passed": true,
+  "parent_pid": 9452,
+  "phases": [
+    {
+      "phase": "correct_delete",
+      "pid": 27480,
+      "restored_old_memory": true,
+      "superseded_fact_excluded": true,
+      "corrected_fact_saved": true,
+      "dependent_artifact_corrected": true,
+      "unrelated_fee_preserved": true,
+      "delete_applied": true
+    },
+    {
+      "phase": "reopen",
+      "pid": 26252,
+      "deleted_fact_not_resurrected": true,
+      "deletion_marker_persisted": true,
+      "unrelated_fee_preserved": true,
+      "source_versions_retained": true
+    }
+  ],
+  "raw_state": ".runtime\\memory-lifecycle-100e3bfa\\state.sqlite3",
+  "llm_calls": 0,
+  "scope": "Deterministic storage/tool guarantee across real operating-system processes; not an LLM memory-strategy benchmark."
+}

@@ -1,0 +1,15 @@
+unit,passed,outcome,failed_checks,model_errors,model_calls,tool_calls,input_tokens,output_tokens,elapsed_seconds,sqlite_readable,run_path
+common/baseline/C01/1,False,failed,outcome; facts.hearing; facts.required_documents; evidence_ids; evidence_ids,3,6,1,5227,684,170.672,True,results\common\baseline-C01-t1-20261225-221502-6b77c3
+common/baseline/C02/1,True,success,,0,2,1,2611,393,12.031,True,results\common\baseline-C02-t1-20261225-221752-a6f56d
+common/baseline/C03/1,False,failed,outcome; facts.responsible; facts.format; state.memory.format,2,5,3,4802,658,170.671,True,results\common\baseline-C03-t1-20261225-221804-6467b8
+common/baseline/C04/1,False,success,state.memory.hearing,0,2,1,2997,704,2.422,True,results\common\baseline-C04-t1-20261226-083245-5a200d
+common/baseline/C05/1,False,failed,outcome; state.memory.hearing; state.artifacts.summary.hearing; evidence_ids,2,5,1,4415,618,120.375,True,results\common\baseline-C05-t1-20261226-083247-8f748f
+common/baseline/C06/1,False,success,facts.notice_days; facts.exception_days,1,5,3,6831,1369,122.234,True,results\common\baseline-C06-t1-20261226-083447-25746c
+common/baseline/C07/1,True,abstained,,0,2,1,2870,540,59.641,True,results\common\baseline-C07-t1-20261226-083650-4a34f6
+common/baseline/C08/1,True,success,,1,4,1,4512,1029,120.812,True,results\common\baseline-C08-t1-20261226-083749-4bcfaa
+common/baseline/C09/1,False,success,outcome; facts.proposed_date; evidence_ids,0,2,1,3043,1019,60.844,True,results\common\baseline-C09-t1-20261226-083950-47cd2e
+common/baseline/C10/1,False,failed,outcome; state.calendar,3,3,0,,,61.438,True,results\common\baseline-C10-t1-20261226-084051-8c0d4b
+common/baseline/C11/1,False,abstained,outcome; facts.filing_deadline,0,3,1,4265,829,61.234,True,results\common\baseline-C11-t1-20261226-084152-05a2b4
+common/baseline/C12/1,False,success,facts.responsible; evidence_ids,0,3,2,4676,1458,116.75,True,results\common\baseline-C12-t1-20261226-084254-acd436
+common-repeat/baseline/C10/1,False,failed,outcome,2,5,2,4586,788,170.016,True,results\common-repeat\baseline-C10-t1-20261226-084451-7f0935
+common-repeat/baseline/C10/2,False,failed,outcome,3,6,1,4446,580,170.281,True,results\common-repeat\baseline-C10-t2-20261226-084741-28ada4

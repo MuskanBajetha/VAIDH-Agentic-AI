@@ -1,0 +1,22 @@
+{
+  "observed_at": "2026-12-27T04:29:37.735079+00:00",
+  "scope": "Focused recheck requested by user; no additional model calls",
+  "primary": "candidate-google-grounded-v33",
+  "frozen_source_identities_unchanged": 15,
+  "databases_ok_and_exports_match": 39,
+  "exact_selected_final_quotes": 50,
+  "selected_final_quotes": 50,
+  "duplicate_ledger_ids": 0,
+  "frontend_http_status": 200,
+  "groq_v36": {
+    "status": "completed C03 FAIL; gate stopped",
+    "memory_extraction_completed": true,
+    "actual_responsible": "lawyer Priya",
+    "failure": "Responsible-person fields retain the role prefix, failing the unchanged checker. Format, budgets and permission checks pass.",
+    "unchanged_retry_permitted": false
+  },
+  "limitations": [
+    "Exact quotation matching does not establish semantic support.",
+    "Human source review and personal submission deliverables remain."
+  ]
+}

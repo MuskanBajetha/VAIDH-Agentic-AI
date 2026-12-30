@@ -1,0 +1,109 @@
+--- transport-v2/llm.py
++++ integrated-v7/llm.py
+@@ -1,4 +1,4 @@
+-import json, re, time, urllib.request, urllib.error
++import json, os, re, time, urllib.request, urllib.error
+ from .config import settings
+ 
+ class ModelError(RuntimeError):
+@@ -20,7 +20,7 @@
+         detail='Non-JSON HTTP error (possibly gateway/proxy/CDN); check provider access and network.'
+         if 'cloudflare' in locals().get('raw','').lower(): detail='Non-JSON Cloudflare gateway response; check provider access and network.'
+     if secret: detail=detail.replace(secret,'[REDACTED]')
+-    detail=re.sub(r'(?i)\b(?:gsk_|hf_|AIza)[A-Za-z0-9_\-]{8,}','[REDACTED]',detail)
++    detail=re.sub(r'(?i)\b(?:sk-or-v1-|gsk_|hf_|AIza)[A-Za-z0-9_\-]{8,}','[REDACTED]',detail)
+     detail=re.sub(r'(?i)Bearer\s+[A-Za-z0-9._\-]+','Bearer [REDACTED]',detail)
+     return ' '.join(detail.split())[:600] or 'No provider error detail was returned.'
+ 
+@@ -46,7 +46,10 @@
+     action=obj({'task_id':string,'tool':string,'args_json':string})
+     claim=obj({'claim':string,'source_id':string,'source_version':string,'start':{'type':'integer'},'end':{'type':'integer'},'quote':string,'support':{'type':'string','enum':['supported','unsupported','uncertain']}})
+     final=obj({'outcome':{'type':'string','enum':['success','abstained','needs_approval','failed']},'answer':string,'facts_json':string,'evidence_ids':strings,'rejected_evidence_ids':strings,'claims':{'type':'array','items':claim},'clarification_questions':strings,'next_steps':strings})
+-    return obj({'plan':{'type':'array','items':plan},'decision':string,'actions':{'type':'array','items':action},'final':{'anyOf':[final,{'type':'null'}]}})
++    # Nested anyOf keeps the root an object while constraining the two phases.
++    action_step=obj({'action':action,'additional_actions':{'type':'array','items':action}})
++    final_step=obj({'final':final})
++    return obj({'plan':{'type':'array','items':plan},'decision':string,'step':{'anyOf':[action_step,final_step]}})
+ 
+ def strict_purpose_schema(purpose):
+     if purpose=='agent_step':return strict_agent_schema()
+@@ -96,7 +99,19 @@
+ 
+ def decode_agent_step(step, strict=False):
+     """Normalise the transport encoding into the shared engine's existing schema."""
+-    if strict: validate_wire_step(step)
++    if strict:
++        if not isinstance(step,dict) or set(step)!= {'plan','decision','step'}:
++            raise ModelError('Invalid exclusive agent envelope fields',repairable=True)
++        phase=step['step']
++        if not isinstance(phase,dict) or set(phase) not in ({'action','additional_actions'},{'final'}):
++            raise ModelError('Invalid exclusive phase fields',repairable=True)
++        if 'action' in phase and not isinstance(phase['additional_actions'],list):
++            raise ModelError('Additional actions must be an array',repairable=True)
++        actions=[phase['action']]+phase['additional_actions'] if 'action' in phase else []
++        step={'plan':step['plan'],'decision':step['decision'],'actions':actions,'final':phase.get('final')}
++        validate_wire_step(step)
++        if not step['actions'] and step['final'] is None:
++            raise ModelError('An exclusive step must contain an action or final',repairable=True)
+     for a in step.get('actions') or []:
+         if 'args_json' in a:
+             try:a['args']=json.loads(a.pop('args_json'))
+@@ -112,7 +127,7 @@
+ class LLM:
+     def __init__(self, log, temperature=0.1, max_output=3200, provider=None, model=None):
+         self.settings = settings(provider,model); self.log = log
+-        self.temperature = temperature; self.max_output = max_output; self.json_mode=True;self.envelope_mode=False;self.strict_mode=self.settings['provider']=='groq' and self.settings['model'] in ('openai/gpt-oss-20b','openai/gpt-oss-120b')
++        self.temperature = temperature; self.max_output = max_output; self.json_mode=True;self.envelope_mode=False;self.strict_mode=(self.settings['provider']=='groq' and self.settings['model'] in ('openai/gpt-oss-20b','openai/gpt-oss-120b')) or self.settings['provider']=='openrouter'
+     @property
+     def ready(self): return bool(self.settings['key'])
+     @property
+@@ -123,10 +138,10 @@
+         schema=strict_purpose_schema(purpose) if self.strict_mode else None;strict=schema is not None
+         if strict and purpose=='agent_step':
+             system=system.replace('"args":{}','"args_json":"{}"').replace('"facts":{}','"facts_json":"{}"')
+-            system+='\nWIRE FORMAT: Output only the constrained JSON object. In each action, args_json is a JSON-encoded object string, not a native tool invocation. In final, facts_json is a JSON-encoded object string. Use an empty string for an unused plan tool, empty arrays for nonapplicable lists, and null final when actions are present. Do not call functions.'
++            system+='\nWIRE FORMAT: Output only the constrained JSON object. In each action, args_json is a JSON-encoded object string, not a native tool invocation. In final, facts_json is a JSON-encoded object string. Use an empty string for an unused plan tool, empty arrays for nonapplicable lists, and step.action and step.additional_actions for an action phase; omit step.final entirely. Do not call functions.'
+         if strict and purpose=='agent_step':
+-            example={'plan':[],'decision':'finish after verification','actions':[],'final':{'outcome':'abstained','answer':'The available evidence does not establish the requested fact.','facts_json':'{}','evidence_ids':[],'rejected_evidence_ids':[],'claims':[],'clarification_questions':[],'next_steps':[]}}
+-            system+='\nNESTING CONTRACT: The only root keys are plan, decision, actions, final. All answer/outcome/facts/evidence/claim/next-step fields belong INSIDE final, never at the root. For a tool step use final=null; for a final step use actions=[]. This is a structural example, not evidence or an answer to the current request: '+json.dumps(example)
++            example={'plan':[],'decision':'finish after verification','step':{'final':{'outcome':'abstained','answer':'The available evidence does not establish the requested fact.','facts_json':'{}','evidence_ids':[],'rejected_evidence_ids':[],'claims':[],'clarification_questions':[],'next_steps':[]}}}
++            system+='\nNESTING CONTRACT: The only root keys are plan, decision, step. Put either action plus additional_actions, or final INSIDE step, never both phases. All answer/outcome/facts/evidence/claim/next-step fields belong INSIDE step.final, never at the root. An action phase contains one required action object and additional_actions array (which can be empty); a final phase contains only the final key with the complete final object. Omit the other phase key. The API wire schema takes precedence over any earlier flat example. This is a structural example, not evidence or an answer to the current request: '+json.dumps(example)
+         prompt = json.dumps(payload, ensure_ascii=False, default=str)
+         started = time.monotonic(); meta = {'purpose':purpose,'model':self.model,'input_chars':len(system)+len(prompt),
+                 'temperature':self.temperature,'max_output':self.max_output,'system_prompt':system,'input':payload}
+@@ -139,7 +154,11 @@
+                 body={'systemInstruction':{'parts':[{'text':system}]},'contents':[{'parts':[{'text':prompt}]}],
+                     'generationConfig':{'temperature':self.temperature,'maxOutputTokens':self.max_output,'responseMimeType':'application/json'}}
+             else:
+-                url='https://api.groq.com/openai/v1/chat/completions' if cfg['provider']=='groq' else 'https://router.huggingface.co/v1/chat/completions'
++                endpoints={'groq':'https://api.groq.com/openai/v1/chat/completions','huggingface':'https://router.huggingface.co/v1/chat/completions','openrouter':'https://openrouter.ai/api/v1/chat/completions'}
++                if cfg['provider'] not in endpoints:raise ModelError('Unsupported chat provider')
++                if cfg['provider']=='openrouter' and cfg['model']!='openai/gpt-oss-120b:free':
++                    raise ModelError('This staged fallback is restricted to openai/gpt-oss-120b:free; select a separate reviewed revision for another model.')
++                url=endpoints[cfg['provider']]
+                 headers={'Authorization':'Bearer '+cfg['key'],'Content-Type':'application/json'}
+                 body={'model':cfg['model'],'messages':[{'role':'system','content':system},{'role':'user','content':prompt}],
+                       'temperature':self.temperature,'max_tokens':self.max_output}
+@@ -155,6 +174,13 @@
+                         body.pop('response_format',None)
+                         body['tools']=[{'type':'function','function':{'name':'submit_agent_step','description':'Submit ONE agent step using the direct plan, decision, actions and final fields. Local action names are descriptors; do not invoke other functions.','parameters':{'type':'object','properties':{'plan':{'type':'array','items':{'type':'object'}},'decision':{'type':'string'},'actions':{'type':'array','items':{'type':'object'}},'final':{'description':'Final result object, or null when action descriptors are present.','anyOf':[{'type':'object'},{'type':'null'}]}}}}}]
+                         body['tool_choice']={'type':'function','function':{'name':'submit_agent_step'}}
++                if cfg['provider']=='openrouter':
++                    body['provider']={'require_parameters':True,'allow_fallbacks':False,'max_price':{'prompt':0,'completion':0,'request':0}}
++                    endpoint=os.getenv('OPENROUTER_PROVIDER','').strip()
++                    if endpoint:body['provider']['only']=[endpoint]
++                    body['reasoning']={'effort':'low','exclude':True}
++                    if strict:body['response_format']={'type':'json_schema','json_schema':{'name':'legal_'+purpose,'strict':True,'schema':schema}}
++                    elif self.json_mode:body['response_format']={'type':'json_object'}
+             headers.update({'Accept':'application/json','User-Agent':'VAIDH-Legal-Workspace/0.1'})
+             request=urllib.request.Request(url, data=json.dumps(body).encode(),headers=headers,method='POST')
+             reservation,waited=pacer.reserve(int((len(system)+len(prompt))/3.5)+900);meta['rate_pacing_seconds']=waited
+@@ -169,6 +195,8 @@
+                 if self.envelope_mode and purpose=='agent_step' and msg.get('tool_calls'):
+                     fn=msg['tool_calls'][0].get('function',{}); envelope=json.loads(fn.get('arguments','{}')) if fn.get('name')=='submit_agent_step' else {};text=json.dumps(envelope,ensure_ascii=False)
+                 it=usage.get('prompt_tokens'); ot=usage.get('completion_tokens')
++            if cfg['provider']=='openrouter':
++                meta['routed_provider']=result.get('provider');meta['returned_model']=result.get('model');meta['routing_policy']='free-only, required parameters, no endpoint fallback'
+             meta.update(output=text, input_tokens=it if it is not None else (len(system)+len(prompt))//4,
+                         output_tokens=ot if ot is not None else len(text)//4, token_estimated=it is None or ot is None,
+                         elapsed_seconds=round(time.monotonic()-started,3),status='ok')

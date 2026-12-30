@@ -1,0 +1,7 @@
+{
+  "authenticated": true,
+  "is_pro": false,
+  "can_pay": null,
+  "token_role": "fineGrained",
+  "billing_or_inference_spend_enabled": false
+}

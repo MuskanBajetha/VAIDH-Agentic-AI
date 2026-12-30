@@ -1,0 +1,38 @@
+{
+  "observed_at": "2026-12-26T14:13:45.998245+00:00",
+  "parent": "discovery-previews-v24 / Google3.5v25 configuration",
+  "fingerprint": "e20c5b979cc778ef226185c3b08a8cd370062cd285f88ca542acc06317768a09",
+  "offline_tests": 191,
+  "new_code": [
+    "agent.py citation routing branch",
+    "citation_routing.py helper"
+  ],
+  "other_core_modules_unchanged": {
+    "action_contracts.py": true,
+    "batch.py": true,
+    "config.py": true,
+    "corpus.py": true,
+    "evaluation.py": true,
+    "fact_schema.py": true,
+    "llm.py": true,
+    "native_schema.py": true,
+    "rate_limit.py": true,
+    "research_stages.py": true,
+    "research_synthesis.py": true,
+    "runner.py": true,
+    "server.py": true,
+    "store.py": true,
+    "stress.py": true,
+    "stress_labels.py": true,
+    "tools.py": true,
+    "worker.py": true,
+    "__init__.py": true
+  },
+  "metadata_absent_path": "no citation prefetch; covered by no-op tests; v25 measured outcomes not relabelled",
+  "live_validation": {
+    "targeted_S03": "completed: exact supplied source read first; unmatched final quote flagged",
+    "adaptive_full_story": "PASS16/16; exact approved effect; stale approval blocked; real restart; no duplicates; final2/2claims exact",
+    "common_benchmark": "v25 measurement17/18; not a new v26 benchmark"
+  },
+  "case_specific_answers_added": false
+}

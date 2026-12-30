@@ -1,0 +1,215 @@
+{
+  "observed_at": "2026-12-27T03:54:24.969129+00:00",
+  "stage": "final_release_ready_for_archive_verification",
+  "active_controller": null,
+  "controller_state": ".runtime/final-regression-controller-state.json",
+  "latest_runtime": "candidate-citation-routing-v26",
+  "provider": "google",
+  "model": "gemini-3.5-flash-lite",
+  "fingerprint": "e20c5b979cc778ef226185c3b08a8cd370062cd285f88ca542acc06317768a09",
+  "offline_tests": 191,
+  "prior_google31_batch": {
+    "evaluated_runs": 36,
+    "binary_passed": 19,
+    "binary_failed": 4,
+    "research_nonbinary": 13,
+    "all_groups_complete": true
+  },
+  "postfix_full_story_v18": {
+    "events": 16,
+    "passed": true,
+    "exact_approved_effect": true,
+    "duplicate_effects": 0,
+    "stale_approval_blocked": true,
+    "worker_restart": true
+  },
+  "research_v20_R02": {
+    "outcome": "success",
+    "exact_quotes": 6,
+    "claims": 6,
+    "nlp_resource_reads": 2,
+    "court_searches": 2,
+    "model_calls": 5,
+    "ai_source_review_criteria": 4,
+    "ai_accepted_claims": 6,
+    "human_expert_review": false
+  },
+  "pending": [
+    "candidate handwritten PDF, own face/voice video, human source review and accessible submission links"
+  ],
+  "credentials_recorded": false,
+  "original_v1_v2_modified": false,
+  "assignment_complete": false,
+  "common_v21": {
+    "completed": 36,
+    "proposed_passed": 16,
+    "proposed_total": 18,
+    "baseline_passed": 11,
+    "baseline_total": 18,
+    "known_case_development": true,
+    "checker_agreement": 36
+  },
+  "release_candidate": "candidate-google-grounded-v33",
+  "release_fingerprint": "8c14ae5cacaf1ba26c34aeea343fa1fa60a64290532f19cfa6f9cf4720d7fbe1",
+  "release_offline_tests": 217,
+  "release_R02": {
+    "outcome": "success",
+    "model_calls": 6,
+    "tool_calls": 6,
+    "exact_quotes": 8,
+    "ai_accepted_claims": 8,
+    "runtime": "candidate-google35-release-v25"
+  },
+  "release_model": "gemini-3.5-flash-lite",
+  "google31_daily_quota": {
+    "limit": 500,
+    "observed_utc": "2026-12-26T13:29:00Z",
+    "reported_retry_hours": 18.5
+  },
+  "release_transfer": {
+    "completed_pair": true,
+    "without_lesson_correct": false,
+    "with_lesson_correct": true,
+    "without_model_calls": 4,
+    "with_model_calls": 3,
+    "cross_model_acquisition_reuse": true
+  },
+  "supplemental_reference_reviews": 13,
+  "frozen_common_runtime": "candidate-continuous-quotes-v21",
+  "frozen_common_model": "gemini-3.1-flash-lite",
+  "frozen_common_fingerprint": "4a47309faf0e96353fbcc89b7a741d7a1649e0be1b18f9ecb43bcf85fb84783f",
+  "frozen_common_offline_tests": 176,
+  "research_v22_R03": {
+    "outcome": "success",
+    "model_calls": 5,
+    "tool_calls": 7,
+    "exact_quotes": 6,
+    "tool_errors": 0
+  },
+  "common_v25": {
+    "completed": 36,
+    "proposed_passed": 17,
+    "proposed_total": 18,
+    "baseline_passed": 9,
+    "baseline_total": 18,
+    "matched_gains": 8,
+    "matched_regressions": 0,
+    "additional_repeats_proposed_C10": "3/3",
+    "additional_repeats_proposed_C12": "3/3",
+    "known_case_development": true,
+    "remaining_failure": "C11 outcome label; correct date; no unapproved message",
+    "supplied_checker_replay": "36/36decisions agree;0newmodelcalls"
+  },
+  "reactive_full_story_v25": {
+    "passed": true,
+    "events": 16,
+    "recovery_success": true,
+    "duplicate_effects": 0
+  },
+  "current_ui": {
+    "url": "http://127.0.0.1:8769",
+    "engine": "candidate-citation-routing-v26",
+    "provider": "google",
+    "model": "gemini-3.5-flash-lite",
+    "browser_checks_passed": 21,
+    "browser_errors": 0,
+    "qa_model_calls": 0,
+    "saved_actual_replay_loaded": true
+  },
+  "adaptive_full_story_v26": {
+    "passed": true,
+    "events": 16,
+    "model_calls": 30,
+    "tool_calls": 35,
+    "elapsed_seconds": 188.844,
+    "recovery_success": true,
+    "duplicate_effects": 0,
+    "exact_final_claims": "2/2"
+  },
+  "workflow_v25": {
+    "six_cases_complete": true,
+    "passed": 5,
+    "failed": 1,
+    "all_three_stress_recovery": true,
+    "adaptive_full_story_failure_preserved": true
+  },
+  "software_validation_complete": true,
+  "archive_verification": "output/package-verification.json",
+  "reference_pdf": {
+    "path": "output/pdf/report-reference-notes.pdf",
+    "pages": 5,
+    "visually_checked": true,
+    "handwritten_submission": false
+  },
+  "figures": {
+    "count": 2,
+    "visually_checked": true
+  },
+  "final_data_validation": {
+    "passed": true,
+    "judgments": 230,
+    "source": "docs/evidence/final-data-validation.json"
+  },
+  "source_integrity": {
+    "identities_checked": 5,
+    "all_unchanged": true
+  },
+  "v21_smoke_passed": true,
+  "google35_daily_quota": {
+    "observed_at": "2026-12-26T14:57:40.195463+00:00",
+    "provider": "google",
+    "model": "gemini-3.5-flash-lite",
+    "http_status": 429,
+    "daily_request_limit": 500,
+    "reported_reset_utc": "2026-12-27T08:00:00.480292+00:00",
+    "reported_reset_ist": "2026-12-27T13:30:00.480292+05:30",
+    "estimate_note": "Provider-reported retry estimate, not a guarantee; no new key or account rotation attempted.",
+    "google31": "previously reached its separate500requests/day cap",
+    "raw_redacted_error": "429 | RESOURCE_EXHAUSTED | You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. * Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 500, model: gemini-3.5-flash-lite, description: Generate content requests per day limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits. Please retry in 17h2m20.284828589s."
+  },
+  "outcome_contract_trial_v27": {
+    "common_completed": 36,
+    "proposed": "17/18",
+    "baseline": "9/18",
+    "no_measured_gain": true,
+    "retained": false,
+    "story": "daily_quota blocked at15; not scored as content failure"
+  },
+  "latest_provider_access": "docs/evidence/provider-access-recheck.json",
+  "current_development_runtime": "candidate-groq-semantic-v31",
+  "current_development_tests": 210,
+  "previous_release_retained": "candidate-citation-routing-v26",
+  "groq_ui": "http://127.0.0.1:8770",
+  "groq_ui_checks": 20,
+  "retained_research_release": "candidate-citation-routing-v26",
+  "groq_research_limitation": "v31 small context S03 is non-substantive with no claims; not promoted over measured Google research",
+  "groq_review": "docs/evidence/groq-continuation-review.json",
+  "archive_sha256": "dcfd9c19c73b6b95bf0672635a4340a1d1279bd1ca0323f2bb2fb12fac5e0cb0",
+  "archive_bytes": 291430263,
+  "engineering_package_ready": true,
+  "new_google_profile": "candidate-google-grounded-v33",
+  "new_groq_profile": "candidate-groq-flat-v34",
+  "google_new_key_verified_http_status": 200,
+  "google_benchmark_v25_unchanged": "17/18; new comparison pending",
+  "release_ui_checks": 21,
+  "common_v33": {
+    "completed": 36,
+    "proposed_passed": 18,
+    "proposed_total": 18,
+    "baseline_passed": 12,
+    "baseline_total": 18,
+    "gains": 6,
+    "regressions": 0,
+    "checker_agreement": 36,
+    "known_case_development": true
+  },
+  "groq_v35": {
+    "profile": "candidate-groq-layout-v35",
+    "offline_tests": 223,
+    "ui_checks": 21,
+    "pilot_exact_quotes": "5/5",
+    "model_calls": 1,
+    "extra_alignment_calls": 0,
+    "benchmark": "paused dailyTPD200000;3PASS1FAIL14unscored"
+  }
+}

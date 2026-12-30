@@ -1,0 +1,70 @@
+{
+  "observed_at": "2026-12-26T16:16:32.317593+00:00",
+  "provider": "groq",
+  "credential_available": true,
+  "assignment_benchmark": false,
+  "rows": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "http_status": 403,
+      "error": "error code: 1010\n",
+      "limits": {}
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "http_status": 403,
+      "error": "error code: 1010\n",
+      "limits": {}
+    }
+  ],
+  "user_agent_retry_rows": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "http_status": 200,
+      "usage": {
+        "queue_time": 0.278889436,
+        "prompt_tokens": 74,
+        "prompt_time": 0.001491293,
+        "completion_tokens": 16,
+        "completion_time": 0.020118756,
+        "total_tokens": 90,
+        "total_time": 0.021610049,
+        "completion_tokens_details": {
+          "reasoning_tokens": 14
+        }
+      },
+      "limits": {
+        "x-ratelimit-limit-requests": "100",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "31",
+        "x-ratelimit-remaining-tokens": "7910",
+        "x-ratelimit-reset-requests": "16h33m35.999s",
+        "x-ratelimit-reset-tokens": "674ms"
+      }
+    },
+    {
+      "model": "openai/gpt-oss-20b",
+      "http_status": 200,
+      "usage": {
+        "queue_time": 0.248694028,
+        "prompt_tokens": 74,
+        "prompt_time": 0.003514761,
+        "completion_tokens": 16,
+        "completion_time": 0.016282777,
+        "total_tokens": 90,
+        "total_time": 0.019797538,
+        "completion_tokens_details": {
+          "reasoning_tokens": 14
+        }
+      },
+      "limits": {
+        "x-ratelimit-limit-requests": "100",
+        "x-ratelimit-limit-tokens": "8000",
+        "x-ratelimit-remaining-requests": "99",
+        "x-ratelimit-remaining-tokens": "7910",
+        "x-ratelimit-reset-requests": "14m24s",
+        "x-ratelimit-reset-tokens": "674ms"
+      }
+    }
+  ]
+}

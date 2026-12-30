@@ -1,0 +1,5 @@
+# Outcome contract v27
+
+Isolated continuation of citation-routing-v26 with Google3.5. Restores the generic blocked-action outcome rule in the strict native JSON instruction path, where the legacy path already says a blocked action is not success. A required action without current exact approval must return needs_approval even when an informational subtask is complete. Merely preparing a requested proposal may still be success; unrelated prior proposals do not block a current information request.
+
+No case IDs, expected values, scorer changes or outcome post-processing are added. Current v26UI and v25measured17/18remain preserved until this separately identified full matched comparison is evaluated. Source/effect gates and budgets are unchanged. All191offline tests pass. New36trial comparison reproduces the v25decision vector:17/18proposed,9/18baseline; C11outcome label remains. No measured performance benefit, so not selected over the validated v26release. Full story is infrastructure-blocked at event15by explicit Google3.5daily quota500after effect/recovery; no full PASS or content FAIL is inferred. Raw results remain unchanged.

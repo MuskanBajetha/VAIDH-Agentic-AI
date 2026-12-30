@@ -1,0 +1,16 @@
+{
+  "observed_at": "2026-12-26T04:54:00.013Z",
+  "passed": true,
+  "checks": [
+    "All 14 frozen runs selectable",
+    "Empty quote marked unverified",
+    "Review JSON export works",
+    "Test-only local decisions cleared; source page remains unreviewed",
+    "390px responsive layout without overflow"
+  ],
+  "uncaught_errors": [],
+  "model_calls_made": 0,
+  "review_decisions_written_to_project": 0,
+  "test_export_location": ".runtime/review-interface-test.json",
+  "note": "The temporary export is an automated interface fixture, not a candidate human review or a scored semantic result."
+}

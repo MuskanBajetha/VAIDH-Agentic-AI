@@ -1,0 +1,7 @@
+# Continuous source quotations v21
+
+Final frozen regression candidate based on v20. PDF soft line breaks no longer force quotations to end midway through a clause. Sentence choices preserve original internal whitespace across soft wraps. Small original paragraphs are also available, covering abbreviations and related sentences; all spans remain continuous original text. Paragraph boundaries are retained and oversized passages remain bounded. Payload-local quote IDs remain compact and local validation supplies exact source/version/start/end/text. This improves reviewability, not proof of semantic support.
+
+All176 offline checks pass in the actual runtime, including novel wrapped-clause, whitespace, abbreviation and paragraph tests. Real C02 smoke passes. The predetermined36 matched common trials (baseline/proposed, including three additional C10/C12 repeats each) are running under frozen fingerprint4a47309faf0e96353fbcc89b7a741d7a1649e0be1b18f9ecb43bcf85fb84783f. These are known-case post-observation development regressions, not unseen evaluation. No core/data edits are allowed during this run. Current user-visible status is docs/CURRENT_STATUS.md at the project root.
+
+The source includes prior staged public action contracts, bounded observable research phases, original-evidence-only final writer and compact Google grammar. Do not attribute a bundled change or provider switch to one component. V18 full-story success and v20 R02 review are component evidence, not v21 end-to-end results until its own validations complete.

@@ -1,0 +1,10 @@
+{
+  "method": "cosine_bge_m3",
+  "query": "How do courts assess evidence when a certificate is disputed?",
+  "profile": "metadata",
+  "results": 3,
+  "all_source_spans_exact": true,
+  "environment_toggle": "process-local test only; candidate .env not modified",
+  "llm_calls": 0,
+  "retrieval_semantic_quality": "not scored"
+}

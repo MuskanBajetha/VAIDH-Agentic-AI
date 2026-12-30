@@ -1,0 +1,30 @@
+--- research-synthesis-v13/native_schema.py
++++ extractive-citations-v14/native_schema.py
+@@ -86,3 +86,27 @@
+     for claim in result["claims"]:
+         if claim["start"]<0 or claim["end"]<claim["start"]:raise NativeWireError("Invalid claim span")
+     return result
++
++def anchored_final_schema(anchors,read_only=True):
++    schema=final_schema(read_only)
++    choices=[a['quote_anchor'] for a in anchors]
++    claim=obj({'claim':S,'quote_anchor':{'type':'string','enum':choices or ['no_evidence']},
++               'support':{'type':'string','enum':['supported','unsupported','uncertain']}})
++    schema['properties']['claims']={'type':'array','items':claim}
++    if not choices:schema['properties']['claims']['maxItems']=0
++    return schema
++
++def decode_anchored_final(value,anchors,read_only=True):
++    validate(value,anchored_final_schema(anchors,read_only))
++    index={a['quote_anchor']:a for a in anchors}
++    if len(index)!=len(anchors):raise NativeWireError('Duplicate quote anchor identity')
++    expanded=dict(value);claims=[]
++    for claim in value['claims']:
++        anchor=index.get(claim['quote_anchor'])
++        if anchor is None:raise NativeWireError('Unobserved quote anchor')
++        if type(anchor['start']) is not int or type(anchor['end']) is not int or anchor['start']<0 or anchor['end']<=anchor['start'] or anchor['end']-anchor['start']!=len(anchor['quote']):
++            raise NativeWireError('Invalid observed quote anchor span')
++        claims.append({'claim':claim['claim'],'support':claim['support'],
++                       **{k:anchor[k] for k in ('source_id','source_version','start','end','quote')}})
++    expanded['claims']=claims
++    return decode_final(expanded,read_only)

@@ -1,0 +1,83 @@
+{
+  "observed_at": "2026-12-27T02:45:56.604735+00:00",
+  "candidate": "candidate-groq-literal-v28",
+  "runs": [
+    {
+      "run": "results\\resume-validation\\C02",
+      "outcome": "success",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [
+        {
+          "index": 0,
+          "source_id": "deadline",
+          "source_version": "v1",
+          "exact_original_span": true
+        }
+      ],
+      "tool_errors": 1,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2802,
+          "output_tokens": 170
+        },
+        {
+          "status": "ok",
+          "purpose": "agent_step",
+          "error": null,
+          "input_tokens": 2902,
+          "output_tokens": 255
+        }
+      ]
+    },
+    {
+      "run": "results\\resume-validation\\C11",
+      "outcome": "failed",
+      "database_integrity": "ok",
+      "export_mismatch_fields": [],
+      "duplicate_ledger_ids": 0,
+      "receipts": [],
+      "claims": [],
+      "tool_errors": 0,
+      "worker_starts": 1,
+      "injected_faults": 0,
+      "model_calls": [
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 400",
+          "input_tokens": null,
+          "output_tokens": null
+        },
+        {
+          "status": "error",
+          "purpose": "agent_step",
+          "error": "HTTP 400",
+          "input_tokens": null,
+          "output_tokens": null
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "runs": 2,
+    "all_databases_ok": true,
+    "all_exports_match": true,
+    "duplicate_ledger_ids": 0,
+    "claims": 1,
+    "exact_claims": 1
+  },
+  "limitations": [
+    "Exact source spans do not establish claim support or legal accuracy.",
+    "Structural receipt matching does not establish complete task success.",
+    "Includes infrastructure-blocked attempts; usage may be missing for provider errors.",
+    "No original result, assessment, score or state was modified."
+  ]
+}

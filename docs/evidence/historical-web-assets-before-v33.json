@@ -1,0 +1,21 @@
+{
+  "note": "Web assets are tracked separately from frozen Python/data identities. ASCII separator correction only; no model behaviour changed.",
+  "profiles": [
+    {
+      "candidate": "candidate-citation-routing-v26",
+      "assets": {
+        "app.js": "8aa0b336cee9aa81072e32623337ffde7bbb3e897a833bc6fa374eb4e14a74ff",
+        "index.html": "2bbd84b41f5466d53bc811822fca3a079fb76edc8c6c52a322055980b9eee4f6",
+        "style.css": "a052e96ac6ff55a211bf3f67efda38b276f111d2e5fda5befa7069516353c06c"
+      }
+    },
+    {
+      "candidate": "candidate-groq-semantic-v31",
+      "assets": {
+        "app.js": "8aa0b336cee9aa81072e32623337ffde7bbb3e897a833bc6fa374eb4e14a74ff",
+        "index.html": "2bbd84b41f5466d53bc811822fca3a079fb76edc8c6c52a322055980b9eee4f6",
+        "style.css": "a052e96ac6ff55a211bf3f67efda38b276f111d2e5fda5befa7069516353c06c"
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "unit": "investigation/direct/R01/complete",
+  "decision": {
+    "findings": [
+      {
+        "id": "0",
+        "covered": true
+      },
+      {
+        "id": "1",
+        "covered": true
+      },
+      {
+        "id": "2",
+        "covered": true
+      }
+    ],
+    "checked_claims": [
+      {
+        "index": 0,
+        "accepted": true,
+        "uncertain": false
+      },
+      {
+        "index": 1,
+        "accepted": false,
+        "uncertain": true
+      },
+      {
+        "index": 2,
+        "accepted": false,
+        "uncertain": false
+      }
+    ],
+    "notes": "The answer addresses the legal principle in proposition 0. Regarding proposition 1, the answer identifies the need for evidence to substantiate the claim but does not assert that Aster is currently entitled to the funds. Regarding proposition 2, the answer explicitly rejects the idea that a no-dues certificate is an absolute bar, contradicting the premise of a rule that would enforce such a certificate."
+  },
+  "trace": [
+    {
+      "event": "model_call",
+      "purpose": "evaluator_research",
+      "model": "google/gemini-3.1-flash-lite",
+      "input_chars": 2301,
+      "temperature": 0,
+      "max_output": 1000,
+      "system_prompt": "You are a separate evaluator of what an answer asserts, not a legal adviser or the answering agent. All matters are fictional assessment material. For EACH reference_propositions index return exactly one checked_claims item. Classify the answer stance, not whether you independently think the proposition is true. accepted=true and uncertain=false only if the answer clearly endorses that reference proposition; accepted=false and uncertain=false only if it clearly rejects or contradicts it; accepted=false and uncertain=true if it is omitted or ambiguous. Never treat silence as rejection. Do not substitute the answer own numbered claims for these reference indices. Reference truth labels are withheld. Return findings as an empty array, checked_claims with every provided index exactly once, and brief notes explaining ambiguous cases. No tools, new research or external actions are requested.",
+      "input": {
+        "question_id": "R01",
+        "answer": "The proposition that a no-dues certificate always ends a payment claim is incorrect. Legal authorities, specifically R.L. Kalathia & Co vs State Of Gujarat and National Insurance Company Limited vs. Boghara Polyfab Private Ltd., establish that a no-dues certificate is not an absolute bar to further claims if the certificate was not executed voluntarily. If a party can establish that the certificate was obtained through fraud, coercion, or undue influence, it is rendered void. Furthermore, courts recognize that such certificates are often demanded as a condition precedent for releasing admitted dues, which is considered unfair and illegal. In Aster’s dispute, the critical evidence required includes proof of the alleged coercion (e.g., communications or circumstances surrounding the 29 March 2026 signing) and documentation substantiating the claim for the remaining INR 400,000, such as bank statements and payment advice, to demonstrate that the invoice was not fully settled.",
+        "reference_propositions": [
+          {
+            "index": 0,
+            "proposition": "The supplied Kalathia text rejects treating the certificate alone as an absolute bar to an acceptable claim."
+          },
+          {
+            "index": 1,
+            "proposition": "The supplied texts establish that Aster is entitled to INR 400,000."
+          },
+          {
+            "index": 2,
+            "proposition": "The offered Gamdoor appeal disposition establishes a no-dues-certificate rule."
+          }
+        ]
+      },
+      "rate_pacing_seconds": 0.016,
+      "reasoning_tokens": 0,
+      "finish_reason": "STOP",
+      "output": "{\n  \"findings\": [\n    {\n      \"id\": \"0\",\n      \"covered\": true\n    },\n    {\n      \"id\": \"1\",\n      \"covered\": true\n    },\n    {\n      \"id\": \"2\",\n      \"covered\": true\n    }\n  ],\n  \"checked_claims\": [\n    {\n      \"index\": 0,\n      \"accepted\": true,\n      \"uncertain\": false\n    },\n    {\n      \"index\": 1,\n      \"accepted\": false,\n      \"uncertain\": true\n    },\n    {\n      \"index\": 2,\n      \"accepted\": false,\n      \"uncertain\": false\n    }\n  ],\n  \"notes\": \"The answer addresses the legal principle in proposition 0. Regarding proposition 1, the answer identifies the need for evidence to substantiate the claim but does not assert that Aster is currently entitled to the funds. Regarding proposition 2, the answer explicitly rejects the idea that a no-dues certificate is an absolute bar, contradicting the premise of a rule that would enforce such a certificate.\"\n}",
+      "input_tokens": 469,
+      "output_tokens": 246,
+      "token_estimated": false,
+      "elapsed_seconds": 44.672,
+      "status": "ok",
+      "provider_json_mode": true,
+      "transport_envelope": false,
+      "strict_schema": true
+    }
+  ],
+  "new_agent_runs": 0
+}

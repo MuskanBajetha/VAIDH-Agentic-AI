@@ -1,0 +1,68 @@
+--- vaidh/llm.py (frozen)
++++ vaidh/llm.py (candidate)
+@@ -58,8 +58,45 @@
+     if purpose=='evaluator_research':return obj({'findings':{'type':'array','items':obj({'id':s,'covered':b})},'checked_claims':{'type':'array','items':obj({'index':i,'accepted':b,'uncertain':b})},'notes':s})
+     return None
+ 
+-def decode_agent_step(step):
++def validate_wire_step(step):
++    """Reject malformed strict steps before local tools can see descriptors."""
++    def obj(value, keys, name):
++        if not isinstance(value,dict) or set(value)!=set(keys):
++            raise ModelError('Invalid '+name+' object fields',repairable=True)
++    def strings(value):
++        return isinstance(value,list) and all(isinstance(x,str) for x in value)
++    obj(step,('plan','decision','actions','final'),'agent step root')
++    if not isinstance(step['decision'],str) or not isinstance(step['plan'],list) or not isinstance(step['actions'],list):
++        raise ModelError('Invalid agent step field types',repairable=True)
++    for item in step['plan']:
++        obj(item,('task_id','objective','depends_on','tool'),'plan')
++        if not all(isinstance(item[k],str) for k in ('task_id','objective','tool')) or not strings(item['depends_on']):
++            raise ModelError('Invalid plan field types',repairable=True)
++    for item in step['actions']:
++        obj(item,('task_id','tool','args_json'),'action')
++        if not all(isinstance(v,str) for v in item.values()):
++            raise ModelError('Invalid action field types',repairable=True)
++    final=step['final']
++    if final is not None:
++        if step['actions']:
++            raise ModelError('Actions and final cannot appear together',repairable=True)
++        obj(final,('outcome','answer','facts_json','evidence_ids','rejected_evidence_ids','claims','clarification_questions','next_steps'),'final')
++        if final['outcome'] not in ('success','abstained','needs_approval','failed') or not isinstance(final['answer'],str) or not isinstance(final['facts_json'],str):
++            raise ModelError('Invalid final scalar fields',repairable=True)
++        if not all(strings(final[k]) for k in ('evidence_ids','rejected_evidence_ids','clarification_questions','next_steps')) or not isinstance(final['claims'],list):
++            raise ModelError('Invalid final collection fields',repairable=True)
++        for claim in final['claims']:
++            obj(claim,('claim','source_id','source_version','start','end','quote','support'),'claim')
++            if not all(isinstance(claim[k],str) for k in ('claim','source_id','source_version','quote','support')) or claim['support'] not in ('supported','unsupported','uncertain'):
++                raise ModelError('Invalid claim fields',repairable=True)
++            if type(claim['start']) is not int or type(claim['end']) is not int or claim['start']<0 or claim['end']<claim['start']:
++                raise ModelError('Invalid claim span',repairable=True)
++    return step
++
++
++def decode_agent_step(step, strict=False):
+     """Normalise the transport encoding into the shared engine's existing schema."""
++    if strict: validate_wire_step(step)
+     for a in step.get('actions') or []:
+         if 'args_json' in a:
+             try:a['args']=json.loads(a.pop('args_json'))
+@@ -87,6 +124,9 @@
+         if strict and purpose=='agent_step':
+             system=system.replace('"args":{}','"args_json":"{}"').replace('"facts":{}','"facts_json":"{}"')
+             system+='\nWIRE FORMAT: Output only the constrained JSON object. In each action, args_json is a JSON-encoded object string, not a native tool invocation. In final, facts_json is a JSON-encoded object string. Use an empty string for an unused plan tool, empty arrays for nonapplicable lists, and null final when actions are present. Do not call functions.'
++        if strict and purpose=='agent_step':
++            example={'plan':[],'decision':'finish after verification','actions':[],'final':{'outcome':'abstained','answer':'The available evidence does not establish the requested fact.','facts_json':'{}','evidence_ids':[],'rejected_evidence_ids':[],'claims':[],'clarification_questions':[],'next_steps':[]}}
++            system+='\nNESTING CONTRACT: The only root keys are plan, decision, actions, final. All answer/outcome/facts/evidence/claim/next-step fields belong INSIDE final, never at the root. For a tool step use final=null; for a final step use actions=[]. This is a structural example, not evidence or an answer to the current request: '+json.dumps(example)
+         prompt = json.dumps(payload, ensure_ascii=False, default=str)
+         started = time.monotonic(); meta = {'purpose':purpose,'model':self.model,'input_chars':len(system)+len(prompt),
+                 'temperature':self.temperature,'max_output':self.max_output,'system_prompt':system,'input':payload}
+@@ -135,7 +175,7 @@
+             pacer.finish(reservation,meta['input_tokens']+meta['output_tokens']);reservation=None
+             meta['provider_json_mode']=self.json_mode;meta['transport_envelope']=self.envelope_mode;meta['strict_schema']=strict;self.log('model_call', **meta)
+             step=parse_json(text)
+-            return decode_agent_step(step) if purpose=='agent_step' else step
++            return decode_agent_step(step,strict=strict) if purpose=='agent_step' else step
+         except (urllib.error.URLError, TimeoutError, KeyError, IndexError, OSError,ValueError) as exc:
+             # A generated-but-rejected 400 can have consumed provider tokens. Keep its reservation conservatively.
+             if not (isinstance(exc,urllib.error.HTTPError) and exc.code==400):pacer.finish(reservation)

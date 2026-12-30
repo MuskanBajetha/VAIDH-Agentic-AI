@@ -1,0 +1,32 @@
+{
+  "observed_at": "2026-12-26T15:47:06.151640+00:00",
+  "inference_calls": 0,
+  "openrouter": {
+    "http_status": 200,
+    "is_free_tier": true,
+    "limit": 100,
+    "limit_remaining": 100,
+    "usage_daily": 0,
+    "usage": 0,
+    "rate_limit": {
+      "requests": -1,
+      "interval": "10s",
+      "note": "This field is deprecated and safe to ignore."
+    },
+    "credits": {
+      "http_status": 200,
+      "total_credits": 0,
+      "total_usage": 0
+    },
+    "inference_probe_http_status": 429,
+    "inference_probe_error": "free-models-per-day",
+    "note": "Key monetary limit_remaining is not free-model request capacity; actual free-only request was blocked."
+  },
+  "huggingface": {
+    "http_status": 200,
+    "is_pro": false,
+    "token_role": "fineGrained",
+    "inference_credits_verified": false,
+    "has_inference_permission": true
+  }
+}

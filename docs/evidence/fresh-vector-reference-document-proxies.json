@@ -1,0 +1,62 @@
+{
+  "observed_at": "2026-12-26T05:06:19.077391+00:00",
+  "scope": "Standalone matched full R01/R02 query vectors on both saved profiles; no LLM investigation, no model-generated rewrite.",
+  "source": "fresh-query-vector-audit.json",
+  "rows": [
+    {
+      "question_id": "R01",
+      "profile": "plain",
+      "method": "cosine_bge_m3_fresh_query",
+      "top_k": 10,
+      "reference_documents_found": 3,
+      "reference_documents_total": 4,
+      "reference_document_recall": 0.75,
+      "first_reference_document_rank": 1,
+      "reciprocal_first_reference_rank": 1.0,
+      "all_returned_spans_exact": true
+    },
+    {
+      "question_id": "R02",
+      "profile": "plain",
+      "method": "cosine_bge_m3_fresh_query",
+      "top_k": 10,
+      "reference_documents_found": 2,
+      "reference_documents_total": 4,
+      "reference_document_recall": 0.5,
+      "first_reference_document_rank": 1,
+      "reciprocal_first_reference_rank": 1.0,
+      "all_returned_spans_exact": true
+    },
+    {
+      "question_id": "R01",
+      "profile": "metadata",
+      "method": "cosine_bge_m3_fresh_query",
+      "top_k": 10,
+      "reference_documents_found": 1,
+      "reference_documents_total": 4,
+      "reference_document_recall": 0.25,
+      "first_reference_document_rank": 10,
+      "reciprocal_first_reference_rank": 0.1,
+      "all_returned_spans_exact": true
+    },
+    {
+      "question_id": "R02",
+      "profile": "metadata",
+      "method": "cosine_bge_m3_fresh_query",
+      "top_k": 10,
+      "reference_documents_found": 0,
+      "reference_documents_total": 4,
+      "reference_document_recall": 0.0,
+      "first_reference_document_rank": null,
+      "reciprocal_first_reference_rank": 0,
+      "all_returned_spans_exact": true
+    }
+  ],
+  "limitations": [
+    "These are reference-document identity proxies, not semantic passage relevance, material-evidence coverage or legal claim support.",
+    "A relevant judgment can contain irrelevant passages; a document hit alone is not successful investigation.",
+    "Clean and retrieval source-version offsets are not treated as interchangeable.",
+    "Reference labels are evaluator-only and were not used to encode or retrieve the queries.",
+    "No original result, reference label or batch score was changed."
+  ]
+}

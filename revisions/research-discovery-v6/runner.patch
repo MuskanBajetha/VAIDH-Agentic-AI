@@ -1,0 +1,11 @@
+--- transport-v2/runner.py
++++ research-discovery-v6/runner.py
+@@ -146,7 +146,7 @@
+ def research(question,folder=None,config=None):
+     start=time.monotonic(); folder=folder or run_dir('research',question['question_id']); initial,people,docs,_,_=load_story(); initial['actor']=people[question['actor_id']]; initial['documents']=[docs[key] for key in question['context_versions']]; s=Store(folder/'state.sqlite3',initial)
+     config=config or {}; save(folder/'question.json',question); save(folder/'config.json',config)
+-    child(s,folder,question['question'],{'max_calls':8,'max_tools':30,**config}, {k:v for k,v in question.items() if k not in ('question','context_versions')}); result=normal_result(s,start); result['run_path']=str(folder); save(folder/'result.json',result); s.close(); return result
++    child(s,folder,question['question'],{'max_calls':8,'max_tools':30,**config}, {**{k:v for k,v in question.items() if k not in ('question','context_versions')},'source_domain':'court_research'}); result=normal_result(s,start); result['run_path']=str(folder); save(folder/'result.json',result); s.close(); return result
+ 
+ def main():
+     p=argparse.ArgumentParser(); p.add_argument('mode',choices=['story','research']); p.add_argument('--workflow',choices=['reactive','proactive','adaptive'],default='adaptive'); p.add_argument('--question',default='R01'); p.add_argument('--profile',choices=['plain','metadata'],default='plain'); p.add_argument('--investigation',choices=['direct','iterative','adversarial'],default='iterative'); a=p.parse_args()

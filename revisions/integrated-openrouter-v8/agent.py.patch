@@ -1,0 +1,11 @@
+--- integrated-v7/agent.py
++++ integrated-openrouter-v8/agent.py
+@@ -52,7 +52,7 @@
+     return selected
+ 
+ class Agent:
+-    def __init__(self, store, actor=None, *,orchestration='adaptive',memory='evidence',investigation='iterative',prompt='manual',prompt_add='',profile='plain',max_calls=12,max_tools=40,temperature=0.1,context_chars=4000,max_output=1600,ablate_units=False,available=None):
++    def __init__(self, store, actor=None, *,orchestration='adaptive',memory='evidence',investigation='iterative',prompt='manual',prompt_add='',profile='plain',max_calls=12,max_tools=40,temperature=0.1,context_chars=12000,max_output=4096,ablate_units=False,available=None):
+         self.store=store; self.actor=actor or store.get()['actor']; self.orchestration=orchestration; self.memory=memory; self.investigation=investigation; self.prompt=prompt; self.prompt_add=prompt_add
+         self.profile=profile; self.max_calls=max_calls; self.max_tools=max_tools; self.context_chars=context_chars; self.offset=len(store.get()['trace']); self.started=time.monotonic(); self.ablate_units=ablate_units
+         self.llm=LLM(store.log,temperature,max_output=max_output); self.tools=Toolset(store,self.actor,available,max_tools,self.offset,profile,ablate_units,memory,investigation)

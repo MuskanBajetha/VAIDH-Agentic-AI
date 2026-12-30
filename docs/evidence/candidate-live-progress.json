@@ -1,0 +1,47 @@
+{
+  "status": "running",
+  "frozen_identity": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "fingerprint": "9243ee92ddc7585265b7397fbb549e5f03ceed2c8ed6d8cc0e4ec833b53a6b9c",
+    "groq_tpm_limit": "8000",
+    "local_embeddings": "1",
+    "llm_timeout": 60.0
+  },
+  "completed_runs": [
+    {
+      "unit": "common/baseline/C01/1",
+      "passed": false,
+      "failed_checks": [
+        "outcome",
+        "facts.hearing",
+        "facts.required_documents",
+        "evidence_ids",
+        "evidence_ids"
+      ],
+      "outcome": "failed",
+      "stopped": "Worker exit 124",
+      "calls": 4,
+      "errors": [],
+      "pacing_seconds": 114.48400000000001,
+      "elapsed_seconds": 170.953,
+      "worker_timeouts": 1
+    },
+    {
+      "unit": "common/baseline/C02/1",
+      "passed": false,
+      "failed_checks": [
+        "outcome",
+        "facts.filing_deadline",
+        "evidence_ids"
+      ],
+      "outcome": "needs_approval",
+      "stopped": null,
+      "calls": 1,
+      "errors": [],
+      "pacing_seconds": 6.516,
+      "elapsed_seconds": 7.89,
+      "worker_timeouts": 0
+    }
+  ]
+}

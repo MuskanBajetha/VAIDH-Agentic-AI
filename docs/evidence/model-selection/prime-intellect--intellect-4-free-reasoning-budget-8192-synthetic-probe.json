@@ -1,0 +1,16 @@
+{
+  "model": "prime-intellect/intellect-4:free",
+  "endpoint": "primeintellect/mxfp8",
+  "observed_at": "2026-12-26T08:30:39.991934+00:00",
+  "fixture": "synthetic-source-version-approval-v1",
+  "assignment_trial": false,
+  "schema_sha256": "f25324a179043e54dd6c19edf4b54682f4af8ffa6bfaa8d026266c76e9f29d4e",
+  "request_sha256": "6f17a27e0d0c27ab8e996a0f533a74a06ec8ba460fb7d04594b9fe5271f04162",
+  "inference_requests": 1,
+  "status": "provider_blocked",
+  "http_status": 429,
+  "error": "429 | Provider returned error",
+  "passed": false,
+  "provider_detail": "prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok",
+  "elapsed_seconds": 1.406
+}

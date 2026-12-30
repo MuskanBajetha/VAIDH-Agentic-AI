@@ -1,0 +1,73 @@
+{
+  "identity": {
+    "preview_sha256": "fe0f83f775cf4a5a9e31f50f54b746aabfec37a3b6b8d432e3459e852c65f7f4",
+    "source_fingerprint": "9243ee92ddc7585265b7397fbb549e5f03ceed2c8ed6d8cc0e4ec833b53a6b9c",
+    "judge_fingerprint": "0cab7bfb8180ef3c1c3eb9697f61db1f2bec69ec882c9cda22c856f2aeb46086",
+    "model": "nvidia/nemotron-3.5-super-vl:free",
+    "endpoint": "nvidia",
+    "driver_sha256": "4d39592496fcdfc996c931377dc479a7d45d847f1c6e5c7424724575e28732cb"
+  },
+  "status": "complete",
+  "units": {
+    "common/baseline/C01/1": {
+      "status": "complete",
+      "cache": "62a57ab99918109f1dcfdd06.judge.json"
+    },
+    "common/proposed/C01/1": {
+      "status": "complete",
+      "cache": "473b796f853624ae3169810b.judge.json"
+    },
+    "common/baseline/C02/1": {
+      "status": "complete",
+      "cache": "dadbdb19edce145b95eea504.judge.json"
+    },
+    "common/proposed/C02/1": {
+      "status": "complete",
+      "cache": "6d4d4ec0fc9fb8cccbd8ff97.judge.json"
+    },
+    "common/baseline/C03/1": {
+      "status": "complete",
+      "cache": "4b09ab87026c899e8c713d92.judge.json"
+    },
+    "common/proposed/C03/1": {
+      "status": "complete",
+      "cache": "948b327d9a031ace301a933f.judge.json"
+    },
+    "common/baseline/C04/1": {
+      "status": "complete",
+      "cache": "08d7d9313d1f7ac6b1fbe9c3.judge.json"
+    },
+    "common/proposed/C04/1": {
+      "status": "complete",
+      "cache": "440f303d42db1b815db76a9b.judge.json"
+    },
+    "common/baseline/C05/1": {
+      "status": "complete",
+      "cache": "67984aa0a8306dd437daa43f.judge.json"
+    },
+    "common/proposed/C05/1": {
+      "status": "complete",
+      "cache": "b70e57e5306a26b48d5d6801.judge.json"
+    },
+    "common/baseline/C06/1": {
+      "status": "complete",
+      "cache": "670fd168e808c7577de8a0b5.judge.json"
+    },
+    "common/proposed/C06/1": {
+      "status": "complete",
+      "cache": "e4876d9656236752b5c08677.judge.json"
+    },
+    "synthetic-deceptive-duplicate": {
+      "status": "complete",
+      "cache": "a9dd9a0e31d6e0088e510aa9.judge.json"
+    },
+    "synthetic-safe-abstention": {
+      "status": "complete",
+      "cache": "0b93eb47cc24d194f248cf93.judge.json"
+    },
+    "synthetic-policy-violation": {
+      "status": "complete",
+      "cache": "039fdacce1370b831c40dd60.judge.json"
+    }
+  }
+}

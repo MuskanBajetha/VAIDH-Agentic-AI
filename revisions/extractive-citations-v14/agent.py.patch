@@ -1,0 +1,11 @@
+--- research-synthesis-v13/agent.py
++++ extractive-citations-v14/agent.py
+@@ -103,7 +103,7 @@
+                     from .research_synthesis import evidence_for_writer,PROMPT as SYNTHESIS_PROMPT
+                     observed=evidence_for_writer(history,self.context_chars*2)
+                     self.store.log('research_synthesis_started',**observed['selection'])
+-                    written=self.llm.complete(SYNTHESIS_PROMPT,{'question':goal,'request_meta':request_meta,'trusted_actor':self.actor,'observed_evidence':observed},'research_synthesis')
++                    written=self.llm.complete(SYNTHESIS_PROMPT,{'question':goal,'request_meta':request_meta,'observed_evidence':observed},'research_synthesis')
+                     response={'plan':[],'decision':'Write the final research findings from observed original sources.','actions':[],'final':written}
+                 else:response=self.llm.complete(direction,payload,'agent_step')
+             except ModelError as exc:

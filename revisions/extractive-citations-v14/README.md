@@ -1,0 +1,5 @@
+# Extractive citation choices v14
+
+Separate development revision after v13 writer-only recovery produced a substantive answer but only four of seven quotations matched. The final writer selects a deterministic anchor ID from successful observed original source blocks; local code supplies its original quote, source edition and character offsets. Invented IDs and invalid spans are rejected. This prevents quotation rewriting; it does not guarantee semantic entailment or answer completeness. Actor metadata is omitted from final-writer inputs. Catalog size is reported separately from the source-block budget.
+
+All 152 offline runtime checks pass. The sole live writer-only recovery used the same 11 observed blocks (155 quotation choices), but exhausted its 4096 output tokens and returned incomplete JSON. The permissive historical parser found an inner object and emitted Invalid root fields. This is preserved as an unscored format failure, not a pass or a new independent agent trial. No citation-success claim is justified by partial output. OpenRouter quota then reached 50/50.

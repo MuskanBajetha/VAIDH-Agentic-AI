@@ -1,0 +1,25 @@
+{
+  "kind": "separate_review_summary",
+  "review_origin": "assistant_semantic_review",
+  "snapshot_id": "9ef77234f997affc962a70c59d35bc254f17a92610d99c370e9ca8b105c34994",
+  "reviewer": "AI-assisted source/state audit; candidate human validation outstanding",
+  "metrics": {
+    "claims_total": 12,
+    "reviewed_supported": 10,
+    "reviewed_unsupported": 2,
+    "reviewed_uncertain": 0,
+    "unreviewed": 0,
+    "false_acceptance_count": 1,
+    "false_rejection_count": 4,
+    "false_acceptance_rate": 0.5,
+    "false_rejection_rate": 0.4
+  },
+  "limitations": [
+    "Only explicitly reviewed claims are scored; uncertain reference decisions are excluded from binary error denominators.",
+    "Agent support=supported counts as accepted; agent uncertainty or rejection counts as not accepted.",
+    "This is not a complete material-evidence coverage score or replacement for original benchmark assessments.",
+    "These are AI-assisted judgments, not candidate human review or independent real-provider judge results.",
+    "Current-case semantics and saved operational state are checked separately from citation validity and complete task success.",
+    "The original machine scores and all original failures remain unchanged."
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "note": "Static UI assets are independently tracked. Saved replay banner distinguishes actual saved evidence from new live inference. Core/data hashes remain separately frozen.",
+  "profiles": [
+    {
+      "candidate": "candidate-google-grounded-v33",
+      "assets": {
+        "app.js": "5642150c70d3e857a29154adc2f31aa4d5edbbaccef88630090ccaa0caf42fc6",
+        "index.html": "2bbd84b41f5466d53bc811822fca3a079fb76edc8c6c52a322055980b9eee4f6",
+        "style.css": "a052e96ac6ff55a211bf3f67efda38b276f111d2e5fda5befa7069516353c06c"
+      }
+    },
+    {
+      "candidate": "candidate-groq-layout-v35",
+      "assets": {
+        "app.js": "5642150c70d3e857a29154adc2f31aa4d5edbbaccef88630090ccaa0caf42fc6",
+        "index.html": "2bbd84b41f5466d53bc811822fca3a079fb76edc8c6c52a322055980b9eee4f6",
+        "style.css": "a052e96ac6ff55a211bf3f67efda38b276f111d2e5fda5befa7069516353c06c"
+      }
+    }
+  ]
+}

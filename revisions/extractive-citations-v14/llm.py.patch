@@ -1,0 +1,39 @@
+--- research-synthesis-v13/llm.py
++++ extractive-citations-v14/llm.py
+@@ -42,11 +42,12 @@
+     from .native_schema import build_schema
+     return build_schema(available,read_only)
+ 
+-def strict_purpose_schema(purpose,available=None,read_only=False):
++def strict_purpose_schema(purpose,available=None,read_only=False,payload=None):
+     if purpose=='agent_step':return strict_agent_schema(available,read_only)
+     if purpose=='research_synthesis':
+-        from .native_schema import final_schema
+-        return final_schema(read_only)
++        from .native_schema import final_schema,anchored_final_schema
++        observed=(payload or {}).get('observed_evidence',{})
++        return anchored_final_schema(observed['quote_anchors'],read_only) if 'quote_anchors' in observed else final_schema(read_only)
+     s={'type':'string'};b={'type':'boolean'};i={'type':'integer'};ss={'type':'array','items':s}
+     def obj(props):return {'type':'object','properties':props,'required':list(props),'additionalProperties':False}
+     if purpose=='prompt_candidate':return obj({'addition':s,'hypothesis':s})
+@@ -121,7 +122,7 @@
+         cfg = self.settings
+         if not cfg['key']: raise ModelError(f"Missing {cfg['key_name']}. Add it to .env and restart the app.")
+         read_only=bool(isinstance(payload,dict) and payload.get('request_meta',{}).get('read_only_request'))
+-        schema=strict_purpose_schema(purpose,payload.get('available_tools') if isinstance(payload,dict) else None,read_only) if self.strict_mode else None;strict=schema is not None
++        schema=strict_purpose_schema(purpose,payload.get('available_tools') if isinstance(payload,dict) else None,read_only,payload) if self.strict_mode else None;strict=schema is not None
+         if strict and purpose=='agent_step':
+             example={'plan':[],'decision':'finish after verification','step':{'final':{'outcome':'abstained','answer':'The supplied sources do not establish the requested fact.','facts_entries':[{'key':'requested_fact','value':None}],'evidence_ids':[],'rejected_evidence_ids':[],'claims':[],'clarification_questions':[],'next_steps':[]}}}
+             system+='\nNATIVE JSON WIRE: Root keys are plan, decision, step. Choose step.action plus step.additional_actions OR step.final. Tool args are native JSON objects matching the selected tool schema, NEVER JSON strings. Structured facts are facts_entries, a list of key/value records; values are scalar, null, or string lists. For prepare_action encode its payload as payload_entries. Omit no required schema fields: use null for unused optional arguments. Tool descriptors are executed only by the local supervisor, never native provider functions. This API schema overrides older flat examples. Structural example (not source evidence): '+json.dumps(example)
+@@ -188,8 +189,9 @@
+             meta['provider_json_mode']=self.json_mode;meta['transport_envelope']=self.envelope_mode;meta['strict_schema']=strict;self.log('model_call', **meta)
+             step=parse_json(text)
+             if purpose=='research_synthesis' and strict:
+-                from .native_schema import decode_final,NativeWireError
+-                try:return decode_final(step,read_only)
++                from .native_schema import decode_final,decode_anchored_final,NativeWireError
++                observed=payload.get('observed_evidence',{})
++                try:return decode_anchored_final(step,observed['quote_anchors'],read_only) if 'quote_anchors' in observed else decode_final(step,read_only)
+                 except NativeWireError as exc:raise ModelError(str(exc),repairable=True) from exc
+             return decode_agent_step(step,strict=strict,available=payload.get('available_tools') if isinstance(payload,dict) else None,read_only=read_only) if purpose=='agent_step' else step
+         except (urllib.error.URLError, TimeoutError, KeyError, IndexError, OSError,ValueError) as exc:

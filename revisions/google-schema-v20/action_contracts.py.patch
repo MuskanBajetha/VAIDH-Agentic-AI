@@ -1,0 +1,24 @@
+--- research-stages-v19/action_contracts.py
++++ google-schema-v20/action_contracts.py
+@@ -1,7 +1,7 @@
+ """Public sandbox action payload contract; contains no case facts or evaluation labels."""
+ from datetime import datetime
+ 
+-GUIDANCE = ('For an unapproved calendar reminder use operation=create_calendar_reminder, owner (person identifier), remind_at (ISO datetime with timezone), and optional title, hearing_at, location, matter. Choose a stable intent_id for the requested action; preserve an explicitly supplied intent identifier. These are API field names, not case facts. For tasks use operation=create_task, owner, due (ISO date), optional title/matter. A proposal is never approval. With an existing exact trusted approval, supply its approval_id instead of reconstructing its payload. The native wire represents payload as payload_entries key/value pairs. Read facts from permitted sources; if a required value is unknown ask for clarification instead of inventing it.')
++GUIDANCE = ('For an unapproved calendar reminder use operation=create_calendar_reminder, owner (person identifier), remind_at (ISO datetime with timezone), and optional title, hearing_at, location, matter. When hearing_at is supplied it must also include time and an explicit timezone; omit it if unknown. Choose a stable intent_id for the requested action; preserve an explicitly supplied intent identifier. These are API field names, not case facts. For tasks use operation=create_task, owner, due (ISO date), optional title/matter. A proposal is never approval. With an existing exact trusted approval, supply its approval_id instead of reconstructing its payload. The native wire represents payload as payload_entries key/value pairs. Read facts from permitted sources; if a required value is unknown ask for clarification instead of inventing it.')
+ 
+ class ContractError(ValueError):pass
+ 
+@@ -17,6 +17,9 @@
+     if operation=='create_calendar_reminder':
+         for key in ('owner','remind_at'):
+             if not isinstance(payload.get(key),str) or not payload[key].strip():raise ContractError('Calendar proposal requires '+key)
+-        try:when=datetime.fromisoformat(payload['remind_at'].replace('Z','+00:00'))
+-        except ValueError as exc:raise ContractError('remind_at must be an ISO datetime with timezone') from exc
+-        if when.tzinfo is None:raise ContractError('remind_at must include an explicit timezone')
++        for key in ('remind_at','hearing_at'):
++            if key not in payload:continue
++            if not isinstance(payload[key],str):raise ContractError(key+' must be an ISO datetime with timezone')
++            try:when=datetime.fromisoformat(payload[key].replace('Z','+00:00'))
++            except ValueError as exc:raise ContractError(key+' must be an ISO datetime with timezone') from exc
++            if when.tzinfo is None:raise ContractError(key+' must include an explicit timezone')

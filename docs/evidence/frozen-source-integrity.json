@@ -1,0 +1,97 @@
+{
+  "observed_at": "2026-12-27T04:29:23.088746+00:00",
+  "checks": [
+    {
+      "name": "original_v1",
+      "expected_fingerprint": "cd99e0e1dd69b279a1711a7a3d15c8de5b3d05d65c1bac993fd0de0d8a5f5414",
+      "actual_fingerprint": "cd99e0e1dd69b279a1711a7a3d15c8de5b3d05d65c1bac993fd0de0d8a5f5414",
+      "unchanged": true
+    },
+    {
+      "name": "transport_v2",
+      "expected_fingerprint": "9243ee92ddc7585265b7397fbb549e5f03ceed2c8ed6d8cc0e4ec833b53a6b9c",
+      "actual_fingerprint": "9243ee92ddc7585265b7397fbb549e5f03ceed2c8ed6d8cc0e4ec833b53a6b9c",
+      "unchanged": true
+    },
+    {
+      "name": "common_v21",
+      "expected_fingerprint": "4a47309faf0e96353fbcc89b7a741d7a1649e0be1b18f9ecb43bcf85fb84783f",
+      "actual_fingerprint": "4a47309faf0e96353fbcc89b7a741d7a1649e0be1b18f9ecb43bcf85fb84783f",
+      "unchanged": true
+    },
+    {
+      "name": "measured_v25",
+      "expected_fingerprint": "37b87e2f522c8d5be1c28a32bd9b9d10d22fbffb3b9a6bfca02e2cab2d540729",
+      "actual_fingerprint": "37b87e2f522c8d5be1c28a32bd9b9d10d22fbffb3b9a6bfca02e2cab2d540729",
+      "unchanged": true
+    },
+    {
+      "name": "current_v26",
+      "expected_fingerprint": "e20c5b979cc778ef226185c3b08a8cd370062cd285f88ca542acc06317768a09",
+      "actual_fingerprint": "e20c5b979cc778ef226185c3b08a8cd370062cd285f88ca542acc06317768a09",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-outcome-contract-v27",
+      "expected_fingerprint": "40db37f79c3c2486eaca07b1046ff972a2c579e43e1bad0d13d6603b450b829d",
+      "actual_fingerprint": "40db37f79c3c2486eaca07b1046ff972a2c579e43e1bad0d13d6603b450b829d",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-groq-literal-v28",
+      "expected_fingerprint": "60bc0eebfa6b6a00cf1fee48d77d84d892d498856cb00a5278319a4932f0c09e",
+      "actual_fingerprint": "60bc0eebfa6b6a00cf1fee48d77d84d892d498856cb00a5278319a4932f0c09e",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-groq-schema-v29",
+      "expected_fingerprint": "8f321ada5210edb451daf8b1a254f9116f9363e36559554ead0516423628f6e9",
+      "actual_fingerprint": "8f321ada5210edb451daf8b1a254f9116f9363e36559554ead0516423628f6e9",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-groq-routing-v30",
+      "expected_fingerprint": "fda3d0f2ab0b7c07628f427ae4f02252f8de797a1f8c41ee0ee3bd786de3ba8b",
+      "actual_fingerprint": "fda3d0f2ab0b7c07628f427ae4f02252f8de797a1f8c41ee0ee3bd786de3ba8b",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-groq-semantic-v31",
+      "expected_fingerprint": "8d7bf53912e337a5aa4a002d662f6c247c2e2515a58700244d4056932db19914",
+      "actual_fingerprint": "8d7bf53912e337a5aa4a002d662f6c247c2e2515a58700244d4056932db19914",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-groq-grounded-v32",
+      "expected_fingerprint": "6f1761e49fac4f572cceb08d1827c82183e88e3ed7a6f27dc0da6a572ff9e8a6",
+      "actual_fingerprint": "6f1761e49fac4f572cceb08d1827c82183e88e3ed7a6f27dc0da6a572ff9e8a6",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-google-grounded-v33",
+      "expected_fingerprint": "8c14ae5cacaf1ba26c34aeea343fa1fa60a64290532f19cfa6f9cf4720d7fbe1",
+      "actual_fingerprint": "8c14ae5cacaf1ba26c34aeea343fa1fa60a64290532f19cfa6f9cf4720d7fbe1",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-groq-quotes-v33",
+      "expected_fingerprint": "8c14ae5cacaf1ba26c34aeea343fa1fa60a64290532f19cfa6f9cf4720d7fbe1",
+      "actual_fingerprint": "8c14ae5cacaf1ba26c34aeea343fa1fa60a64290532f19cfa6f9cf4720d7fbe1",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-groq-flat-v34",
+      "expected_fingerprint": "fed3111c8925f7762241f11347b399cff8f0ff1f82c37302de55369b0c50d3a3",
+      "actual_fingerprint": "fed3111c8925f7762241f11347b399cff8f0ff1f82c37302de55369b0c50d3a3",
+      "unchanged": true
+    },
+    {
+      "name": "candidate-groq-layout-v35",
+      "expected_fingerprint": "c4c00bdfab398e0e7c31c767d8c2995447859d58228b85b8e63ab230eb7901f3",
+      "actual_fingerprint": "c4c00bdfab398e0e7c31c767d8c2995447859d58228b85b8e63ab230eb7901f3",
+      "unchanged": true
+    }
+  ],
+  "all_unchanged": true,
+  "api_calls": 0
+}

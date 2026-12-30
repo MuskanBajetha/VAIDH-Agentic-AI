@@ -1,0 +1,89 @@
+{
+  "observed_at": "2026-12-27T03:52:08.005760+00:00",
+  "label": "synthetic serving-schema interoperability probe, not an assignment trial",
+  "provider": "google",
+  "model": "gemini-3.5-flash-lite",
+  "application_state_changed": false,
+  "status": "complete",
+  "response": {
+    "matches": [
+      {
+        "claim_index": 0,
+        "quote_anchor": "q0"
+      },
+      {
+        "claim_index": 1,
+        "quote_anchor": "q1"
+      }
+    ]
+  },
+  "grounded_indices": [
+    0,
+    1
+  ],
+  "trace": [
+    {
+      "event": "model_call",
+      "purpose": "claim_grounding",
+      "model": "google/gemini-3.5-flash-lite",
+      "input_chars": 1230,
+      "temperature": 0.1,
+      "max_output": 800,
+      "system_prompt": "Align each draft claim to a permitted observed quote anchor. Choose only an allowed anchor for that claim, and only if the quoted passage is evidence for the claim as phrased. Distinguish an assertion by a party from proof that the asserted event occurred. Use no_match if no offered passage fits or a material qualification would be missing. Do not rewrite claims, facts, outcomes or source dispositions. Do not infer legal truth from a quotation. No tools or future work are requested. Return the matches schema only.",
+      "input": {
+        "requests": [
+          {
+            "claim_index": 0,
+            "claim": "The notice lists a meeting date.",
+            "source_id": "record-0",
+            "source_version": "v1",
+            "original_support": "supported",
+            "allowed_anchors": [
+              "q0"
+            ]
+          },
+          {
+            "claim_index": 1,
+            "claim": "The letter asserts payment.",
+            "source_id": "record-1",
+            "source_version": "v1",
+            "original_support": "supported",
+            "allowed_anchors": [
+              "q1"
+            ]
+          }
+        ],
+        "quote_anchors": [
+          {
+            "quote_anchor": "q0",
+            "source_id": "record-0",
+            "source_version": "v1",
+            "start": 0,
+            "end": 48,
+            "quote": "The notice lists the meeting date as 2033-06-07."
+          },
+          {
+            "quote_anchor": "q1",
+            "source_id": "record-1",
+            "source_version": "v1",
+            "start": 0,
+            "end": 69,
+            "quote": "The letter says the full invoice was paid, without bank confirmation."
+          }
+        ]
+      },
+      "rate_pacing_seconds": 0.016,
+      "reasoning_tokens": 0,
+      "finish_reason": "STOP",
+      "output": "{\n  \"matches\": [\n    {\n      \"claim_index\": 0,\n      \"quote_anchor\": \"q0\"\n    },\n    {\n      \"claim_index\": 1,\n      \"quote_anchor\": \"q1\"\n    }\n  ]\n}",
+      "input_tokens": 345,
+      "output_tokens": 66,
+      "token_estimated": false,
+      "elapsed_seconds": 0.797,
+      "status": "ok",
+      "provider_json_mode": true,
+      "transport_envelope": false,
+      "strict_schema": true
+    }
+  ]
+}

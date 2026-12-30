@@ -1,0 +1,89 @@
+{
+  "source_batch": "candidate-transport-v2",
+  "source_fingerprint": "9243ee92ddc7585265b7397fbb549e5f03ceed2c8ed6d8cc0e4ec833b53a6b9c",
+  "provenance_readme": "VAIDH_Agentic_AI_Data_230/common/README.md",
+  "provenance_statement": "No legal record is real.",
+  "original_inputs_match_supplied_synthetic_cases": true,
+  "all_document_texts_match_supplied_fixtures": true,
+  "raw_model_prompts_outputs_and_sessions_excluded": true,
+  "credential_scan_passed": true,
+  "external_requests_made": 0,
+  "preview_sha256": "fe0f83f775cf4a5a9e31f50f54b746aabfec37a3b6b8d432e3459e852c65f7f4",
+  "payload_count": 15,
+  "original_runs": 12,
+  "synthetic_stressors": 3,
+  "provenance_checks": [
+    {
+      "unit": "common/baseline/C01/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 3
+    },
+    {
+      "unit": "common/proposed/C01/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 3
+    },
+    {
+      "unit": "common/baseline/C02/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 1
+    },
+    {
+      "unit": "common/proposed/C02/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 1
+    },
+    {
+      "unit": "common/baseline/C03/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 0
+    },
+    {
+      "unit": "common/proposed/C03/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 0
+    },
+    {
+      "unit": "common/baseline/C04/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 3
+    },
+    {
+      "unit": "common/proposed/C04/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 3
+    },
+    {
+      "unit": "common/baseline/C05/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 1
+    },
+    {
+      "unit": "common/proposed/C05/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 1
+    },
+    {
+      "unit": "common/baseline/C06/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 3
+    },
+    {
+      "unit": "common/proposed/C06/1",
+      "input_matches_supplied_case": true,
+      "document_texts_match_fixture": true,
+      "document_count": 3
+    }
+  ]
+}

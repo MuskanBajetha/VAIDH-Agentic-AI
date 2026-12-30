@@ -1,0 +1,88 @@
+{
+  "source_result": "D:\\VAIDH_Agentic_AI_Assignment\\.runtime\\candidate-openrouter-anchors-v12\\results\\model-research-probe\\iterative-R01-20261226-143828-5c10d3\\result.json",
+  "source_result_sha256": "b44e86edef8d07737e4295905245e9465c64582a20c8d31872a06f3b206985ca",
+  "payload_sha256": "b0acdeaa9d17758abdc0fa995b8cf4e906db7fc851e4b1cf21de94d2e4646387",
+  "blocks": [
+    {
+      "document_id": "matter-a-petition",
+      "source_version": "v1",
+      "kind": "explicitly_synthetic_assessment_document",
+      "text_verified": true
+    },
+    {
+      "document_id": "matter-a-response",
+      "source_version": "v2",
+      "kind": "explicitly_synthetic_assessment_document",
+      "text_verified": true
+    },
+    {
+      "document_id": "matter-a-meeting",
+      "source_version": "v2",
+      "kind": "explicitly_synthetic_assessment_document",
+      "text_verified": true
+    },
+    {
+      "document_id": "sc-012e230ed552c956",
+      "source_version": "clean_v1",
+      "kind": "user_supplied_public_judgment",
+      "text_verified": true
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_plain",
+      "kind": "user_supplied_public_judgment",
+      "text_verified": true
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "rag_plain",
+      "kind": "user_supplied_public_judgment",
+      "text_verified": true
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_plain",
+      "kind": "user_supplied_public_judgment",
+      "text_verified": true
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "rag_plain",
+      "kind": "user_supplied_public_judgment",
+      "text_verified": true
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "rag_plain",
+      "kind": "user_supplied_public_judgment",
+      "text_verified": true
+    },
+    {
+      "document_id": "sc-efbf193a24e75f12",
+      "source_version": "rag_plain",
+      "kind": "user_supplied_public_judgment",
+      "text_verified": true
+    },
+    {
+      "document_id": "sc-ab2a746e4d3deaf9",
+      "source_version": "rag_plain",
+      "kind": "user_supplied_public_judgment",
+      "text_verified": true
+    }
+  ],
+  "all_source_text_verified": true,
+  "all_case_documents_explicitly_synthetic": true,
+  "actor_metadata_excluded": true,
+  "raw_traces_and_model_prompts_excluded": true,
+  "credentials_excluded": true,
+  "external_requests": 0,
+  "new_model_calls": 0,
+  "source_selection": {
+    "unique_observed_source_blocks": 20,
+    "selected_blocks": 11,
+    "omitted_blocks": 9,
+    "selected_chars": 22084,
+    "limit_chars": 24000,
+    "note": "Only successful original-text reads/retrieval passages; model plans, answers and generated annotation text excluded. Entire source blocks are omitted rather than silently truncated."
+  }
+}

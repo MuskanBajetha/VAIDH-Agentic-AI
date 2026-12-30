@@ -1,0 +1,27 @@
+--- bounded-synthesis-v15/llm.py
++++ google-native-v16/llm.py
+@@ -120,7 +120,7 @@
+ class LLM:
+     def __init__(self, log, temperature=0.1, max_output=3200, provider=None, model=None):
+         self.settings = settings(provider,model); self.log = log
+-        self.temperature = temperature; self.max_output = max_output; self.json_mode=True;self.envelope_mode=False;self.strict_mode=(self.settings['provider']=='groq' and self.settings['model'] in ('openai/gpt-oss-20b','openai/gpt-oss-120b')) or self.settings['provider']=='openrouter'
++        self.temperature = temperature; self.max_output = max_output; self.json_mode=True;self.envelope_mode=False;self.strict_mode=(self.settings['provider']=='groq' and self.settings['model'] in ('openai/gpt-oss-20b','openai/gpt-oss-120b')) or self.settings['provider']=='openrouter' or (self.settings['provider']=='google' and self.settings['model']=='gemini-3.5-flash-lite')
+     @property
+     def ready(self): return bool(self.settings['key'])
+     @property
+@@ -144,6 +144,7 @@
+                 headers={'x-goog-api-key':cfg['key'],'Content-Type':'application/json'}
+                 body={'systemInstruction':{'parts':[{'text':system}]},'contents':[{'parts':[{'text':prompt}]}],
+                     'generationConfig':{'temperature':self.temperature,'maxOutputTokens':self.max_output,'responseMimeType':'application/json'}}
++                if strict:body['generationConfig']['responseJsonSchema']=schema
+             else:
+                 endpoints={'groq':'https://api.groq.com/openai/v1/chat/completions','huggingface':'https://router.huggingface.co/v1/chat/completions','openrouter':'https://openrouter.ai/api/v1/chat/completions'}
+                 if cfg['provider'] not in endpoints:raise ModelError('Unsupported chat provider')
+@@ -182,6 +183,7 @@
+                 it=usage.get('promptTokenCount'); ot=usage.get('candidatesTokenCount'); thought_tokens=usage.get('thoughtsTokenCount',0)
+                 if ot is not None:ot+=thought_tokens
+                 meta['reasoning_tokens']=thought_tokens
++                meta['finish_reason']='length' if result['candidates'][0].get('finishReason')=='MAX_TOKENS' else result['candidates'][0].get('finishReason')
+             else:
+                 msg=result['choices'][0]['message'];text=msg.get('content') or '';usage=result.get('usage',{})
+                 if self.envelope_mode and purpose=='agent_step' and msg.get('tool_calls'):

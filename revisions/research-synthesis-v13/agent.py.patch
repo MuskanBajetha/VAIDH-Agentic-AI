@@ -1,0 +1,18 @@
+--- v12/agent.py
++++ v13/agent.py
+@@ -98,7 +98,14 @@
+             if (request_meta or {}).get('read_only_request'):direction+='\nAUTHORIZED READ-ONLY RESEARCH: Opening permitted sources, searching the court library and reading annotations require no further approval. No external write or dispatch is requested. Do not ask permission to read. If evidence or budget is insufficient, provide supported partial findings and explicitly abstain on unresolved parts; approval cannot extend a spent execution budget.'
+             if session_kind=='session':direction+='\nSESSION INGESTION: The earlier user statement is trusted for its own explicit assignment or formatting preference, not legal facts. Store the scalar assignment/preference using canonical keys responsible or format where applicable, without matter suffixes; scope is separate. Keep the complete format phrase, including document type. Use sources=[] for this supplied statement. Do not create a memo or demand a court document for a user preference. After a successful write, acknowledge it.'
+             if self.orchestration=='adaptive':direction+='\nUse the permitted initial retrieval in prior_results; do not repeat successful reads unless necessary. Search for additional relevant evidence before concluding it is absent. When verifying a disputed citation, distinguish a source that does not support the claim (rejected_evidence_ids) from the actual supporting evidence. When an existing approved action is already committed and verified, report success (no duplicate action); if approval is missing or stale, use needs_approval and report the verified current facts. For unknown requested facts, return abstained and a JSON object containing the requested field with null (e.g. confirmed_hearing: null, never a bare null or boolean). In update/correction requests, compare proposed structured facts to actual saved memory; if different, call write_memory with a verified current source BEFORE finalizing. Preserve unrelated data. For an approved task, report both the task owner and the responsible person when the source establishes they are the same. A proposed but unapproved effect is not committed. Never infer a currency or unit that the source does not specify.'
+-            try: response=self.llm.complete(direction,payload,'agent_step')
++            try:
++                if finalization_required and (request_meta or {}).get('read_only_request'):
++                    from .research_synthesis import evidence_for_writer,PROMPT as SYNTHESIS_PROMPT
++                    observed=evidence_for_writer(history,self.context_chars*2)
++                    self.store.log('research_synthesis_started',**observed['selection'])
++                    written=self.llm.complete(SYNTHESIS_PROMPT,{'question':goal,'request_meta':request_meta,'trusted_actor':self.actor,'observed_evidence':observed},'research_synthesis')
++                    response={'plan':[],'decision':'Write the final research findings from observed original sources.','actions':[],'final':written}
++                else:response=self.llm.complete(direction,payload,'agent_step')
+             except ModelError as exc:
+                 remaining=self.max_calls-sum(t.get('event')=='model_call' for t in self.store.get()['trace'][self.offset:])
+                 if exc.repairable and format_repairs<2 and remaining>0:

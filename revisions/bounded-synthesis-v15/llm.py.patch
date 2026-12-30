@@ -1,0 +1,32 @@
+--- extractive-citations-v14/llm.py
++++ bounded-synthesis-v15/llm.py
+@@ -37,6 +37,13 @@
+                 if isinstance(val, dict): return val
+             except ValueError: pass
+     raise ModelError('Model did not return a valid JSON object',repairable=True)
++
++def parse_strict_json(text):
++    """A truncated outer result must never be replaced by a valid nested object."""
++    try:value=json.loads(text)
++    except (ValueError,TypeError) as exc:raise ModelError('Strict output is malformed or incomplete JSON',repairable=True) from exc
++    if not isinstance(value,dict):raise ModelError('Strict output must be a JSON object',repairable=True)
++    return value
+ 
+ def strict_agent_schema(available=None,read_only=False):
+     from .native_schema import build_schema
+@@ -182,12 +189,14 @@
+                 it=usage.get('prompt_tokens'); ot=usage.get('completion_tokens')
+             if cfg['provider']=='openrouter':
+                 meta['routed_provider']=result.get('provider');meta['returned_model']=result.get('model');meta['routing_policy']='free-only, required parameters, no endpoint fallback'
++            if cfg['provider']!='google':meta['finish_reason']=result['choices'][0].get('finish_reason')
+             meta.update(output=text, input_tokens=it if it is not None else (len(system)+len(prompt))//4,
+                         output_tokens=ot if ot is not None else len(text)//4, token_estimated=it is None or ot is None,
+                         elapsed_seconds=round(time.monotonic()-started,3),status='ok')
+             pacer.finish(reservation,meta['input_tokens']+meta['output_tokens']);reservation=None
+             meta['provider_json_mode']=self.json_mode;meta['transport_envelope']=self.envelope_mode;meta['strict_schema']=strict;self.log('model_call', **meta)
+-            step=parse_json(text)
++            if meta.get('finish_reason')=='length':raise ModelError('Output token budget exhausted before a complete response; preserve as unscored format failure',repairable=True)
++            step=parse_strict_json(text) if strict else parse_json(text)
+             if purpose=='research_synthesis' and strict:
+                 from .native_schema import decode_final,decode_anchored_final,NativeWireError
+                 observed=payload.get('observed_evidence',{})

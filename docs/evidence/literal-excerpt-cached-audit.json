@@ -1,0 +1,16 @@
+{
+  "label": "cached quotation-representation audit, not a fresh agent run or semantic/legal review",
+  "api_calls": 0,
+  "source_result_sha256": "6c68dea0ff650ff1bc1931c020869c905ad7d3a25de2b5b8197d1f84307c92bf",
+  "original_exact_match": false,
+  "repair": {
+    "quote": "A combined reading of proviso to Sub-section (7) of Section 115 of the Act and Rule 2(1) of the Retirement Rules, 1975 (supra), we are of the view that the acceptance of the letter of voluntary retirement given by the respondent and the consequential order retiring him from service prematurely by the Senior Subordinate Judge was within his power",
+    "start": 4773,
+    "end": 5120
+  },
+  "original_support": "unsupported",
+  "support_after_repair": "unsupported",
+  "exact_after_repair": true,
+  "original_result_modified": false,
+  "only_trailing_marker_removed": true
+}

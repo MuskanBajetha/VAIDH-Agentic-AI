@@ -1,0 +1,9 @@
+# Observable research stages v19
+
+Separate staged revision based on v18, after the frozen v17 investigations made no NLP-resource calls and rarely pursued competing evidence. Read-only iterative/adversarial investigations now request one relevant independent NLP resource when available, a different court-search query, and an original follow-up passage. Only successful observed tool calls count. The native schema restricts each required stage to its relevant read tools and excludes a premature final; local decoding independently rejects that final. Direct retrieval remains a single-pass control. When two or fewer model calls remain, stage requirements yield to bounded finalization rather than spending beyond budget.
+
+A research draft now triggers the separate evidence-only final writer on the next available model call. The writer receives observed original source blocks and exact quotation choices, not prior model answers, plans, annotation text, actor metadata or scoring references. All previous permission, source-version and exact-approval gates remain. The parent v18 public calendar contract is included; do not attribute combined live gains solely to one component without controls.
+
+Distinct query strings are only a proxy for different investigation; the model may retrieve overlapping or unhelpful evidence. A resource call does not prove it improved the analysis. Exact quotations do not establish semantic support or completeness. Required stages can be skipped when budget is insufficient, which is explicitly logged. No guaranteed improvement is claimed.
+
+All167 offline checks pass in the actual candidate-research-stages-v19 runtime. No live v19 validation has run yet. The active v17 comparison is unchanged and must finish or checkpoint-pause before a new model job starts. These fixes follow observed development outcomes and are not unseen evaluation.

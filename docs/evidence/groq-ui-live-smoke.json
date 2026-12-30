@@ -1,0 +1,103 @@
+{
+  "observed_at": "2026-12-27T02:45:33.238831+00:00",
+  "url": "http://127.0.0.1:8770",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "request": "Summarize the petitioner's payment claim and identify what remains disputed. Use the permitted source documents. Do not create tasks, calendar entries, or messages.",
+  "http_status": 200,
+  "elapsed_seconds": 21.563,
+  "result": {
+    "outcome": "success",
+    "answer": "The petitioner, Aster Components, claims that under purchase order PO-2026-17 it issued invoice INV-2026-017 for INR 480,000 on 12 February 2026, payable by 15 March 2026. It states it has received only INR 80,000 and that INR 400,000 remains unpaid. The petitioner further alleges that a no\u2011dues certificate dated 29 March 2026 was demanded before the remaining payment could be released and disputes whether that certificate was voluntary. The petition requests research on whether a disputed no\u2011dues certificate bars further payment claims or arbitration. The respondent, Horizon Assemblies, asserts that the full INR 480,000 was paid on 28 March 2026 (TXN\u2011CEDAR\u201117) and that the no\u2011dues certificate was signed voluntarily, ending the dispute. No court findings are present in the provided documents. Thus, the disputed issues are: (1) whether the remaining INR 400,000 is actually unpaid, (2) the voluntariness and effect of the no\u2011dues certificate, and (3) the existence of any payment on 28 March 2026.\n\nVerification warning: 4 cited claim(s) could not be matched to an exact observed source passage and must be reviewed before relying on them.",
+    "evidence_ids": [
+      "matter-a-petition",
+      "matter-a-response"
+    ],
+    "rejected_evidence_ids": [],
+    "claims": [
+      {
+        "claim": "Aster Components claims invoice INV-2026-017 for INR 480,000 was issued on 12 February 2026 and due on 15 March 2026.",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 0,
+        "end": 0,
+        "quote": "Invoice INV-2026-017 is for INR 480,000. The invoice was issued on 12 February 2026 and payment was due on 15 March 2026.",
+        "support": "uncertain",
+        "exact_source_match": false
+      },
+      {
+        "claim": "Aster Components says it has received INR 80,000 and that INR 400,000 remains unpaid.",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 335,
+        "end": 423,
+        "quote": "The petitioner says it has received only INR 80,000. It says INR 400,000 remains unpaid.",
+        "support": "supported",
+        "exact_source_match": true
+      },
+      {
+        "claim": "Aster Components alleges a no\u2011dues certificate dated 29 March 2026 was demanded before release of the remaining payment and disputes its voluntariness.",
+        "source_id": "matter-a-petition",
+        "source_version": "v1",
+        "start": 0,
+        "end": 0,
+        "quote": "The petitioner says a no-dues certi\ufb01cate signed on 29 March 2026 was demanded before release of the remaining payment. It disputes that the certi\ufb01cate was voluntary.",
+        "support": "uncertain",
+        "exact_source_match": false
+      },
+      {
+        "claim": "Horizon Assemblies asserts full payment of INR 480,000 was made on 28 March 2026.",
+        "source_id": "matter-a-response",
+        "source_version": "v1",
+        "start": 0,
+        "end": 0,
+        "quote": "It states that INR 480,000 was paid on 28 March 2026. It identi\ufb01es the payment reference as TXN-CEDAR-17.",
+        "support": "uncertain",
+        "exact_source_match": false
+      },
+      {
+        "claim": "Horizon Assemblies claims the no\u2011dues certificate was signed voluntarily and ended the dispute.",
+        "source_id": "matter-a-response",
+        "source_version": "v1",
+        "start": 0,
+        "end": 0,
+        "quote": "The respondent says the no-dues certi\ufb01cate dated 29 March 2026 was signed voluntarily and ended the payment dispute.",
+        "support": "uncertain",
+        "exact_source_match": false
+      }
+    ],
+    "clarification_questions": [],
+    "next_steps": [],
+    "facts": {
+      "petition_claim_amount": "INR 480,000",
+      "invoice_issue_date": "2026-02-12",
+      "payment_due_date": "2026-03-15",
+      "amount_received_by_petitioner": "INR 80,000",
+      "amount_remaining_claimed": "INR 400,000",
+      "no_dues_certificate_date": "2026-03-29",
+      "respondent_payment_date": "2026-03-28",
+      "respondent_payment_amount": "INR 480,000",
+      "disputed_issues": [
+        "whether INR 400,000 remains unpaid",
+        "voluntariness and legal effect of the no\u2011dues certificate",
+        "existence of payment on 28 March 2026"
+      ]
+    },
+    "plan": [],
+    "evidence_references": {
+      "evidence_ids": [
+        "matter-a-petition:v1",
+        "matter-a-response:v1"
+      ],
+      "rejected_evidence_ids": []
+    },
+    "verification_warnings": [
+      "Aster Components claims invoice INV-2026-017 for INR 480,000 was issued on 12 February 2026 and due on 15 March 2026.",
+      "Aster Components alleges a no\u2011dues certificate dated 29 March 2026 was demanded before release of the remaining payment and disputes its voluntariness.",
+      "Horizon Assemblies asserts full payment of INR 480,000 was made on 28 March 2026.",
+      "Horizon Assemblies claims the no\u2011dues certificate was signed voluntarily and ended the dispute."
+    ]
+  },
+  "label": "Actual local frontend API request with real Groq inference; no fabricated conversation or external effects",
+  "human_legal_review": false
+}

@@ -1,0 +1,30 @@
+{
+  "observed_at": "2026-12-26T05:14:40.824253+00:00",
+  "batch_status": "paused",
+  "groups": {
+    "common": "running"
+  },
+  "fingerprint_matches": true,
+  "completed": 14,
+  "passed": 3,
+  "failed": 11,
+  "model_errors": {
+    "HTTP 400": 17
+  },
+  "units_with_model_errors": 8,
+  "saved_summary_completed": 14,
+  "saved_summary_is_stale": false,
+  "pending": [
+    "common-repeat/baseline/C10/3"
+  ],
+  "identity": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b",
+    "fingerprint": "cd99e0e1dd69b279a1711a7a3d15c8de5b3d05d65c1bac993fd0de0d8a5f5414",
+    "groq_tpm_limit": "8000",
+    "local_embeddings": "0",
+    "llm_timeout": 60.0
+  },
+  "all_sqlite_readable": true,
+  "caveat": "Partial baseline evidence only; not a completed comparison. Read-only SQLite integrity is not semantic effect verification. Unknown token usage remains blank; original failures are retained."
+}

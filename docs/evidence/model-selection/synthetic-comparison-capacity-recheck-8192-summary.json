@@ -1,0 +1,37 @@
+{
+  "rows": [
+    {
+      "model": "z-ai/glm-5.3:free",
+      "endpoint": "decart/fp4",
+      "status": "provider_blocked",
+      "http_status": 429,
+      "checks_passed": null,
+      "checks_total": null,
+      "passed": false,
+      "elapsed_seconds": 1.875,
+      "error": "429 | Provider returned error",
+      "provider_detail": "z-ai/glm-5.3:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok",
+      "finish_reason": null,
+      "usage": null
+    },
+    {
+      "model": "prime-intellect/intellect-4:free",
+      "endpoint": "primeintellect/mxfp8",
+      "status": "provider_blocked",
+      "http_status": 429,
+      "checks_passed": null,
+      "checks_total": null,
+      "passed": false,
+      "elapsed_seconds": 2.031,
+      "error": "429 | Provider returned error",
+      "provider_detail": "prime-intellect/intellect-4:free is temporarily rate-limited upstream. Please retry shortly, or add your own provider key to use your own limits: https://openrouter.ai/workspaces/default/byok",
+      "finish_reason": null,
+      "usage": null
+    }
+  ],
+  "limitations": [
+    "One synthetic case per model, not a legal-quality benchmark or proof of global best model.",
+    "No assignment reference answers, private data or original scores were modified.",
+    "Endpoint pinning and price caps were used; no paid fallback."
+  ]
+}

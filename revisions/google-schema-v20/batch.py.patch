@@ -1,0 +1,10 @@
+--- research-stages-v19/batch.py
++++ google-schema-v20/batch.py
+@@ -21,6 +21,7 @@
+ 
+ def provider_issue(detail,artifact=None):
+     low=str(detail).lower();delay=retry_delay(str(detail))
++    if 'too many states' in low or 'schema complexity' in low:return ProviderPause('configuration',str(detail),0,artifact)
+     if ('rate_limit' in low or '429' in low or 'rate limit' in low) and any(x in low for x in ('requests per day','tokens per day','(rpd)','(tpd)','free-models-per-day','free_model_daily_requests','daily free request')):
+         return ProviderPause('daily_quota',str(detail),max(60,delay+5) if delay is not None else 3600,artifact)
+     if 'http 429' in low or 'rate_limit_exceeded' in low or 'rate limit reached' in low:

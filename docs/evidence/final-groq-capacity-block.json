@@ -1,0 +1,28 @@
+{
+  "observed_at": "2026-12-26T08:00:29.639826+00:00",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "kind": "daily_token_quota",
+  "limit_tokens_per_day": 200000,
+  "reported_used_tokens": 193868,
+  "requested_tokens_for_blocked_call": 6263,
+  "provider_detail": "rate_limit_exceeded | tokens | Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01map15d62e2xr1qzjwm33wqcn` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 193868, Requested 6263. Please try again in 56.592s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing",
+  "artifact": ".runtime\\candidate-integrated-groq-v7\\results\\postfix-research\\iterative-R02-20261226-132645-15186f\\result.json",
+  "result_sha256": "39ad6e9428bf7371ee808a3e2470d0ef39abb9bd00397dc910728cfbefcec8b1",
+  "postfix_probe_status": "infrastructure_blocked_after_genuine_vector_and_source_reads",
+  "next_provider_prepared": "OpenRouter free GPT-OSS-120B in separate workspace",
+  "openrouter_key_available": false,
+  "successful_probe_usage": {
+    "model_calls": 2,
+    "tool_calls": 5,
+    "model": "groq/openai/gpt-oss-120b",
+    "input_tokens": 5016,
+    "output_tokens": 581,
+    "token_estimated": false,
+    "elapsed_seconds": 118.734,
+    "cost": null,
+    "cost_note": "No verified pricing configured; actual API/compute time and token counts reported."
+  },
+  "failed_call_actual_token_usage": null,
+  "note": "Requested tokens are not proof of consumed tokens. This daily-token block is separate from frozen v2 workflow HTTP413 request-size blocker."
+}
